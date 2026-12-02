@@ -63,6 +63,7 @@ export async function validateSiteData(data) {
     sentenceTotal += sentences.length;
 
     const highlights = article.highlights || [];
+    invariant(highlights.every(term => typeof term === 'string' && term.trim()), `${prefix} empty highlight`);
     invariant(new Set(highlights).size === highlights.length, `${prefix} duplicate highlighted expression`);
     for (const highlight of highlights) {
       invariant(sentences.some((sentence) => sentence.includes(highlight)), `${prefix} unused highlight: ${highlight}`);
@@ -129,12 +130,30 @@ export async function validateGeneratedSite(data) {
     'Generated article directories do not exactly match articleOrder',
   );
 
+  const articlesById = new Map(data.articles.map(article => [article.id, article]));
   for (const article of data.articles) {
     const page = await readFile(path.join(ROOT, 'article', article.id, 'index.html'), 'utf8');
     invariant(page.includes('<meta name="render-mode" content="prerendered-single-article">'), `[${article.id}] missing prerender marker`);
     invariant(page.includes(`<h1 lang="fr">${article.title}</h1>`), `[${article.id}] missing title in generated HTML`);
     invariant(page.includes(`const BASE="/french-reading-site",ARTICLE={"id":"${article.id}"`), `[${article.id}] missing isolated client data`);
     invariant(page.includes(GOATCOUNTER_SCRIPT), `[${article.id}] missing GoatCounter script`);
+    const sentences = article.groups.flat();
+    invariant(occurrences(page, '<div class="sentence" id="sentence-') === sentences.length, `[${article.id}] incomplete reader`);
+    article.sentenceTerms.forEach((ranges, index) => {
+      const number = index + 1;
+      invariant(page.includes(`aria-controls="translation-${number}" aria-expanded="false"`), `[${article.id}] missing translation button for sentence ${number}`);
+      invariant(page.includes(`id="translation-${number}" hidden`), `[${article.id}] translation ${number} must start hidden`);
+      let end = 0;
+      for (const range of ranges) {
+        invariant(range.start >= end && range.end > range.start && range.end <= sentences[index].length, `[${article.id}] invalid highlight range in sentence ${number}`);
+        end = range.end;
+        if (range.target) {
+          const target = articlesById.get(range.target.id);
+          invariant(target && target !== article && target.sentenceTerms[range.target.index], `[${article.id}] invalid related article or sentence`);
+          invariant(page.includes(`/article/${target.id}/#sentence-${range.target.index + 1}`), `[${article.id}] missing related link in generated page`);
+        }
+      }
+    });
   }
 
   const sitemap = await readFile(path.join(ROOT, 'sitemap.xml'), 'utf8');

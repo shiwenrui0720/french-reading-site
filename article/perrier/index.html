@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,104 @@
         <a class="back" href="/french-reading-site/?topic=food">← 返回“食物、美味”目录</a>
         <div class="article-meta"><span class="level">A2</span><span>Alimentation, gastronomie · 食物、美味</span></div>
         <h1 lang="fr">Perrier</h1>
-        <p class="article-cn-title">巴黎水 · 法语点读</p>
-        <p class="article-summary">从南法泉水到绿色瓶身与广告史。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>巴黎水</p>
+        <p class="article-summary">从南法泉水到绿色瓶身与广告史。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">L’eau de Perrier, eau minérale pétillante composée de gaz carbonique naturel, est <strong class="term">mise en bouteille</strong> à Vergèze, dans le Gard.</span><span class="sentence-zh" data-translation hidden>巴黎水是一种由天然二氧化碳构成的气泡矿泉水，在加尔省韦尔热兹<strong class="term">装瓶</strong>。</span></button><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Lancée en 1903 par Sir John Harmsworth, homme d’affaires britannique qui avait racheté l’exploitation de la source à son propriétaire Louis Perrier, <strong class="term">on surnommait</strong> cette eau le « champagne des eaux de table ».</span><span class="sentence-zh" data-translation hidden>这款水由收购泉源经营权的英国商人约翰·哈姆斯沃思于1903年推出，当时人们<strong class="term">把它称作</strong>“餐桌水中的香槟”。</span></button><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr">Sa bouteille caractéristique en forme de quille lui donne un air sympathique et généreux.</span><span class="sentence-zh" data-translation hidden>它标志性的保龄球瓶形瓶身使它显得亲切而大方。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr"><strong class="term">Très désaltérante</strong>, l’eau de Perrier accompagne tous les plats, elle se consomme <strong class="term">à tous moments</strong>, elle <strong class="term">remplace l’alcool</strong> pour ceux qui n’en boivent pas, elle est <strong class="term">la solution idéale</strong> pour ceux qui <strong class="term">ne savent pas quoi commander</strong> au café ou qui ont un estomac à soigner.</span><span class="sentence-zh" data-translation hidden>巴黎水<strong class="term">非常解渴</strong>，能配所有菜肴，<strong class="term">随时</strong>都可饮用；它为不饮酒的人<strong class="term">替代酒精</strong>，也是<strong class="term">不知道在咖啡馆点什么</strong>或需要照顾胃部的人眼中的<strong class="term">理想选择</strong>。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">Près d’un milliard de bouteilles de Perrier sont vendues chaque année dans le monde.</span><span class="sentence-zh" data-translation hidden>每年全球售出近十亿瓶巴黎水。</span></button><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr">La marque <strong class="term">a toujours suivi</strong> une politique promotionnelle dynamique et créative ; le slogan publicitaire le plus célèbre a été inventé en 1976 : « Perrier c’est fou » !</span><span class="sentence-zh" data-translation hidden>该品牌<strong class="term">一直采用</strong>活跃而有创意的宣传策略；最著名的广告语于1976年诞生：“Perrier，太疯狂了！”</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">L’eau de Perrier, eau minérale pétillante <a class="related-term" href="/french-reading-site/article/abbe-pierre/#sentence-5" title="再读一次 · Abbé Pierre">composée de<span class="sr-only">（再读一次 · Abbé Pierre）</span></a> gaz carbonique naturel, est <strong class="term">mise en bouteille</strong> à Vergèze, dans le Gard.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>巴黎水是一种由天然二氧化碳构成的气泡矿泉水，在加尔省韦尔热兹<strong class="term">装瓶</strong>。</div>
+  </div><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Lancée en 1903 par Sir John Harmsworth, homme d’affaires britannique qui avait racheté l’exploitation de la source à son propriétaire Louis Perrier, <strong class="term">on surnommait</strong> cette eau le « champagne des eaux de table ».</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>这款水由收购泉源经营权的英国商人约翰·哈姆斯沃思于1903年推出，当时人们<strong class="term">把它称作</strong>“餐桌水中的香槟”。</div>
+  </div><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Sa bouteille caractéristique en forme de quille lui donne un air sympathique et généreux.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden>它标志性的保龄球瓶形瓶身使它显得亲切而大方。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr"><strong class="term">Très désaltérante</strong>, l’eau de Perrier accompagne tous les plats, elle se consomme <strong class="term">à tous moments</strong>, elle remplace l’alcool pour ceux qui n’en boivent pas, elle est <strong class="term">la solution idéale</strong> pour ceux qui <strong class="term">ne savent pas quoi commander</strong> au café ou qui ont un estomac à soigner.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden>巴黎水<strong class="term">非常解渴</strong>，能配所有菜肴，<strong class="term">随时</strong>都可饮用；它为不饮酒的人替代酒精，也是<strong class="term">不知道在咖啡馆点什么</strong>或需要照顾胃部的人眼中的<strong class="term">理想选择</strong>。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Près d’un milliard de bouteilles de Perrier sont vendues <a class="related-term" href="/french-reading-site/article/beaujolais-nouveau/#sentence-2" title="再读一次 · Beaujolais nouveau"><strong class="term">chaque année</strong><span class="sr-only">（再读一次 · Beaujolais nouveau）</span></a> dans le monde.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden><strong class="term">每年</strong>全球售出近十亿瓶巴黎水。</div>
+  </div><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">La marque a toujours suivi une politique promotionnelle dynamique et créative ; le slogan publicitaire le plus célèbre a été inventé en 1976 : « Perrier c’est fou » !</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden>该品牌一直采用活跃而有创意的宣传策略；最著名的广告语于1976年诞生：“Perrier，太疯狂了！”</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « Perrier » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">Une source du Gard</h3><p class="culture-fr" lang="fr">Perrier est mise en bouteille à Vergèze, dans le département du Gard, entre Nîmes et Montpellier. L’histoire commerciale de la marque se développe au début du vingtième siècle autour d’une source minérale naturellement gazeuse. Le médecin Louis Perrier donne son nom au produit, puis l’homme d’affaires britannique John Harmsworth contribue à son expansion. La bouteille verte et arrondie devient rapidement reconnaissable. Sa silhouette aurait été inspirée par les massues de gymnastique utilisées par Harmsworth après un accident. Au-delà de l’anecdote, cette forme montre l’importance du design dans la construction d’une marque : on peut identifier Perrier même sans lire l’étiquette. Le produit associe ainsi une origine géographique française, une histoire internationale et une image visuelle qui a traversé plusieurs générations.</p><p class="culture-zh">Perrier 在尼姆与蒙彼利埃之间、加尔省的韦尔热兹装瓶。这个品牌的商业历史于二十世纪初围绕一处天然含气矿泉展开。路易·佩里耶医生把自己的姓氏赋予产品，随后英国商人约翰·哈姆斯沃思帮助它扩大市场。绿色圆润的瓶子很快变得极具辨识度。据说，它的轮廓受到哈姆斯沃思发生事故后使用的体操棒启发。不论这则轶事是否重要，这个造型都体现了设计对品牌塑造的作用：即使不看标签，人们也能认出 Perrier。因此，这款产品结合了法国的地理起源、国际化历史，以及一套跨越数代人的视觉形象。</p></article><article class="culture-item"><h3 lang="fr">Commander de l’eau au café</h3><p class="culture-fr" lang="fr">Dans un café ou un restaurant français, on peut demander une carafe d’eau : il s’agit normalement d’eau du robinet, servie sans bouteille. Si l’on souhaite une eau minérale, le serveur peut proposer une eau plate ou gazeuse. Perrier est parfois utilisé comme un nom de commande très direct, mais l’établissement peut servir une autre marque d’eau pétillante. On peut aussi commander un « Perrier tranche », accompagné d’une rondelle de citron, ou un sirop mélangé à l’eau gazeuse. Cette option convient aux personnes qui ne boivent pas d’alcool et veulent tout de même participer au moment social. L’eau gazeuse n’est cependant pas un remède universel : certaines personnes l’apprécient après un repas, tandis que d’autres la trouvent inconfortable. Le choix dépend simplement du goût et du bien-être de chacun.</p><p class="culture-zh">在法国咖啡馆或餐厅，可以要一壶水；这通常是不用瓶装的自来水。如果想喝矿泉水，服务员可能会提供无气水或气泡水。有时人们会直接用 Perrier 作为点单名称，但餐厅也可能供应其他品牌的气泡水。还可以点一杯配柠檬片的“Perrier tranche”，或点用气泡水调制的糖浆饮料。这种选择适合不喝酒、但仍希望参与社交时刻的人。不过，气泡水并不是万能的保健品：有人喜欢餐后喝，也有人会觉得不舒服。选择只需取决于每个人的口味和身体感受。</p></article><article class="culture-item"><h3 lang="fr">La publicité comme spectacle</h3><p class="culture-fr" lang="fr">Perrier a construit sa célébrité grâce à une publicité audacieuse. Affiches, films et slogans ont souvent présenté l’eau comme un produit énergique, élégant ou légèrement extravagant. « Perrier, c’est fou ! » résume cette volonté de transformer une boisson simple en personnage culturel. La marque a travaillé avec des artistes et des réalisateurs, et certaines campagnes sont devenues des références du graphisme publicitaire français. Cette stratégie repose sur un contraste efficace : le contenu de la bouteille est de l’eau, mais son univers évoque la fête, le désir et le mouvement. Elle montre aussi comment les marques françaises du vingtième siècle ont utilisé l’affiche, le cinéma et plus tard la télévision pour toucher un large public. Étudier Perrier, c’est donc lire une petite histoire de la consommation moderne.</p><p class="culture-zh">Perrier 借助大胆的广告建立了知名度。海报、影片和口号常把这种水塑造成充满活力、优雅或略显离奇的产品。“Perrier，太疯狂了！”这句口号概括了把一种简单饮料变成文化角色的愿望。品牌与艺术家和导演合作，一些宣传活动已经成为法国广告平面设计的经典参照。这一策略建立在鲜明反差上：瓶里装的是水，但它的世界却让人想到节庆、欲望和运动。它也说明了二十世纪的法国品牌如何利用海报、电影，后来又利用电视接触广大公众。因此，研究 Perrier，也是在阅读一小段现代消费史。</p></article>
+        <article class="culture-item"><h3 lang="fr">Une source du Gard</h3><p class="culture-fr" lang="fr">Perrier est mise en bouteille à Vergèze, dans le département du Gard, entre Nîmes et Montpellier. L’histoire commerciale de la marque se développe au début du vingtième siècle autour d’une source minérale naturellement gazeuse. Le médecin Louis Perrier donne son nom au produit, puis l’homme d’affaires britannique John Harmsworth contribue à son expansion. La bouteille verte et arrondie devient rapidement reconnaissable. Sa silhouette aurait été inspirée par les massues de gymnastique utilisées par Harmsworth après un accident. Au-delà de l’anecdote, cette forme montre l’importance du design dans la construction d’une marque : on peut identifier Perrier même sans lire l’étiquette. Le produit associe ainsi une origine géographique française, une histoire internationale et une image visuelle qui a traversé plusieurs générations.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>Perrier 在尼姆与蒙彼利埃之间、加尔省的韦尔热兹装瓶。这个品牌的商业历史于二十世纪初围绕一处天然含气矿泉展开。路易·佩里耶医生把自己的姓氏赋予产品，随后英国商人约翰·哈姆斯沃思帮助它扩大市场。绿色圆润的瓶子很快变得极具辨识度。据说，它的轮廓受到哈姆斯沃思发生事故后使用的体操棒启发。不论这则轶事是否重要，这个造型都体现了设计对品牌塑造的作用：即使不看标签，人们也能认出 Perrier。因此，这款产品结合了法国的地理起源、国际化历史，以及一套跨越数代人的视觉形象。</p></article><article class="culture-item"><h3 lang="fr">Commander de l’eau au café</h3><p class="culture-fr" lang="fr">Dans un café ou un restaurant français, on peut demander une carafe d’eau : il s’agit normalement d’eau du robinet, servie sans bouteille. Si l’on souhaite une eau minérale, le serveur peut proposer une eau plate ou gazeuse. Perrier est parfois utilisé comme un nom de commande très direct, mais l’établissement peut servir une autre marque d’eau pétillante. On peut aussi commander un « Perrier tranche », accompagné d’une rondelle de citron, ou un sirop mélangé à l’eau gazeuse. Cette option convient aux personnes qui ne boivent pas d’alcool et veulent tout de même participer au moment social. L’eau gazeuse n’est cependant pas un remède universel : certaines personnes l’apprécient après un repas, tandis que d’autres la trouvent inconfortable. Le choix dépend simplement du goût et du bien-être de chacun.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>在法国咖啡馆或餐厅，可以要一壶水；这通常是不用瓶装的自来水。如果想喝矿泉水，服务员可能会提供无气水或气泡水。有时人们会直接用 Perrier 作为点单名称，但餐厅也可能供应其他品牌的气泡水。还可以点一杯配柠檬片的“Perrier tranche”，或点用气泡水调制的糖浆饮料。这种选择适合不喝酒、但仍希望参与社交时刻的人。不过，气泡水并不是万能的保健品：有人喜欢餐后喝，也有人会觉得不舒服。选择只需取决于每个人的口味和身体感受。</p></article><article class="culture-item"><h3 lang="fr">La publicité comme spectacle</h3><p class="culture-fr" lang="fr">Perrier a construit sa célébrité grâce à une publicité audacieuse. Affiches, films et slogans ont souvent présenté l’eau comme un produit énergique, élégant ou légèrement extravagant. « Perrier, c’est fou ! » résume cette volonté de transformer une boisson simple en personnage culturel. La marque a travaillé avec des artistes et des réalisateurs, et certaines campagnes sont devenues des références du graphisme publicitaire français. Cette stratégie repose sur un contraste efficace : le contenu de la bouteille est de l’eau, mais son univers évoque la fête, le désir et le mouvement. Elle montre aussi comment les marques françaises du vingtième siècle ont utilisé l’affiche, le cinéma et plus tard la télévision pour toucher un large public. Étudier Perrier, c’est donc lire une petite histoire de la consommation moderne.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>Perrier 借助大胆的广告建立了知名度。海报、影片和口号常把这种水塑造成充满活力、优雅或略显离奇的产品。“Perrier，太疯狂了！”这句口号概括了把一种简单饮料变成文化角色的愿望。品牌与艺术家和导演合作，一些宣传活动已经成为法国广告平面设计的经典参照。这一策略建立在鲜明反差上：瓶里装的是水，但它的世界却让人想到节庆、欲望和运动。它也说明了二十世纪的法国品牌如何利用海报、电影，后来又利用电视接触广大公众。因此，研究 Perrier，也是在阅读一小段现代消费史。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/macarons/"><small>← 上一篇</small><strong lang="fr">Macarons</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=food">返回“食物、美味”目录</a><a class="article-nav-link next" href="/french-reading-site/article/soupe-oignon/"><small>下一篇 →</small><strong lang="fr">Soupe à l’oignon</strong></a></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"perrier","groups":[["L’eau de Perrier, eau minérale pétillante composée de gaz carbonique naturel, est mise en bouteille à Vergèze, dans le Gard.","Lancée en 1903 par Sir John Harmsworth, homme d’affaires britannique qui avait racheté l’exploitation de la source à son propriétaire Louis Perrier, on surnommait cette eau le « champagne des eaux de table ».","Sa bouteille caractéristique en forme de quille lui donne un air sympathique et généreux."],["Très désaltérante, l’eau de Perrier accompagne tous les plats, elle se consomme à tous moments, elle remplace l’alcool pour ceux qui n’en boivent pas, elle est la solution idéale pour ceux qui ne savent pas quoi commander au café ou qui ont un estomac à soigner."],["Près d’un milliard de bouteilles de Perrier sont vendues chaque année dans le monde.","La marque a toujours suivi une politique promotionnelle dynamique et créative ; le slogan publicitaire le plus célèbre a été inventé en 1976 : « Perrier c’est fou » !"]],"audioPack":{"chunks":["audio-packs/perrier/01.bin"],"segments":[{"start":0,"end":7.236},{"start":7.236,"end":18.103},{"start":18.103,"end":22.988},{"start":22.988,"end":35.892},{"start":35.892,"end":39.68},{"start":39.68,"end":50.024}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +268,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { addRelatedExpressions } from './related-expressions.mjs';
 
 export const ROOT = path.resolve(import.meta.dirname, '..');
 
@@ -16,6 +17,8 @@ export async function loadSiteData() {
     }
     return article;
   }));
+
+  addRelatedExpressions(articles);
 
   return {
     articles,

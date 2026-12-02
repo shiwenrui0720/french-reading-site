@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,104 @@
         <a class="back" href="/french-reading-site/?topic=history">← 返回“历史、制度”目录</a>
         <div class="article-meta"><span class="level">B1</span><span>Histoire, institutions · 历史、制度</span></div>
         <h1 lang="fr">République</h1>
-        <p class="article-cn-title">共和国 · 法语点读</p>
-        <p class="article-summary">从国家格言到世俗原则，理解法国公共生活的核心语汇。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>共和国</p>
+        <p class="article-summary">从国家格言到世俗原则，理解法国公共生活的核心语汇。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">Pour mieux comprendre la société française, ses débats et ses polémiques, il faut les examiner <strong class="term">à la lumière de</strong>s principes républicains qui constituent l’identité politique du pays.</span><span class="sentence-zh" data-translation hidden>为了更好理解法国社会及其辩论和争议，应当<strong class="term">依据</strong>构成国家政治身份的共和国原则加以考察。</span></button><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Ces principes, <strong class="term">fondés sur</strong> les valeurs de justice et de démocratie, favorisent un État interventionniste et intégrationniste.</span><span class="sentence-zh" data-translation hidden>这些原则<strong class="term">建立在正义与民主价值之上</strong>，支持一个积极干预并推动融入的国家。</span></button><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr">C’est sous la Révolution que la République française est établie <strong class="term">sur la base de</strong> la Déclaration des droits de l’homme et du citoyen, de 1789, que résume la devise nationale : Liberté, Égalité, Fraternité.</span><span class="sentence-zh" data-translation hidden>法国共和国正是在大革命期间<strong class="term">以1789年《人权和公民权宣言》为基础</strong>建立；国家格言“自由、平等、博爱”概括了这份宣言。</span></button><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr">Aujourd’hui, la France est définie par le premier article de la Constitution de 1958 comme une « République indivisible, laïque, démocratique et sociale ».</span><span class="sentence-zh" data-translation hidden>今天，1958年宪法第一条把法国定义为“不可分割、世俗、民主和社会的共和国”。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">La République est indivisible : les lois sont formulées par les représentants du peuple, le Parlement, elles <strong class="term">s’appliquent à</strong> tous et sur tout le territoire français ; les citoyens sont égaux et bénéficient des mêmes droits, <strong class="term">quelles que soient</strong> leur couleur, leur origine, leur religion.</span><span class="sentence-zh" data-translation hidden>共和国不可分割：法律由人民代表——议会——制定，<strong class="term">适用于</strong>所有人和法国全境；公民平等并享有相同权利，<strong class="term">无论</strong>其肤色、出身或宗教为何。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr">La République est laïque : l’État est neutre, il ne favorise ou ne finance aucun culte religieux mais garantit aux citoyens <strong class="term">la liberté de conscience</strong> et de croyance ; toute démonstration d’appartenance religieuse par ceux qui servent l’État, les fonctionnaires, est interdite et les signes religieux ostentatoires dans les établissements scolaires sont proscrits depuis 2004.</span><span class="sentence-zh" data-translation hidden>共和国是世俗的：国家保持中立，不偏袒或资助任何宗教，但保障公民的<strong class="term">良心自由</strong>与信仰自由；为国家服务的公务员不得展示宗教归属，学校中引人注目的宗教标志自2004年起受到禁止。</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Pour mieux comprendre la société française, ses débats et ses polémiques, <a class="related-term" href="/french-reading-site/article/champagne/#sentence-7" title="再读一次 · Champagne">il faut<span class="sr-only">（再读一次 · Champagne）</span></a> les examiner <strong class="term">à la lumière de</strong>s principes républicains qui constituent l’identité politique du pays.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>为了更好理解法国社会及其辩论和争议，应当<strong class="term">依据</strong>构成国家政治身份的共和国原则加以考察。</div>
+  </div><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Ces principes, <strong class="term">fondés sur</strong> les valeurs de justice et de démocratie, favorisent un État interventionniste et intégrationniste.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>这些原则<strong class="term">建立在正义与民主价值之上</strong>，支持一个积极干预并推动融入的国家。</div>
+  </div><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">C’est sous la Révolution que la République française est établie <strong class="term">sur la base de</strong> la Déclaration des droits de l’homme et du citoyen, de 1789, que résume la devise nationale : Liberté, Égalité, Fraternité.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden>法国共和国正是在大革命期间<strong class="term">以1789年《人权和公民权宣言》为基础</strong>建立；国家格言“自由、平等、博爱”概括了这份宣言。</div>
+  </div><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Aujourd’hui, la France est définie par le premier article de la Constitution de 1958 comme une « République indivisible, laïque, démocratique et sociale ».</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden>今天，1958年宪法第一条把法国定义为“不可分割、世俗、民主和社会的共和国”。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">La République est indivisible : les lois sont formulées par les représentants du peuple, le Parlement, elles <strong class="term">s’appliquent à</strong> tous et sur tout le territoire français ; les citoyens sont égaux et bénéficient des mêmes droits, <strong class="term">quelles que soient</strong> leur couleur, leur origine, leur religion.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden>共和国不可分割：法律由人民代表——议会——制定，<strong class="term">适用于</strong>所有人和法国全境；公民平等并享有相同权利，<strong class="term">无论</strong>其肤色、出身或宗教为何。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">La République est laïque : l’État est neutre, il ne favorise ou ne finance aucun culte religieux mais garantit aux citoyens <strong class="term">la liberté de conscience</strong> et de croyance ; toute démonstration d’appartenance religieuse par ceux qui servent l’État, les fonctionnaires, est interdite et les signes religieux ostentatoires dans les établissements scolaires sont proscrits depuis 2004.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden>共和国是世俗的：国家保持中立，不偏袒或资助任何宗教，但保障公民的<strong class="term">良心自由</strong>与信仰自由；为国家服务的公务员不得展示宗教归属，学校中引人注目的宗教标志自2004年起受到禁止。</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « République » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">Cinq Républiques, une histoire discontinue</h3><p class="culture-fr" lang="fr">La Première République est proclamée en 1792, mais la France n’est pas restée républicaine sans interruption depuis cette date. Empires, monarchies et régimes provisoires se succèdent avant que la Troisième République ne s’installe durablement à partir de 1870. La Quatrième naît après la Seconde Guerre mondiale, puis la crise de 1958 conduit à la Cinquième République actuelle. Numéroter les Républiques rappelle donc plusieurs constitutions et plusieurs équilibres du pouvoir. Les institutions changent, mais certains mots traversent les régimes : citoyen, souveraineté nationale, suffrage, droits et intérêt général. Parler de « la République » au singulier peut exprimer un idéal commun ; l’histoire oblige cependant à demander de quelle période, de quelle Constitution et de quelles pratiques il s’agit.</p><p class="culture-zh">第一共和国于1792年宣布成立，但法国从那以后并未不间断地保持共和制。帝国、君主制和临时政权相继出现，直到1870年后第三共和国才长期稳定。第四共和国诞生于二战后，1958年危机又带来今天的第五共和国。为共和国编号，提醒人们存在多部宪法和多种权力平衡。制度会改变，但一些词跨越不同政体：公民、国家主权、选举权、权利与公共利益。用单数说“共和国”可以表达共同理想；历史则要求追问具体指哪个时期、哪部宪法和哪些实践。</p></article><article class="culture-item"><h3 lang="fr">Liberté, Égalité, Fraternité</h3><p class="culture-fr" lang="fr">Les trois mots de la devise apparaissent pendant la Révolution, mais leur association et leur statut officiel se fixent progressivement. La liberté protège la possibilité d’agir, de penser et de s’exprimer dans les limites de la loi. L’égalité affirme que les citoyens ont les mêmes droits, sans promettre que toutes les situations économiques seront identiques. La fraternité insiste sur le lien, la solidarité et les devoirs envers les autres. Dans la vie publique, ces valeurs peuvent entrer en tension : une liberté individuelle peut-elle accroître une inégalité, et jusqu’où la solidarité doit-elle être organisée ? La devise ne donne pas automatiquement la réponse. Elle fournit plutôt un langage commun pour discuter des politiques, critiquer les institutions et rappeler que la démocratie ne se réduit pas au vote.</p><p class="culture-zh">“自由、平等、博爱”三个词在大革命时期出现，但它们的组合和官方地位是逐渐确定的。自由保护人在法律范围内行动、思考与表达的可能。平等确认公民拥有相同权利，却不承诺所有人的经济处境完全一样。博爱强调联系、团结与对他人的责任。在公共生活中，这些价值可能产生张力：个人自由会不会加剧不平等，社会团结又应组织到什么程度？格言不会自动给出答案。它更像共同语言，用来讨论政策、批评制度，并提醒人们民主不只是投票。</p></article><article class="culture-item"><h3 lang="fr">Comprendre la laïcité avec précision</h3><p class="culture-fr" lang="fr">La laïcité garantit d’abord la liberté de conscience : chacun peut croire, ne pas croire ou changer de conviction. L’État et ses agents doivent rester neutres dans l’exercice du service public, mais les simples usagers ne sont pas soumis exactement aux mêmes obligations que les fonctionnaires. La loi de 1905 organise la séparation des Églises et de l’État, avec une histoire et certaines exceptions territoriales. Depuis 2004, les élèves des écoles, collèges et lycées publics ne peuvent porter des signes ou tenues manifestant ostensiblement une appartenance religieuse. Cette règle précise ne signifie pas que toute expression religieuse est interdite partout dans l’espace public. Distinguer agents, usagers, élèves et citoyens évite de transformer la laïcité en slogan vague et aide à comprendre les débats français.</p><p class="culture-zh">世俗原则首先保障良心自由：每个人都可以信教、不信教或改变信念。国家及其工作人员在履行公共服务时必须保持中立，但普通服务使用者并不承担与公务员完全相同的义务。1905年法律组织教会与国家分离，同时带有特定历史和部分地域例外。自2004年起，公立小学、初中和高中学生不得佩戴明显显示宗教归属的标志或服装。这项具体规则并不表示公共空间中的所有宗教表达都被禁止。区分公务人员、公共服务使用者、学生与公民，可以避免把世俗原则变成含混口号，也有助于理解法国争论。</p></article>
+        <article class="culture-item"><h3 lang="fr">Cinq Républiques, une histoire discontinue</h3><p class="culture-fr" lang="fr">La Première République est proclamée en 1792, mais la France n’est pas restée républicaine sans interruption depuis cette date. Empires, monarchies et régimes provisoires se succèdent avant que la Troisième République ne s’installe durablement à partir de 1870. La Quatrième naît après la Seconde Guerre mondiale, puis la crise de 1958 conduit à la Cinquième République actuelle. Numéroter les Républiques rappelle donc plusieurs constitutions et plusieurs équilibres du pouvoir. Les institutions changent, mais certains mots traversent les régimes : citoyen, souveraineté nationale, suffrage, droits et intérêt général. Parler de « la République » au singulier peut exprimer un idéal commun ; l’histoire oblige cependant à demander de quelle période, de quelle Constitution et de quelles pratiques il s’agit.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>第一共和国于1792年宣布成立，但法国从那以后并未不间断地保持共和制。帝国、君主制和临时政权相继出现，直到1870年后第三共和国才长期稳定。第四共和国诞生于二战后，1958年危机又带来今天的第五共和国。为共和国编号，提醒人们存在多部宪法和多种权力平衡。制度会改变，但一些词跨越不同政体：公民、国家主权、选举权、权利与公共利益。用单数说“共和国”可以表达共同理想；历史则要求追问具体指哪个时期、哪部宪法和哪些实践。</p></article><article class="culture-item"><h3 lang="fr">Liberté, Égalité, Fraternité</h3><p class="culture-fr" lang="fr">Les trois mots de la devise apparaissent pendant la Révolution, mais leur association et leur statut officiel se fixent progressivement. La liberté protège la possibilité d’agir, de penser et de s’exprimer dans les limites de la loi. L’égalité affirme que les citoyens ont les mêmes droits, sans promettre que toutes les situations économiques seront identiques. La fraternité insiste sur le lien, la solidarité et les devoirs envers les autres. Dans la vie publique, ces valeurs peuvent entrer en tension : une liberté individuelle peut-elle accroître une inégalité, et jusqu’où la solidarité doit-elle être organisée ? La devise ne donne pas automatiquement la réponse. Elle fournit plutôt un langage commun pour discuter des politiques, critiquer les institutions et rappeler que la démocratie ne se réduit pas au vote.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>“自由、平等、博爱”三个词在大革命时期出现，但它们的组合和官方地位是逐渐确定的。自由保护人在法律范围内行动、思考与表达的可能。平等确认公民拥有相同权利，却不承诺所有人的经济处境完全一样。博爱强调联系、团结与对他人的责任。在公共生活中，这些价值可能产生张力：个人自由会不会加剧不平等，社会团结又应组织到什么程度？格言不会自动给出答案。它更像共同语言，用来讨论政策、批评制度，并提醒人们民主不只是投票。</p></article><article class="culture-item"><h3 lang="fr">Comprendre la laïcité avec précision</h3><p class="culture-fr" lang="fr">La laïcité garantit d’abord la liberté de conscience : chacun peut croire, ne pas croire ou changer de conviction. L’État et ses agents doivent rester neutres dans l’exercice du service public, mais les simples usagers ne sont pas soumis exactement aux mêmes obligations que les fonctionnaires. La loi de 1905 organise la séparation des Églises et de l’État, avec une histoire et certaines exceptions territoriales. Depuis 2004, les élèves des écoles, collèges et lycées publics ne peuvent porter des signes ou tenues manifestant ostensiblement une appartenance religieuse. Cette règle précise ne signifie pas que toute expression religieuse est interdite partout dans l’espace public. Distinguer agents, usagers, élèves et citoyens évite de transformer la laïcité en slogan vague et aide à comprendre les débats français.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>世俗原则首先保障良心自由：每个人都可以信教、不信教或改变信念。国家及其工作人员在履行公共服务时必须保持中立，但普通服务使用者并不承担与公务员完全相同的义务。1905年法律组织教会与国家分离，同时带有特定历史和部分地域例外。自2004年起，公立小学、初中和高中学生不得佩戴明显显示宗教归属的标志或服装。这项具体规则并不表示公共空间中的所有宗教表达都被禁止。区分公务人员、公共服务使用者、学生与公民，可以避免把世俗原则变成含混口号，也有助于理解法国争论。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/napoleon/"><small>← 上一篇</small><strong lang="fr">Napoléon</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=history">返回“历史、制度”目录</a><span></span></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"republique","groups":[["Pour mieux comprendre la société française, ses débats et ses polémiques, il faut les examiner à la lumière des principes républicains qui constituent l’identité politique du pays.","Ces principes, fondés sur les valeurs de justice et de démocratie, favorisent un État interventionniste et intégrationniste.","C’est sous la Révolution que la République française est établie sur la base de la Déclaration des droits de l’homme et du citoyen, de 1789, que résume la devise nationale : Liberté, Égalité, Fraternité.","Aujourd’hui, la France est définie par le premier article de la Constitution de 1958 comme une « République indivisible, laïque, démocratique et sociale »."],["La République est indivisible : les lois sont formulées par les représentants du peuple, le Parlement, elles s’appliquent à tous et sur tout le territoire français ; les citoyens sont égaux et bénéficient des mêmes droits, quelles que soient leur couleur, leur origine, leur religion."],["La République est laïque : l’État est neutre, il ne favorise ou ne finance aucun culte religieux mais garantit aux citoyens la liberté de conscience et de croyance ; toute démonstration d’appartenance religieuse par ceux qui servent l’État, les fonctionnaires, est interdite et les signes religieux ostentatoires dans les établissements scolaires sont proscrits depuis 2004."]],"audioPack":{"chunks":["audio-packs/republique/01.bin"],"segments":[{"start":0,"end":9.12},{"start":9.12,"end":16.344},{"start":16.344,"end":28.488},{"start":28.488,"end":38.352},{"start":38.352,"end":52.272},{"start":52.272,"end":70.056}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +268,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

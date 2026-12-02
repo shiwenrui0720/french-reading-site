@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,109 @@
         <a class="back" href="/french-reading-site/?topic=history">← 返回“历史、制度”目录</a>
         <div class="article-meta"><span class="level">B1</span><span>Histoire, institutions · 历史、制度</span></div>
         <h1 lang="fr">Astérix et Obélix</h1>
-        <p class="article-cn-title">阿斯泰利克斯与奥贝利克斯 · 法语点读</p>
-        <p class="article-summary">两个高卢英雄以幽默、反抗和友情征服了几代读者。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>阿斯泰利克斯与奥贝利克斯</p>
+        <p class="article-summary">两个高卢英雄以幽默、反抗和友情征服了几代读者。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">Personnages de bande dessinée créés en 1960 par Uderzo, dessinateur, et Goscinny, scénariste, les deux Gaulois Astérix et Obélix habitent le seul village imaginaire de la Gaule que les occupants romains <strong class="term">ne parviennent pas à</strong> conquérir.</span><span class="sentence-zh" data-translation hidden>阿斯泰利克斯和奥贝利克斯是由画家乌德尔佐和编剧戈西尼于1960年创造的漫画人物；这两个高卢人住在高卢唯一一个罗马占领者<strong class="term">无法</strong>征服的虚构村庄里。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Comment expliquer ce phénomène ?</span><span class="sentence-zh" data-translation hidden>如何解释这一现象呢？</span></button><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr">Une potion magique, bien sûr, préparée par Panoramix, le druide du village, et qui <strong class="term">rend les Gaulois invincibles</strong>.</span><span class="sentence-zh" data-translation hidden>当然是一剂由村中德鲁伊帕诺哈米克斯调制、能<strong class="term">让高卢人变得不可战胜</strong>的魔法药水。</span></button><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr">Mais les Gaulois ont d’autres armes : ils sont astucieux et combatifs, toujours <strong class="term">prêts à défendre</strong> leur territoire.</span><span class="sentence-zh" data-translation hidden>不过高卢人还有其他武器：他们机智善战，随时<strong class="term">准备保卫</strong>自己的领地。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">Les Français <strong class="term">se reconnaissent dans</strong> ces histoires qui racontent <strong class="term">avec humour</strong> leurs ancêtres de l’an 50 avant l’ère chrétienne : irritables, fiers, rebelles, désordonnés, indépendants, ces Gaulois retranchés dans leur village caricaturent des millions de Français et leurs relations, souvent turbulentes, avec leurs voisins.</span><span class="sentence-zh" data-translation hidden>法国人在这些故事中<strong class="term">看到了自己</strong>；故事<strong class="term">幽默地</strong>讲述公元前50年的祖先：易怒、骄傲、叛逆、散漫而独立，这些退守村庄的高卢人漫画式地呈现了数百万法国人以及他们与邻国常常动荡的关系。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr">Les aventures d’Astérix et d’Obélix ont été vendues <strong class="term">à plus de</strong> 300 millions d’exemplaires dans le monde et ont été traduites en une centaine de langues.</span><span class="sentence-zh" data-translation hidden>阿斯泰利克斯与奥贝利克斯的冒险故事在全球销量<strong class="term">超过</strong>三亿册，并被译成约一百种语言。</span></button><button type="button" class="sentence" data-sentence="6" aria-pressed="false"><span class="sentence-no">07</span><span class="sentence-fr" lang="fr">En 2009, le 34e album de la série a été publié <strong class="term">sous le titre</strong> L’Anniversaire d’Astérix et d’Obélix, <strong class="term">pour célébrer</strong> les 50 ans des deux Gaulois les plus célèbres du monde.</span><span class="sentence-zh" data-translation hidden>2009年，系列第34册以《阿斯泰利克斯与奥贝利克斯的生日》<strong class="term">为标题</strong>出版，<strong class="term">以庆祝</strong>两位世界最著名高卢英雄诞生50周年。</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Personnages de bande dessinée créés en 1960 par Uderzo, dessinateur, et Goscinny, scénariste, les deux Gaulois Astérix et Obélix habitent le seul village imaginaire de la Gaule que les occupants romains <strong class="term">ne parviennent pas à</strong> conquérir.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>阿斯泰利克斯和奥贝利克斯是由画家乌德尔佐和编剧戈西尼于1960年创造的漫画人物；这两个高卢人住在高卢唯一一个罗马占领者<strong class="term">无法</strong>征服的虚构村庄里。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Comment expliquer ce phénomène ?</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>如何解释这一现象呢？</div>
+  </div><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Une potion magique, <a class="related-term" href="/french-reading-site/article/soupe-oignon/#sentence-4" title="再读一次 · Soupe à l’oignon">bien sûr<span class="sr-only">（再读一次 · Soupe à l’oignon）</span></a>, préparée par Panoramix, le druide du village, et qui <strong class="term">rend les Gaulois invincibles</strong>.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden>当然是一剂由村中德鲁伊帕诺哈米克斯调制、能<strong class="term">让高卢人变得不可战胜</strong>的魔法药水。</div>
+  </div><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Mais les Gaulois ont d’autres armes : ils sont astucieux et combatifs, toujours <strong class="term">prêts à défendre</strong> leur territoire.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden>不过高卢人还有其他武器：他们机智善战，随时<strong class="term">准备保卫</strong>自己的领地。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Les Français <strong class="term">se reconnaissent dans</strong> ces histoires qui racontent <strong class="term">avec humour</strong> leurs ancêtres de l’an 50 avant l’ère chrétienne : irritables, fiers, rebelles, désordonnés, indépendants, ces Gaulois retranchés dans leur village caricaturent des millions de Français et leurs relations, souvent turbulentes, avec leurs voisins.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden>法国人在这些故事中<strong class="term">看到了自己</strong>；故事<strong class="term">幽默地</strong>讲述公元前50年的祖先：易怒、骄傲、叛逆、散漫而独立，这些退守村庄的高卢人漫画式地呈现了数百万法国人以及他们与邻国常常动荡的关系。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Les aventures d’Astérix et d’Obélix ont été vendues <strong class="term">à plus de</strong> 300 millions d’exemplaires dans le monde et ont été traduites en une centaine de langues.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden>阿斯泰利克斯与奥贝利克斯的冒险故事在全球销量<strong class="term">超过</strong>三亿册，并被译成约一百种语言。</div>
+  </div><div class="sentence" id="sentence-7" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="6" aria-label="播放或暂停第 7 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">En 2009, le 34e album de la série a été publié <strong class="term">sous le titre</strong> L’Anniversaire d’Astérix et d’Obélix, <strong class="term">pour célébrer</strong> les 50 ans des deux Gaulois les plus célèbres du monde.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-7" aria-expanded="false" aria-label="显示第 7 句译文" data-label="第 7 句" title="显示第 7 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-7" hidden>2009年，系列第34册以《阿斯泰利克斯与奥贝利克斯的生日》<strong class="term">为标题</strong>出版，<strong class="term">以庆祝</strong>两位世界最著名高卢英雄诞生50周年。</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « Astérix et Obélix » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">Des Gaulois inventés au vingtième siècle</h3><p class="culture-fr" lang="fr">Astérix ne raconte pas l’Antiquité comme un manuel scolaire. La série mélange quelques réalités historiques, des anachronismes assumés et beaucoup de jeux de mots. Les Romains, les druides et la conquête de la Gaule fournissent le décor, mais les comportements ressemblent souvent à ceux de Français du vingtième siècle. Le petit village devient ainsi une miniature du pays, avec ses banquets, ses querelles, son chef et ses habitants très différents. Le célèbre début, « Toute la Gaule est occupée… », installe immédiatement le plaisir de l’exception : un groupe minuscule résiste à un immense empire. Cette fantaisie ne remplace pas l’histoire, mais elle donne envie de comparer le récit comique aux connaissances archéologiques et aux textes antiques.</p><p class="culture-zh">《阿斯泰利克斯》并不像历史教科书那样讲述古代。这个系列混合了一些历史事实、刻意的时代错置和大量文字游戏。罗马人、德鲁伊和征服高卢构成背景，但人物行为常常像二十世纪的法国人。小村庄因此成为国家的缩影，有宴会、争吵、首领和性格各异的居民。著名的开场“整个高卢都被占领了……”立刻制造出例外的乐趣：一个极小群体反抗庞大帝国。这种幻想不能代替历史，却会让人想把漫画故事同考古知识和古代文献进行比较。</p></article><article class="culture-item"><h3 lang="fr">Une langue pleine de clins d’œil</h3><p class="culture-fr" lang="fr">Une grande partie du plaisir vient des noms et des jeux de mots. Les Gaulois portent souvent un nom terminé en -ix, comme Astérix ou Obélix, tandis que les Romains reçoivent des noms à consonance latine qui cachent une plaisanterie française. Les traductions doivent donc recréer un effet comique plutôt que remplacer mécaniquement chaque mot. Les albums parodient aussi les accents, les habitudes régionales, la publicité, la politique et les célébrités. Un enfant peut suivre l’aventure et les bagarres ; un adulte remarque d’autres références. Cette lecture à plusieurs niveaux explique la longévité de la série. Elle constitue également un excellent exercice de français, à condition d’accepter de ne pas comprendre immédiatement chaque allusion et de chercher comment le dessin complète le texte.</p><p class="culture-zh">阅读乐趣很大一部分来自人名与双关语。高卢人的名字常以-ix结尾，例如Astérix和Obélix；罗马人的名字则带有拉丁语音感，同时藏着法语笑话。因此翻译需要重新创造喜剧效果，而不能机械地逐词替换。漫画也戏仿口音、地方习惯、广告、政治与名人。孩子可以看冒险和打斗，成年人则能发现更多引用。这种多层阅读解释了系列为何长盛不衰。它也是很好的法语练习，只要接受自己不必立刻理解每个暗示，并观察图像如何补充文字。</p></article><article class="culture-item"><h3 lang="fr">Le mythe de « nos ancêtres les Gaulois »</h3><p class="culture-fr" lang="fr">Pendant longtemps, l’école française a popularisé la formule « nos ancêtres les Gaulois ». Elle offrait à la nation une origine simple et commune, mais elle réduisait une histoire beaucoup plus complexe. La population de la France actuelle vient de migrations, de conquêtes et de mélanges successifs ; les territoires français d’outre-mer rendent cette formule encore moins universelle. Astérix joue avec ce vieux récit national plutôt qu’il ne le prouve. Ses héros sont courageux, mais aussi vaniteux, querelleurs et excessifs. Le rire permet donc à la fois de célébrer une image de résistance et de s’en moquer. Aujourd’hui, lire la série avec recul aide à comprendre comment une société fabrique des ancêtres symboliques, puis transforme ces symboles au fil des générations.</p><p class="culture-zh">法国学校曾长期普及“我们的祖先高卢人”这句话。它为国家提供了一个简单共同的起源，却缩减了远为复杂的历史。当代法国人口源于连续不断的迁徙、征服与混合，法国海外领土也让这句话更难具有普遍性。《阿斯泰利克斯》是在玩转这套旧民族叙事，而不是证明它。英雄们勇敢，却也虚荣、爱争吵而且夸张。笑声因此既庆祝抵抗形象，也拿它开玩笑。今天带着距离阅读这个系列，有助于理解社会如何创造象征性的祖先，又如何让这些象征随世代改变。</p></article>
+        <article class="culture-item"><h3 lang="fr">Des Gaulois inventés au vingtième siècle</h3><p class="culture-fr" lang="fr">Astérix ne raconte pas l’Antiquité comme un manuel scolaire. La série mélange quelques réalités historiques, des anachronismes assumés et beaucoup de jeux de mots. Les Romains, les druides et la conquête de la Gaule fournissent le décor, mais les comportements ressemblent souvent à ceux de Français du vingtième siècle. Le petit village devient ainsi une miniature du pays, avec ses banquets, ses querelles, son chef et ses habitants très différents. Le célèbre début, « Toute la Gaule est occupée… », installe immédiatement le plaisir de l’exception : un groupe minuscule résiste à un immense empire. Cette fantaisie ne remplace pas l’histoire, mais elle donne envie de comparer le récit comique aux connaissances archéologiques et aux textes antiques.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>《阿斯泰利克斯》并不像历史教科书那样讲述古代。这个系列混合了一些历史事实、刻意的时代错置和大量文字游戏。罗马人、德鲁伊和征服高卢构成背景，但人物行为常常像二十世纪的法国人。小村庄因此成为国家的缩影，有宴会、争吵、首领和性格各异的居民。著名的开场“整个高卢都被占领了……”立刻制造出例外的乐趣：一个极小群体反抗庞大帝国。这种幻想不能代替历史，却会让人想把漫画故事同考古知识和古代文献进行比较。</p></article><article class="culture-item"><h3 lang="fr">Une langue pleine de clins d’œil</h3><p class="culture-fr" lang="fr">Une grande partie du plaisir vient des noms et des jeux de mots. Les Gaulois portent souvent un nom terminé en -ix, comme Astérix ou Obélix, tandis que les Romains reçoivent des noms à consonance latine qui cachent une plaisanterie française. Les traductions doivent donc recréer un effet comique plutôt que remplacer mécaniquement chaque mot. Les albums parodient aussi les accents, les habitudes régionales, la publicité, la politique et les célébrités. Un enfant peut suivre l’aventure et les bagarres ; un adulte remarque d’autres références. Cette lecture à plusieurs niveaux explique la longévité de la série. Elle constitue également un excellent exercice de français, à condition d’accepter de ne pas comprendre immédiatement chaque allusion et de chercher comment le dessin complète le texte.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>阅读乐趣很大一部分来自人名与双关语。高卢人的名字常以-ix结尾，例如Astérix和Obélix；罗马人的名字则带有拉丁语音感，同时藏着法语笑话。因此翻译需要重新创造喜剧效果，而不能机械地逐词替换。漫画也戏仿口音、地方习惯、广告、政治与名人。孩子可以看冒险和打斗，成年人则能发现更多引用。这种多层阅读解释了系列为何长盛不衰。它也是很好的法语练习，只要接受自己不必立刻理解每个暗示，并观察图像如何补充文字。</p></article><article class="culture-item"><h3 lang="fr">Le mythe de « nos ancêtres les Gaulois »</h3><p class="culture-fr" lang="fr">Pendant longtemps, l’école française a popularisé la formule « nos ancêtres les Gaulois ». Elle offrait à la nation une origine simple et commune, mais elle réduisait une histoire beaucoup plus complexe. La population de la France actuelle vient de migrations, de conquêtes et de mélanges successifs ; les territoires français d’outre-mer rendent cette formule encore moins universelle. Astérix joue avec ce vieux récit national plutôt qu’il ne le prouve. Ses héros sont courageux, mais aussi vaniteux, querelleurs et excessifs. Le rire permet donc à la fois de célébrer une image de résistance et de s’en moquer. Aujourd’hui, lire la série avec recul aide à comprendre comment une société fabrique des ancêtres symboliques, puis transforme ces symboles au fil des générations.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>法国学校曾长期普及“我们的祖先高卢人”这句话。它为国家提供了一个简单共同的起源，却缩减了远为复杂的历史。当代法国人口源于连续不断的迁徙、征服与混合，法国海外领土也让这句话更难具有普遍性。《阿斯泰利克斯》是在玩转这套旧民族叙事，而不是证明它。英雄们勇敢，却也虚荣、爱争吵而且夸张。笑声因此既庆祝抵抗形象，也拿它开玩笑。今天带着距离阅读这个系列，有助于理解社会如何创造象征性的祖先，又如何让这些象征随世代改变。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/academie-francaise/"><small>← 上一篇</small><strong lang="fr">Académie française</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=history">返回“历史、制度”目录</a><a class="article-nav-link next" href="/french-reading-site/article/chateaux-loire/"><small>下一篇 →</small><strong lang="fr">Châteaux de la Loire</strong></a></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"asterix-obelix","groups":[["Personnages de bande dessinée créés en 1960 par Uderzo, dessinateur, et Goscinny, scénariste, les deux Gaulois Astérix et Obélix habitent le seul village imaginaire de la Gaule que les occupants romains ne parviennent pas à conquérir."],["Comment expliquer ce phénomène ?","Une potion magique, bien sûr, préparée par Panoramix, le druide du village, et qui rend les Gaulois invincibles.","Mais les Gaulois ont d’autres armes : ils sont astucieux et combatifs, toujours prêts à défendre leur territoire."],["Les Français se reconnaissent dans ces histoires qui racontent avec humour leurs ancêtres de l’an 50 avant l’ère chrétienne : irritables, fiers, rebelles, désordonnés, indépendants, ces Gaulois retranchés dans leur village caricaturent des millions de Français et leurs relations, souvent turbulentes, avec leurs voisins."],["Les aventures d’Astérix et d’Obélix ont été vendues à plus de 300 millions d’exemplaires dans le monde et ont été traduites en une centaine de langues.","En 2009, le 34e album de la série a été publié sous le titre L’Anniversaire d’Astérix et d’Obélix, pour célébrer les 50 ans des deux Gaulois les plus célèbres du monde."]],"audioPack":{"chunks":["audio-packs/asterix-obelix/01.bin"],"segments":[{"start":0,"end":12.576},{"start":12.576,"end":14.712},{"start":14.712,"end":21.888},{"start":21.888,"end":27.864},{"start":27.864,"end":44.328},{"start":44.328,"end":51.192},{"start":51.192,"end":60.768}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +273,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

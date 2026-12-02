@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,124 @@
         <a class="back" href="/french-reading-site/?topic=history">← 返回“历史、制度”目录</a>
         <div class="article-meta"><span class="level">A2</span><span>Histoire, institutions · 历史、制度</span></div>
         <h1 lang="fr">Jeanne d’Arc</h1>
-        <p class="article-cn-title">圣女贞德 · 法语点读</p>
-        <p class="article-summary">一个农家少女如何成为战争英雄、圣人和国家记忆。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>圣女贞德</p>
+        <p class="article-summary">一个农家少女如何成为战争英雄、圣人和国家记忆。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">Cette jeune fille née d’une famille de paysans de l’est de la France est une héroïne nationale.</span><span class="sentence-zh" data-translation hidden>这位出生于法国东部农民家庭的少女，是一位民族英雄。</span></button><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Son épopée extraordinaire de 1429 à 1431 <strong class="term">a permis au</strong> pays de retrouver son indépendance et son unité <strong class="term">grâce à</strong> ses campagnes militaires victorieuses contre les ducs de Bourgogne et leurs alliés, les Anglais.</span><span class="sentence-zh" data-translation hidden>1429至1431年的非凡传奇，<strong class="term">让国家得以</strong>重新获得独立与统一，这<strong class="term">得益于</strong>她对勃艮第公爵及其英格兰盟友的胜利军事行动。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr"><strong class="term">À l’âge de</strong> treize ans, Jeanne entend des voix célestes qui lui demandent de libérer le royaume occupé par les Anglais et d’installer le dauphin Charles VII sur le trône de France.</span><span class="sentence-zh" data-translation hidden><strong class="term">十三岁时</strong>，贞德听到天上的声音，要求她解放被英格兰人占领的王国，并让王太子查理七世登上法国王位。</span></button><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr"><strong class="term">Trois ans plus tard</strong>, la jeune fille rassemble une armée de soldats enthousiastes, libère la ville d’Orléans alors <strong class="term">aux mains des</strong> ennemis et conduit finalement le dauphin à son sacre dans la cathédrale de Reims.</span><span class="sentence-zh" data-translation hidden><strong class="term">三年后</strong>，少女召集起一支热情的军队，解放当时<strong class="term">掌握在</strong>敌人手中的奥尔良，最终带领王太子到兰斯大教堂加冕。</span></button><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">Après d’autres batailles, Jeanne est capturée près de Paris par les Bourguignons en juillet 1430.</span><span class="sentence-zh" data-translation hidden>又经历几场战斗后，贞德于1430年7月在巴黎附近被勃艮第人俘虏。</span></button><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr">La jeune fille est emprisonnée puis <strong class="term">condamnée pour</strong> hérésie.</span><span class="sentence-zh" data-translation hidden>少女先被监禁，随后<strong class="term">因异端罪被判刑</strong>。</span></button><button type="button" class="sentence" data-sentence="6" aria-pressed="false"><span class="sentence-no">07</span><span class="sentence-fr" lang="fr">Elle est brûlée vive sur une place de Rouen en mai 1431.</span><span class="sentence-zh" data-translation hidden>1431年5月，她在鲁昂的一处广场上被活活烧死。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="7" aria-pressed="false"><span class="sentence-no">08</span><span class="sentence-fr" lang="fr">Jeanne d’Arc, appelée aussi la pucelle d’Orléans, représente la victoire de la sincérité et de la foi contre la violence et l’injustice.</span><span class="sentence-zh" data-translation hidden>圣女贞德又被称为“奥尔良少女”，代表真诚与信仰战胜暴力和不公。</span></button><button type="button" class="sentence" data-sentence="8" aria-pressed="false"><span class="sentence-no">09</span><span class="sentence-fr" lang="fr">À une période critique de l’histoire du pays, Jeanne la charismatique <strong class="term">a redonné l’espoir</strong> à son peuple.</span><span class="sentence-zh" data-translation hidden>在国家历史的危急时期，富有感召力的贞德为人民<strong class="term">重新带来希望</strong>。</span></button><button type="button" class="sentence" data-sentence="9" aria-pressed="false"><span class="sentence-no">10</span><span class="sentence-fr" lang="fr">Sa statue est souvent présente dans les églises de France ou sur les places des villes et villages.</span><span class="sentence-zh" data-translation hidden>法国教堂以及城镇和村庄的广场上经常能看到她的雕像。</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Cette jeune fille née d’une famille de paysans de l’est de la France est une héroïne nationale.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>这位出生于法国东部农民家庭的少女，是一位民族英雄。</div>
+  </div><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Son épopée extraordinaire de 1429 à 1431 <strong class="term">a permis au</strong> pays de retrouver son indépendance et son unité <strong class="term">grâce à</strong> ses campagnes militaires victorieuses contre les ducs de Bourgogne et leurs alliés, les Anglais.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>1429至1431年的非凡传奇，<strong class="term">让国家得以</strong>重新获得独立与统一，这<strong class="term">得益于</strong>她对勃艮第公爵及其英格兰盟友的胜利军事行动。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr"><a class="related-term" href="/french-reading-site/article/brigitte-bardot/#sentence-9" title="再读一次 · Brigitte Bardot"><strong class="term">À l’âge de</strong><span class="sr-only">（再读一次 · Brigitte Bardot）</span></a> treize ans, Jeanne entend des voix célestes qui lui demandent de libérer le royaume occupé par les Anglais et d’installer le dauphin Charles VII sur le trône de France.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden><strong class="term">十三岁时</strong>，贞德听到天上的声音，要求她解放被英格兰人占领的王国，并让王太子查理七世登上法国王位。</div>
+  </div><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr"><a class="related-term" href="/french-reading-site/article/coluche/#sentence-7" title="再读一次 · Coluche"><strong class="term">Trois ans plus tard</strong><span class="sr-only">（再读一次 · Coluche）</span></a>, la jeune fille rassemble une armée de soldats enthousiastes, libère la ville d’Orléans alors <strong class="term">aux mains des</strong> ennemis et conduit finalement le dauphin à son sacre dans la cathédrale de Reims.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden><strong class="term">三年后</strong>，少女召集起一支热情的军队，解放当时<strong class="term">掌握在</strong>敌人手中的奥尔良，最终带领王太子到兰斯大教堂加冕。</div>
+  </div><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Après d’autres batailles, Jeanne est capturée près de Paris par les Bourguignons en juillet 1430.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden>又经历几场战斗后，贞德于1430年7月在巴黎附近被勃艮第人俘虏。</div>
+  </div><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">La jeune fille est emprisonnée puis <strong class="term">condamnée pour</strong> hérésie.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden>少女先被监禁，随后<strong class="term">因异端罪被判刑</strong>。</div>
+  </div><div class="sentence" id="sentence-7" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="6" aria-label="播放或暂停第 7 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Elle est brûlée vive sur une place de Rouen en mai 1431.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-7" aria-expanded="false" aria-label="显示第 7 句译文" data-label="第 7 句" title="显示第 7 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-7" hidden>1431年5月，她在鲁昂的一处广场上被活活烧死。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-8" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="7" aria-label="播放或暂停第 8 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Jeanne d’Arc, appelée aussi la pucelle d’Orléans, représente la victoire de la sincérité et de la foi contre la violence et l’injustice.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-8" aria-expanded="false" aria-label="显示第 8 句译文" data-label="第 8 句" title="显示第 8 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-8" hidden>圣女贞德又被称为“奥尔良少女”，代表真诚与信仰战胜暴力和不公。</div>
+  </div><div class="sentence" id="sentence-9" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="8" aria-label="播放或暂停第 9 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">À une période critique de l’histoire du pays, Jeanne la charismatique <strong class="term">a redonné l’espoir</strong> à son peuple.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-9" aria-expanded="false" aria-label="显示第 9 句译文" data-label="第 9 句" title="显示第 9 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-9" hidden>在国家历史的危急时期，富有感召力的贞德为人民<strong class="term">重新带来希望</strong>。</div>
+  </div><div class="sentence" id="sentence-10" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="9" aria-label="播放或暂停第 10 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Sa statue est souvent présente dans les églises de France ou sur les places des villes et villages.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-10" aria-expanded="false" aria-label="显示第 10 句译文" data-label="第 10 句" title="显示第 10 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-10" hidden>法国教堂以及城镇和村庄的广场上经常能看到她的雕像。</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « Jeanne d’Arc » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">La guerre de Cent Ans en quelques repères</h3><p class="culture-fr" lang="fr">La guerre de Cent Ans n’est pas une guerre continue de cent années exactement. Elle désigne une longue série de conflits entre les royaumes de France et d’Angleterre, du quatorzième au quinzième siècle, avec des trêves et des changements d’alliance. Les souverains anglais revendiquent la couronne de France, tandis que de grands princes français, notamment les Bourguignons, poursuivent leurs propres intérêts. Quand Jeanne d’Arc apparaît, le royaume est divisé et le pouvoir de Charles VII reste fragile. La levée du siège d’Orléans puis le sacre à Reims ont une importance militaire et symbolique. Ils ne terminent pas immédiatement la guerre, mais ils renforcent la légitimité du roi et redonnent confiance à son camp.</p><p class="culture-zh">百年战争并不是一场恰好连续一百年的战争。它指十四至十五世纪法兰西与英格兰王国之间的一长串冲突，其中有停战，也有联盟变化。英格兰君主声索法国王冠，勃艮第人等法国大领主则追求自身利益。贞德出现时，王国分裂，查理七世的权力仍然脆弱。解除奥尔良之围并在兰斯加冕，既有军事意义，也有象征意义。它们没有立刻结束战争，却增强了国王的正当性，也让支持者重拾信心。</p></article><article class="culture-item"><h3 lang="fr">Du procès à la réhabilitation</h3><p class="culture-fr" lang="fr">Jeanne est jugée à Rouen par un tribunal ecclésiastique dans un contexte profondément politique. Ses voix, son refus de se soumettre et le fait qu’elle porte des vêtements masculins sont discutés pendant les interrogatoires. Condamnée, elle est exécutée en 1431. Environ vingt-cinq ans plus tard, un nouveau procès annule la condamnation et la réhabilite. Plusieurs siècles passent encore avant qu’elle soit canonisée par l’Église catholique, en 1920. Ces étapes montrent que son image n’a jamais été fixe : prisonnière et hérétique pour ses juges, innocente réhabilitée, sainte, héroïne nationale ou symbole politique. Pour comprendre Jeanne, il faut donc distinguer la jeune femme historique, les documents des procès et les usages ultérieurs de sa mémoire.</p><p class="culture-zh">贞德在鲁昂由宗教法庭审判，但审判背景具有强烈政治性。审讯中，人们讨论她听到的声音、拒绝服从以及穿男性服装等问题。她被判罪并于1431年处死。大约二十五年后，新的审判撤销原判，为她平反。又过了几个世纪，天主教会才在1920年将她封圣。这些阶段说明她的形象从未固定：在审判者眼中是囚犯与异端，后来是获平反的无辜者、圣人、民族英雄或政治象征。理解贞德，需要区分历史上的年轻女性、审判文献与后世对其记忆的利用。</p></article><article class="culture-item"><h3 lang="fr">Une héroïne revendiquée par des camps opposés</h3><p class="culture-fr" lang="fr">Depuis le dix-neuvième siècle, des courants politiques très différents se réclament de Jeanne d’Arc. Certains mettent en avant sa foi catholique, d’autres son origine populaire, sa résistance à l’étranger ou sa fidélité au roi. La République elle-même peut célébrer son courage tout en restant laïque. Des fêtes, des statues, des films et des manuels scolaires sélectionnent chacun une partie de son histoire. Cette diversité explique pourquoi son nom apparaît encore dans les débats publics. Elle invite aussi à la prudence : utiliser un personnage comme symbole ne signifie pas raconter toute sa vie. Une lecture critique demande qui parle, quelles qualités sont choisies et quels éléments sont laissés de côté. Jeanne reste ainsi une figure historique, mais aussi un miroir des conflits de mémoire français.</p><p class="culture-zh">十九世纪以来，立场差异很大的政治力量都曾声称继承贞德。有人强调她的天主教信仰，有人强调平民出身、抵抗外敌或忠于国王。共和国本身也可以在保持世俗原则的同时歌颂她的勇气。节日、雕像、电影和教科书各自选择她历史的一部分。这种多样性解释了为什么她的名字至今仍出现在公共争论中。它也要求我们谨慎：把人物用作象征，并不等于讲述其完整人生。批判性阅读要追问是谁在说、选择了哪些品质、又略去了什么。贞德因此既是历史人物，也是法国记忆冲突的一面镜子。</p></article>
+        <article class="culture-item"><h3 lang="fr">La guerre de Cent Ans en quelques repères</h3><p class="culture-fr" lang="fr">La guerre de Cent Ans n’est pas une guerre continue de cent années exactement. Elle désigne une longue série de conflits entre les royaumes de France et d’Angleterre, du quatorzième au quinzième siècle, avec des trêves et des changements d’alliance. Les souverains anglais revendiquent la couronne de France, tandis que de grands princes français, notamment les Bourguignons, poursuivent leurs propres intérêts. Quand Jeanne d’Arc apparaît, le royaume est divisé et le pouvoir de Charles VII reste fragile. La levée du siège d’Orléans puis le sacre à Reims ont une importance militaire et symbolique. Ils ne terminent pas immédiatement la guerre, mais ils renforcent la légitimité du roi et redonnent confiance à son camp.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>百年战争并不是一场恰好连续一百年的战争。它指十四至十五世纪法兰西与英格兰王国之间的一长串冲突，其中有停战，也有联盟变化。英格兰君主声索法国王冠，勃艮第人等法国大领主则追求自身利益。贞德出现时，王国分裂，查理七世的权力仍然脆弱。解除奥尔良之围并在兰斯加冕，既有军事意义，也有象征意义。它们没有立刻结束战争，却增强了国王的正当性，也让支持者重拾信心。</p></article><article class="culture-item"><h3 lang="fr">Du procès à la réhabilitation</h3><p class="culture-fr" lang="fr">Jeanne est jugée à Rouen par un tribunal ecclésiastique dans un contexte profondément politique. Ses voix, son refus de se soumettre et le fait qu’elle porte des vêtements masculins sont discutés pendant les interrogatoires. Condamnée, elle est exécutée en 1431. Environ vingt-cinq ans plus tard, un nouveau procès annule la condamnation et la réhabilite. Plusieurs siècles passent encore avant qu’elle soit canonisée par l’Église catholique, en 1920. Ces étapes montrent que son image n’a jamais été fixe : prisonnière et hérétique pour ses juges, innocente réhabilitée, sainte, héroïne nationale ou symbole politique. Pour comprendre Jeanne, il faut donc distinguer la jeune femme historique, les documents des procès et les usages ultérieurs de sa mémoire.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>贞德在鲁昂由宗教法庭审判，但审判背景具有强烈政治性。审讯中，人们讨论她听到的声音、拒绝服从以及穿男性服装等问题。她被判罪并于1431年处死。大约二十五年后，新的审判撤销原判，为她平反。又过了几个世纪，天主教会才在1920年将她封圣。这些阶段说明她的形象从未固定：在审判者眼中是囚犯与异端，后来是获平反的无辜者、圣人、民族英雄或政治象征。理解贞德，需要区分历史上的年轻女性、审判文献与后世对其记忆的利用。</p></article><article class="culture-item"><h3 lang="fr">Une héroïne revendiquée par des camps opposés</h3><p class="culture-fr" lang="fr">Depuis le dix-neuvième siècle, des courants politiques très différents se réclament de Jeanne d’Arc. Certains mettent en avant sa foi catholique, d’autres son origine populaire, sa résistance à l’étranger ou sa fidélité au roi. La République elle-même peut célébrer son courage tout en restant laïque. Des fêtes, des statues, des films et des manuels scolaires sélectionnent chacun une partie de son histoire. Cette diversité explique pourquoi son nom apparaît encore dans les débats publics. Elle invite aussi à la prudence : utiliser un personnage comme symbole ne signifie pas raconter toute sa vie. Une lecture critique demande qui parle, quelles qualités sont choisies et quels éléments sont laissés de côté. Jeanne reste ainsi une figure historique, mais aussi un miroir des conflits de mémoire français.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>十九世纪以来，立场差异很大的政治力量都曾声称继承贞德。有人强调她的天主教信仰，有人强调平民出身、抵抗外敌或忠于国王。共和国本身也可以在保持世俗原则的同时歌颂她的勇气。节日、雕像、电影和教科书各自选择她历史的一部分。这种多样性解释了为什么她的名字至今仍出现在公共争论中。它也要求我们谨慎：把人物用作象征，并不等于讲述其完整人生。批判性阅读要追问是谁在说、选择了哪些品质、又略去了什么。贞德因此既是历史人物，也是法国记忆冲突的一面镜子。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/charles-de-gaulle/"><small>← 上一篇</small><strong lang="fr">Charles de Gaulle</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=history">返回“历史、制度”目录</a><a class="article-nav-link next" href="/french-reading-site/article/legion-honneur/"><small>下一篇 →</small><strong lang="fr">Légion d’honneur</strong></a></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"jeanne-darc","groups":[["Cette jeune fille née d’une famille de paysans de l’est de la France est une héroïne nationale.","Son épopée extraordinaire de 1429 à 1431 a permis au pays de retrouver son indépendance et son unité grâce à ses campagnes militaires victorieuses contre les ducs de Bourgogne et leurs alliés, les Anglais."],["À l’âge de treize ans, Jeanne entend des voix célestes qui lui demandent de libérer le royaume occupé par les Anglais et d’installer le dauphin Charles VII sur le trône de France.","Trois ans plus tard, la jeune fille rassemble une armée de soldats enthousiastes, libère la ville d’Orléans alors aux mains des ennemis et conduit finalement le dauphin à son sacre dans la cathédrale de Reims.","Après d’autres batailles, Jeanne est capturée près de Paris par les Bourguignons en juillet 1430.","La jeune fille est emprisonnée puis condamnée pour hérésie.","Elle est brûlée vive sur une place de Rouen en mai 1431."],["Jeanne d’Arc, appelée aussi la pucelle d’Orléans, représente la victoire de la sincérité et de la foi contre la violence et l’injustice.","À une période critique de l’histoire du pays, Jeanne la charismatique a redonné l’espoir à son peuple.","Sa statue est souvent présente dans les églises de France ou sur les places des villes et villages."]],"audioPack":{"chunks":["audio-packs/jeanne-darc/01.bin"],"segments":[{"start":0,"end":4.56},{"start":4.56,"end":15.888},{"start":15.888,"end":24.024},{"start":24.024,"end":33.696},{"start":33.696,"end":39.336},{"start":39.336,"end":42.504},{"start":42.504,"end":46.224},{"start":46.224,"end":53.712},{"start":53.712,"end":59.112},{"start":59.112,"end":63.384}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +288,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

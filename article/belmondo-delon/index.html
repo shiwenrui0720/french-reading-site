@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,109 @@
         <a class="back" href="/french-reading-site/?topic=people">← 返回“名人”目录</a>
         <div class="article-meta"><span class="level">B1</span><span>Célébrités · 名人</span></div>
         <h1 lang="fr">Belmondo et Delon</h1>
-        <p class="article-cn-title">贝尔蒙多与德隆 · 法语点读</p>
-        <p class="article-summary">两位气质相反的巨星，共同塑造了法国电影中的男性形象。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>贝尔蒙多与德隆</p>
+        <p class="article-summary">两位气质相反的巨星，共同塑造了法国电影中的男性形象。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">Il existe dans l’histoire du cinéma français quelques duos célèbres, formés par des couples d’acteurs ou d’actrices qui <strong class="term">ont marqué la mémoire collective</strong> : c’est le cas de Bourvil et de Louis de Funès dans La Grande Vadrouille (1966), mais aussi d’Alain Delon et de Jean-Paul Belmondo dans Borsalino (1970), un film qui raconte l’histoire de deux gangsters de Marseille dans les années 20.</span><span class="sentence-zh" data-translation hidden>法国电影史上有一些著名搭档，由给集体记忆<strong class="term">留下深刻印记</strong>的男女演员组合而成：例如《虎口脱险》（1966）中的布尔维尔和路易·德·菲奈斯，以及讲述二十世纪二十年代马赛两名黑帮分子故事的《江湖龙虎斗》（1970）中的阿兰·德隆和让-保罗·贝尔蒙多。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Un duo réussi est d’abord un duo où les qualités de chaque individualité <strong class="term">contribuent au succès</strong> et à la force du tandem.</span><span class="sentence-zh" data-translation hidden>成功的搭档首先意味着每个人的特质都能<strong class="term">促成组合的成功</strong>与力量。</span></button><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr"><strong class="term">En d’autres termes</strong>, Delon et Belmondo sont invincibles parce qu’ils sont associés.</span><span class="sentence-zh" data-translation hidden><strong class="term">换句话说</strong>，德隆和贝尔蒙多因为联手而所向披靡。</span></button><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr">L’autre dimension essentielle est dans le contraste qui est produit : les deux éléments du couple sont fondamentalement différents, ils ne se ressemblent pas, ils sont même <strong class="term">aux antipodes l’un de l’autre</strong>, mais ils <strong class="term">se complètent merveilleusement</strong> pour former un tout.</span><span class="sentence-zh" data-translation hidden>另一个关键维度是对比：两个人截然不同，彼此不像，甚至<strong class="term">处在两个极端</strong>，却能<strong class="term">极其完美地互补</strong>，组成一个整体。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">On ne peut pas en effet imaginer deux personnalités aussi distinctes : Delon est froid, mesuré, mystérieux, <strong class="term">de peu de mots</strong> et beau garçon ; Belmondo est chaleureux, spontané, franc, séducteur et beau parleur…</span><span class="sentence-zh" data-translation hidden>很难想象两个如此不同的人：德隆冷静、克制、神秘、<strong class="term">话不多</strong>而且英俊；贝尔蒙多热情、自发、坦率、迷人又能说会道……</span></button><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr"><strong class="term">Malgré toutes ces différences</strong>, ce que ces deux hommes <strong class="term">ont en commun</strong>, c’est leur talent d’acteurs, leur élégance, leur charme.</span><span class="sentence-zh" data-translation hidden><strong class="term">尽管有这些差异</strong>，两人却<strong class="term">共同拥有</strong>演员的才华、优雅与魅力。</span></button><button type="button" class="sentence" data-sentence="6" aria-pressed="false"><span class="sentence-no">07</span><span class="sentence-fr" lang="fr">Delon et Belmondo, pendant plusieurs décennies et dans des dizaines de films, ont ainsi incarné au cinéma deux portraits de la masculinité.</span><span class="sentence-zh" data-translation hidden>几十年来，德隆和贝尔蒙多通过数十部电影，在银幕上体现了两种男性气质。</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Il existe dans l’histoire du cinéma français quelques duos célèbres, formés par des couples d’acteurs ou d’actrices qui <strong class="term">ont marqué la mémoire collective</strong> : c’est le cas de Bourvil et de Louis de Funès dans La Grande Vadrouille (1966), mais aussi d’Alain Delon et de Jean-Paul Belmondo dans Borsalino (1970), un film qui raconte l’histoire de deux gangsters de Marseille dans les années 20.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>法国电影史上有一些著名搭档，由给集体记忆<strong class="term">留下深刻印记</strong>的男女演员组合而成：例如《虎口脱险》（1966）中的布尔维尔和路易·德·菲奈斯，以及讲述二十世纪二十年代马赛两名黑帮分子故事的《江湖龙虎斗》（1970）中的阿兰·德隆和让-保罗·贝尔蒙多。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Un duo réussi est d’abord un duo où les qualités de chaque individualité <strong class="term">contribuent au succès</strong> et à la force du tandem.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>成功的搭档首先意味着每个人的特质都能<strong class="term">促成组合的成功</strong>与力量。</div>
+  </div><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr"><strong class="term">En d’autres termes</strong>, Delon et Belmondo sont invincibles parce qu’ils sont associés.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden><strong class="term">换句话说</strong>，德隆和贝尔蒙多因为联手而所向披靡。</div>
+  </div><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">L’autre dimension essentielle est dans le contraste qui est produit : les deux éléments du couple sont fondamentalement différents, ils ne se ressemblent pas, ils sont même <strong class="term">aux antipodes l’un de l’autre</strong>, mais ils <strong class="term">se complètent merveilleusement</strong> pour former un tout.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden>另一个关键维度是对比：两个人截然不同，彼此不像，甚至<strong class="term">处在两个极端</strong>，却能<strong class="term">极其完美地互补</strong>，组成一个整体。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">On ne peut pas <a class="related-term" href="/french-reading-site/article/chateaux-loire/#sentence-6" title="再读一次 · Châteaux de la Loire">en effet<span class="sr-only">（再读一次 · Châteaux de la Loire）</span></a> imaginer deux personnalités aussi distinctes : Delon est froid, mesuré, mystérieux, <strong class="term">de peu de mots</strong> et beau garçon ; Belmondo est chaleureux, spontané, franc, séducteur et beau parleur…</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden>很难想象两个如此不同的人：德隆冷静、克制、神秘、<strong class="term">话不多</strong>而且英俊；贝尔蒙多热情、自发、坦率、迷人又能说会道……</div>
+  </div><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr"><strong class="term">Malgré toutes ces différences</strong>, ce que ces deux hommes <strong class="term">ont en commun</strong>, c’est leur talent d’acteurs, leur élégance, leur charme.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden><strong class="term">尽管有这些差异</strong>，两人却<strong class="term">共同拥有</strong>演员的才华、优雅与魅力。</div>
+  </div><div class="sentence" id="sentence-7" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="6" aria-label="播放或暂停第 7 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Delon et Belmondo, pendant plusieurs décennies et dans des dizaines de films, ont ainsi incarné au cinéma deux portraits de la masculinité.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-7" aria-expanded="false" aria-label="显示第 7 句译文" data-label="第 7 句" title="显示第 7 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-7" hidden>几十年来，德隆和贝尔蒙多通过数十部电影，在银幕上体现了两种男性气质。</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « Belmondo et Delon » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">Deux stars, deux présences</h3><p class="culture-fr" lang="fr">Jean-Paul Belmondo et Alain Delon appartiennent à la génération qui renouvelle le cinéma français à partir de la fin des années 1950. Belmondo impose une présence physique, mobile et souvent ironique ; il réalise volontiers ses cascades et passe du cinéma d’auteur au grand spectacle. Delon construit plutôt une beauté distante, un silence tendu et une élégance inquiétante, particulièrement efficaces dans le film policier. Les opposer est pratique, mais leurs carrières sont plus variées que ces deux étiquettes. Tous deux travaillent avec de grands réalisateurs et deviennent des vedettes populaires au-delà de la France. Leur duo fonctionne parce que le spectateur reconnaît immédiatement deux manières différentes d’occuper l’écran.</p><p class="culture-zh">让-保罗·贝尔蒙多与阿兰·德隆属于从二十世纪五十年代末开始革新法国电影的一代。贝尔蒙多形成了富有身体感、灵活且常带反讽的银幕气质；他乐于亲自完成特技，也能从作者电影转向商业大片。德隆则更多塑造疏离的美、紧张的沉默和略带危险的优雅，在警匪片中尤其有效。把两人对立起来很方便，但他们的演艺生涯其实比这些标签更丰富。两人都曾与重要导演合作，并成为跨越法国国界的大众明星。他们的组合之所以有效，是因为观众能立刻认出两种不同的银幕存在方式。</p></article><article class="culture-item"><h3 lang="fr">Le polar à la française</h3><p class="culture-fr" lang="fr">Le mot « polar » est une abréviation familière de roman ou de film policier. Dans le cinéma français, ce genre peut mêler enquête, gangsters, trahison, amitié masculine et critique sociale. Les décors urbains, les voitures, les costumes et les dialogues comptent souvent autant que l’intrigue. Borsalino regarde vers le Marseille des années 1930 et transforme ses deux héros en figures élégantes du milieu criminel. D’autres films de Delon ou de Belmondo montrent des policiers solitaires, des voyous séduisants ou des hommes poursuivis. Le polar permet ainsi d’explorer l’autorité, la loyauté et la violence tout en offrant un spectacle populaire. Il constitue une porte d’entrée utile pour comprendre une partie importante de l’imaginaire cinématographique français.</p><p class="culture-zh">“polar”是侦探小说或警匪电影的口语缩写。在法国电影中，这一类型可以混合调查、黑帮、背叛、男性友谊和社会批判。城市布景、汽车、服装和对白常常与情节同样重要。《江湖龙虎斗》回望二十世纪三十年代的马赛，把两位主角塑造成犯罪世界中衣着考究的人物。德隆或贝尔蒙多的其他影片还展现孤独的警察、迷人的混混和被追捕的男人。因此，polar 在提供大众娱乐的同时，也探索权威、忠诚与暴力。它是理解法国电影想象中重要部分的一个有用入口。</p></article><article class="culture-item"><h3 lang="fr">Une masculinité mise en scène</h3><p class="culture-fr" lang="fr">Le texte présente Delon et Belmondo comme deux portraits de la masculinité, mais un portrait de cinéma n’est jamais une nature fixe. Il résulte du jeu de l’acteur, du scénario, du costume, de la lumière, de la voix et du regard des spectateurs. Le héros silencieux et le charmeur bavard proposent deux façons d’être puissant, vulnérable ou désirable. Aujourd’hui, ces images peuvent être relues avec distance : que cachent-elles, quelles émotions autorisent-elles, et quelle place laissent-elles aux femmes ? Cette lecture ne retire rien au plaisir des films. Elle permet au contraire de voir comment une époque fabrique ses modèles, puis comment les générations suivantes les admirent, les discutent ou les transforment.</p><p class="culture-zh">文章把德隆和贝尔蒙多视为两种男性气质，但电影中的人物形象从来不是固定天性。它由演员表演、剧本、服装、光线、声音和观众目光共同产生。沉默的英雄和健谈的魅力人物，提出了两种表现力量、脆弱或吸引力的方式。今天，人们可以带着距离重新阅读这些形象：它们遮蔽了什么，允许男性表达哪些情绪，又给女性留下怎样的位置？这种阅读不会削弱观看电影的乐趣。相反，它帮助我们看到一个时代如何制造榜样，后来的世代又如何欣赏、讨论或改造它们。</p></article>
+        <article class="culture-item"><h3 lang="fr">Deux stars, deux présences</h3><p class="culture-fr" lang="fr">Jean-Paul Belmondo et Alain Delon appartiennent à la génération qui renouvelle le cinéma français à partir de la fin des années 1950. Belmondo impose une présence physique, mobile et souvent ironique ; il réalise volontiers ses cascades et passe du cinéma d’auteur au grand spectacle. Delon construit plutôt une beauté distante, un silence tendu et une élégance inquiétante, particulièrement efficaces dans le film policier. Les opposer est pratique, mais leurs carrières sont plus variées que ces deux étiquettes. Tous deux travaillent avec de grands réalisateurs et deviennent des vedettes populaires au-delà de la France. Leur duo fonctionne parce que le spectateur reconnaît immédiatement deux manières différentes d’occuper l’écran.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>让-保罗·贝尔蒙多与阿兰·德隆属于从二十世纪五十年代末开始革新法国电影的一代。贝尔蒙多形成了富有身体感、灵活且常带反讽的银幕气质；他乐于亲自完成特技，也能从作者电影转向商业大片。德隆则更多塑造疏离的美、紧张的沉默和略带危险的优雅，在警匪片中尤其有效。把两人对立起来很方便，但他们的演艺生涯其实比这些标签更丰富。两人都曾与重要导演合作，并成为跨越法国国界的大众明星。他们的组合之所以有效，是因为观众能立刻认出两种不同的银幕存在方式。</p></article><article class="culture-item"><h3 lang="fr">Le polar à la française</h3><p class="culture-fr" lang="fr">Le mot « polar » est une abréviation familière de roman ou de film policier. Dans le cinéma français, ce genre peut mêler enquête, gangsters, trahison, amitié masculine et critique sociale. Les décors urbains, les voitures, les costumes et les dialogues comptent souvent autant que l’intrigue. Borsalino regarde vers le Marseille des années 1930 et transforme ses deux héros en figures élégantes du milieu criminel. D’autres films de Delon ou de Belmondo montrent des policiers solitaires, des voyous séduisants ou des hommes poursuivis. Le polar permet ainsi d’explorer l’autorité, la loyauté et la violence tout en offrant un spectacle populaire. Il constitue une porte d’entrée utile pour comprendre une partie importante de l’imaginaire cinématographique français.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>“polar”是侦探小说或警匪电影的口语缩写。在法国电影中，这一类型可以混合调查、黑帮、背叛、男性友谊和社会批判。城市布景、汽车、服装和对白常常与情节同样重要。《江湖龙虎斗》回望二十世纪三十年代的马赛，把两位主角塑造成犯罪世界中衣着考究的人物。德隆或贝尔蒙多的其他影片还展现孤独的警察、迷人的混混和被追捕的男人。因此，polar 在提供大众娱乐的同时，也探索权威、忠诚与暴力。它是理解法国电影想象中重要部分的一个有用入口。</p></article><article class="culture-item"><h3 lang="fr">Une masculinité mise en scène</h3><p class="culture-fr" lang="fr">Le texte présente Delon et Belmondo comme deux portraits de la masculinité, mais un portrait de cinéma n’est jamais une nature fixe. Il résulte du jeu de l’acteur, du scénario, du costume, de la lumière, de la voix et du regard des spectateurs. Le héros silencieux et le charmeur bavard proposent deux façons d’être puissant, vulnérable ou désirable. Aujourd’hui, ces images peuvent être relues avec distance : que cachent-elles, quelles émotions autorisent-elles, et quelle place laissent-elles aux femmes ? Cette lecture ne retire rien au plaisir des films. Elle permet au contraire de voir comment une époque fabrique ses modèles, puis comment les générations suivantes les admirent, les discutent ou les transforment.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>文章把德隆和贝尔蒙多视为两种男性气质，但电影中的人物形象从来不是固定天性。它由演员表演、剧本、服装、光线、声音和观众目光共同产生。沉默的英雄和健谈的魅力人物，提出了两种表现力量、脆弱或吸引力的方式。今天，人们可以带着距离重新阅读这些形象：它们遮蔽了什么，允许男性表达哪些情绪，又给女性留下怎样的位置？这种阅读不会削弱观看电影的乐趣。相反，它帮助我们看到一个时代如何制造榜样，后来的世代又如何欣赏、讨论或改造它们。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/brigitte-bardot/"><small>← 上一篇</small><strong lang="fr">Brigitte Bardot</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=people">返回“名人”目录</a><a class="article-nav-link next" href="/french-reading-site/article/les-bleus/"><small>下一篇 →</small><strong lang="fr">Les Bleus</strong></a></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"belmondo-delon","groups":[["Il existe dans l’histoire du cinéma français quelques duos célèbres, formés par des couples d’acteurs ou d’actrices qui ont marqué la mémoire collective : c’est le cas de Bourvil et de Louis de Funès dans La Grande Vadrouille (1966), mais aussi d’Alain Delon et de Jean-Paul Belmondo dans Borsalino (1970), un film qui raconte l’histoire de deux gangsters de Marseille dans les années 20."],["Un duo réussi est d’abord un duo où les qualités de chaque individualité contribuent au succès et à la force du tandem.","En d’autres termes, Delon et Belmondo sont invincibles parce qu’ils sont associés.","L’autre dimension essentielle est dans le contraste qui est produit : les deux éléments du couple sont fondamentalement différents, ils ne se ressemblent pas, ils sont même aux antipodes l’un de l’autre, mais ils se complètent merveilleusement pour former un tout."],["On ne peut pas en effet imaginer deux personnalités aussi distinctes : Delon est froid, mesuré, mystérieux, de peu de mots et beau garçon ; Belmondo est chaleureux, spontané, franc, séducteur et beau parleur…","Malgré toutes ces différences, ce que ces deux hommes ont en commun, c’est leur talent d’acteurs, leur élégance, leur charme.","Delon et Belmondo, pendant plusieurs décennies et dans des dizaines de films, ont ainsi incarné au cinéma deux portraits de la masculinité."]],"audioPack":{"chunks":["audio-packs/belmondo-delon/01.bin"],"segments":[{"start":0,"end":19.632},{"start":19.632,"end":25.92},{"start":25.92,"end":30.696},{"start":30.696,"end":42.672},{"start":42.672,"end":54.888},{"start":54.888,"end":61.608},{"start":61.608,"end":68.976}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +273,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

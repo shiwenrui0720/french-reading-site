@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,114 @@
         <a class="back" href="/french-reading-site/?topic=history">← 返回“历史、制度”目录</a>
         <div class="article-meta"><span class="level">B1</span><span>Histoire, institutions · 历史、制度</span></div>
         <h1 lang="fr">Coq</h1>
-        <p class="article-cn-title">高卢雄鸡 · 法语点读</p>
-        <p class="article-summary">从拉丁双关到体育球衣，雄鸡成为法国最鲜活的象征之一。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>高卢雄鸡</p>
+        <p class="article-summary">从拉丁双关到体育球衣，雄鸡成为法国最鲜活的象征之一。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">Pour les Romains conquérants de la Gaule au premier siècle av. J.-C., ce « gallinacé », du latin gallina, poule, désignait aussi les Gaulois, gallus.</span><span class="sentence-zh" data-translation hidden>对公元前一世纪征服高卢的罗马人来说，这种“鸡形目动物”一词来自拉丁语gallina（母鸡），也指高卢人gallus。</span></button><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Depuis, le coq, onomatopée issue du latin coccus, est devenu <strong class="term">peu à peu</strong> l’un des emblèmes de la nation française : d’abord <strong class="term">au cours du</strong> Moyen Âge et de l’Ancien Régime, puis surtout pendant la Révolution.</span><span class="sentence-zh" data-translation hidden>此后，来自拉丁语coccus这一拟声词的“雄鸡”，<strong class="term">逐渐</strong>成为法兰西民族象征之一：先是<strong class="term">在中世纪和旧制度期间</strong>，后来尤其是在大革命时期。</span></button><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr">Napoléon préférait l’aigle, mais la IIIe République, en 1870, a définitivement consacré le coq en le plaçant sur la monnaie, les timbres et les uniformes.</span><span class="sentence-zh" data-translation hidden>拿破仑更喜欢鹰，但1870年建立的第三共和国通过把雄鸡放上货币、邮票和制服，最终确立了它的地位。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr">Le coq est partout présent en France : son chant matinal annonce l’aube, les girouettes <strong class="term">en forme de</strong> coq sur le clocher des églises indiquent la direction du vent.</span><span class="sentence-zh" data-translation hidden>雄鸡在法国无处不在：清晨啼鸣预告黎明，教堂钟楼上<strong class="term">雄鸡形状的</strong>风向标指示风向。</span></button><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">On le voit aussi sur les maillots des équipes sportives nationales qui <strong class="term">défendent l’honneur</strong> du pays.</span><span class="sentence-zh" data-translation hidden>国家运动队的球衣上也能看到它，运动员们以此<strong class="term">捍卫国家荣誉</strong>。</span></button><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr">Le cri du coq, rendu par l’onomatopée « cocorico », peut même signifier dans la langue <strong class="term">un excès de</strong> chauvinisme.</span><span class="sentence-zh" data-translation hidden>雄鸡叫声的拟声词“cocorico”在法语中甚至可以表示<strong class="term">过度的</strong>沙文主义。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="6" aria-pressed="false"><span class="sentence-no">07</span><span class="sentence-fr" lang="fr">L’image de cet animal n’est pas toujours flatteuse, le coq apparaît souvent en effet comme un esprit mâle et dominateur, arrogant et fier.</span><span class="sentence-zh" data-translation hidden>这种动物的形象并不总是讨喜；雄鸡确实常被视为男性化、支配欲强、傲慢而骄傲的性格。</span></button><button type="button" class="sentence" data-sentence="7" aria-pressed="false"><span class="sentence-no">08</span><span class="sentence-fr" lang="fr">Mais <strong class="term">on lui attribue</strong> également certains traits positifs dans lesquels les Français veulent bien <strong class="term">se reconnaître</strong> : combatif, exemplaire, courageux, tenace, indépendant.</span><span class="sentence-zh" data-translation hidden>不过，人们也<strong class="term">赋予它</strong>一些法国人愿意从中<strong class="term">认出自己</strong>的积极特征：好斗、堪为榜样、勇敢、坚韧、独立。</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Pour les Romains conquérants de la Gaule au premier siècle av. J.-C., ce « gallinacé », du latin gallina, poule, désignait aussi les Gaulois, gallus.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>对公元前一世纪征服高卢的罗马人来说，这种“鸡形目动物”一词来自拉丁语gallina（母鸡），也指高卢人gallus。</div>
+  </div><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Depuis, le coq, onomatopée issue du latin coccus, est devenu <strong class="term">peu à peu</strong> l’un des emblèmes de la nation française : d’abord <a class="related-term" href="/french-reading-site/article/charles-de-gaulle/#sentence-1" title="再读一次 · Charles de Gaulle"><strong class="term">au cours du</strong><span class="sr-only">（再读一次 · Charles de Gaulle）</span></a> Moyen Âge et de l’Ancien Régime, puis surtout pendant la Révolution.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>此后，来自拉丁语coccus这一拟声词的“雄鸡”，<strong class="term">逐渐</strong>成为法兰西民族象征之一：先是<strong class="term">在中世纪和旧制度期间</strong>，后来尤其是在大革命时期。</div>
+  </div><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Napoléon préférait l’aigle, mais la IIIe République, en 1870, a définitivement consacré le coq en le plaçant sur la monnaie, les timbres et les uniformes.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden>拿破仑更喜欢鹰，但1870年建立的第三共和国通过把雄鸡放上货币、邮票和制服，最终确立了它的地位。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Le coq est partout présent en France : son chant matinal annonce l’aube, les girouettes <strong class="term">en forme de</strong> coq sur le clocher des églises indiquent la direction du vent.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden>雄鸡在法国无处不在：清晨啼鸣预告黎明，教堂钟楼上<strong class="term">雄鸡形状的</strong>风向标指示风向。</div>
+  </div><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">On le voit aussi sur les maillots des équipes sportives nationales qui <strong class="term">défendent l’honneur</strong> du pays.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden>国家运动队的球衣上也能看到它，运动员们以此<strong class="term">捍卫国家荣誉</strong>。</div>
+  </div><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Le cri du coq, rendu par l’onomatopée « cocorico », peut même signifier dans la langue <strong class="term">un excès de</strong> chauvinisme.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden>雄鸡叫声的拟声词“cocorico”在法语中甚至可以表示<strong class="term">过度的</strong>沙文主义。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-7" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="6" aria-label="播放或暂停第 7 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">L’image de cet animal n’est pas toujours flatteuse, le coq apparaît souvent <a class="related-term" href="/french-reading-site/article/marseillaise/#sentence-2" title="再读一次 · Marseillaise">en effet<span class="sr-only">（再读一次 · Marseillaise）</span></a> comme un esprit mâle et dominateur, arrogant et fier.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-7" aria-expanded="false" aria-label="显示第 7 句译文" data-label="第 7 句" title="显示第 7 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-7" hidden>这种动物的形象并不总是讨喜；雄鸡确实常被视为男性化、支配欲强、傲慢而骄傲的性格。</div>
+  </div><div class="sentence" id="sentence-8" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="7" aria-label="播放或暂停第 8 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Mais <strong class="term">on lui attribue</strong> également certains traits positifs dans lesquels les Français veulent bien <strong class="term">se reconnaître</strong> : combatif, exemplaire, courageux, tenace, indépendant.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-8" aria-expanded="false" aria-label="显示第 8 句译文" data-label="第 8 句" title="显示第 8 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-8" hidden>不过，人们也<strong class="term">赋予它</strong>一些法国人愿意从中<strong class="term">认出自己</strong>的积极特征：好斗、堪为榜样、勇敢、坚韧、独立。</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « Coq » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">Un jeu de mots devenu symbole</h3><p class="culture-fr" lang="fr">Le rapprochement entre gallus, le Gaulois, et gallus, le coq, vient du latin. Il a fourni une image facile à reconnaître, même si l’histoire réelle du symbole est progressive et parfois discontinue. Les rois ont utilisé de nombreux animaux et signes ; la Révolution puis les républiques ont réinterprété le coq comme figure du peuple et de la vigilance. Contrairement à Marianne, il n’est pas l’emblème officiel défini par la Constitution. Il apparaît néanmoins sur des bâtiments, des monuments aux morts, des monnaies anciennes et des objets publics. Son efficacité tient à sa silhouette, à son chant et à son nom. Un simple jeu de langue a donc contribué à construire une représentation nationale durable, reprise ensuite selon les besoins de chaque époque.</p><p class="culture-zh">gallus既可指高卢人，也可指雄鸡，这种联系来自拉丁语。它提供了一个容易识别的形象，虽然这一象征的真实历史是逐渐形成、时有中断的。王室使用过许多动物和标志；大革命及后来的共和国则把雄鸡重新解释为人民与警觉的形象。与玛丽安娜不同，它不是宪法规定的官方国徽。不过，它仍出现在建筑、阵亡纪念碑、旧货币和公共物品上。它的效果来自醒目的轮廓、啼声与名称。一个语言双关就这样参与塑造了持久的国家形象，并被各个时代按自身需要重新使用。</p></article><article class="culture-item"><h3 lang="fr">Du clocher au terrain de sport</h3><p class="culture-fr" lang="fr">Le coq placé au sommet d’un clocher sert souvent de girouette. Sa position élevée lui permet d’indiquer la direction du vent, tandis que l’animal qui annonce le jour peut symboliser la vigilance. Dans le sport, le signe change de contexte : brodé sur un maillot, il rassemble joueurs et supporters autour d’une identité immédiatement visible. Les fédérations françaises l’emploient avec des styles graphiques différents, du dessin réaliste au logo très simplifié. Lors d’une victoire, le « cocorico » exprime une fierté joyeuse ; prononcé avec ironie, il critique une satisfaction nationale excessive. Le même mot peut donc célébrer et se moquer. Cette ambiguïté correspond bien à la place du coq, à la fois noble emblème et animal de basse-cour.</p><p class="culture-zh">钟楼顶端的雄鸡常常是风向标。它位于高处，可以指示风向；而这种宣告天明的动物也象征警觉。在体育中，符号进入另一种语境：绣在球衣上，它用一眼可见的身份把运动员和支持者团结起来。法国各体育协会以不同图形风格使用雄鸡，从写实图案到高度简化的标志。胜利时，“cocorico”表达喜悦的自豪；带讽刺语气时，它又批评过度的民族自满。同一个词因此既能庆祝，也能嘲讽。这种双重性很符合雄鸡的位置：它既是高贵象征，也是农家院里的动物。</p></article><article class="culture-item"><h3 lang="fr">Les symboles ne disent jamais tout</h3><p class="culture-fr" lang="fr">Une nation utilise plusieurs symboles parce qu’aucun ne peut résumer toute sa population. Le drapeau tricolore, Marianne, la devise républicaine, la Marseillaise et le coq n’insistent pas sur les mêmes valeurs. Le coq évoque volontiers le courage, le réveil et la combativité, mais il peut aussi suggérer la vanité ou la domination masculine. Les publicités, les caricatures et les supporters jouent avec ces significations contradictoires. Observer le contexte est donc essentiel : qui montre le coq, à quel public et dans quel but ? Un emblème sportif n’a pas exactement le même sens qu’une sculpture sur un monument de guerre. Apprendre à lire ces différences aide à dépasser l’idée d’un caractère national fixe et à comprendre comment les images sont continuellement négociées.</p><p class="culture-zh">一个国家会使用多个象征，因为没有任何一个能够概括全部人口。三色旗、玛丽安娜、共和国格言、《马赛曲》和雄鸡强调的价值并不相同。雄鸡常让人想到勇气、觉醒和战斗精神，也可能暗示虚荣或男性支配。广告、漫画和球迷会利用这些互相矛盾的含义。因此观察语境至关重要：是谁展示雄鸡，面向什么人，又为了什么目的？体育标志与战争纪念碑上的雕塑含义并不完全相同。学会阅读这些差异，有助于超越固定“民族性格”的想法，并理解图像如何不断被重新协商。</p></article>
+        <article class="culture-item"><h3 lang="fr">Un jeu de mots devenu symbole</h3><p class="culture-fr" lang="fr">Le rapprochement entre gallus, le Gaulois, et gallus, le coq, vient du latin. Il a fourni une image facile à reconnaître, même si l’histoire réelle du symbole est progressive et parfois discontinue. Les rois ont utilisé de nombreux animaux et signes ; la Révolution puis les républiques ont réinterprété le coq comme figure du peuple et de la vigilance. Contrairement à Marianne, il n’est pas l’emblème officiel défini par la Constitution. Il apparaît néanmoins sur des bâtiments, des monuments aux morts, des monnaies anciennes et des objets publics. Son efficacité tient à sa silhouette, à son chant et à son nom. Un simple jeu de langue a donc contribué à construire une représentation nationale durable, reprise ensuite selon les besoins de chaque époque.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>gallus既可指高卢人，也可指雄鸡，这种联系来自拉丁语。它提供了一个容易识别的形象，虽然这一象征的真实历史是逐渐形成、时有中断的。王室使用过许多动物和标志；大革命及后来的共和国则把雄鸡重新解释为人民与警觉的形象。与玛丽安娜不同，它不是宪法规定的官方国徽。不过，它仍出现在建筑、阵亡纪念碑、旧货币和公共物品上。它的效果来自醒目的轮廓、啼声与名称。一个语言双关就这样参与塑造了持久的国家形象，并被各个时代按自身需要重新使用。</p></article><article class="culture-item"><h3 lang="fr">Du clocher au terrain de sport</h3><p class="culture-fr" lang="fr">Le coq placé au sommet d’un clocher sert souvent de girouette. Sa position élevée lui permet d’indiquer la direction du vent, tandis que l’animal qui annonce le jour peut symboliser la vigilance. Dans le sport, le signe change de contexte : brodé sur un maillot, il rassemble joueurs et supporters autour d’une identité immédiatement visible. Les fédérations françaises l’emploient avec des styles graphiques différents, du dessin réaliste au logo très simplifié. Lors d’une victoire, le « cocorico » exprime une fierté joyeuse ; prononcé avec ironie, il critique une satisfaction nationale excessive. Le même mot peut donc célébrer et se moquer. Cette ambiguïté correspond bien à la place du coq, à la fois noble emblème et animal de basse-cour.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>钟楼顶端的雄鸡常常是风向标。它位于高处，可以指示风向；而这种宣告天明的动物也象征警觉。在体育中，符号进入另一种语境：绣在球衣上，它用一眼可见的身份把运动员和支持者团结起来。法国各体育协会以不同图形风格使用雄鸡，从写实图案到高度简化的标志。胜利时，“cocorico”表达喜悦的自豪；带讽刺语气时，它又批评过度的民族自满。同一个词因此既能庆祝，也能嘲讽。这种双重性很符合雄鸡的位置：它既是高贵象征，也是农家院里的动物。</p></article><article class="culture-item"><h3 lang="fr">Les symboles ne disent jamais tout</h3><p class="culture-fr" lang="fr">Une nation utilise plusieurs symboles parce qu’aucun ne peut résumer toute sa population. Le drapeau tricolore, Marianne, la devise républicaine, la Marseillaise et le coq n’insistent pas sur les mêmes valeurs. Le coq évoque volontiers le courage, le réveil et la combativité, mais il peut aussi suggérer la vanité ou la domination masculine. Les publicités, les caricatures et les supporters jouent avec ces significations contradictoires. Observer le contexte est donc essentiel : qui montre le coq, à quel public et dans quel but ? Un emblème sportif n’a pas exactement le même sens qu’une sculpture sur un monument de guerre. Apprendre à lire ces différences aide à dépasser l’idée d’un caractère national fixe et à comprendre comment les images sont continuellement négociées.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>一个国家会使用多个象征，因为没有任何一个能够概括全部人口。三色旗、玛丽安娜、共和国格言、《马赛曲》和雄鸡强调的价值并不相同。雄鸡常让人想到勇气、觉醒和战斗精神，也可能暗示虚荣或男性支配。广告、漫画和球迷会利用这些互相矛盾的含义。因此观察语境至关重要：是谁展示雄鸡，面向什么人，又为了什么目的？体育标志与战争纪念碑上的雕塑含义并不完全相同。学会阅读这些差异，有助于超越固定“民族性格”的想法，并理解图像如何不断被重新协商。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/clocher/"><small>← 上一篇</small><strong lang="fr">Clocher</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=history">返回“历史、制度”目录</a><a class="article-nav-link next" href="/french-reading-site/article/charles-de-gaulle/"><small>下一篇 →</small><strong lang="fr">Charles de Gaulle</strong></a></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"coq","groups":[["Pour les Romains conquérants de la Gaule au premier siècle av. J.-C., ce « gallinacé », du latin gallina, poule, désignait aussi les Gaulois, gallus.","Depuis, le coq, onomatopée issue du latin coccus, est devenu peu à peu l’un des emblèmes de la nation française : d’abord au cours du Moyen Âge et de l’Ancien Régime, puis surtout pendant la Révolution.","Napoléon préférait l’aigle, mais la IIIe République, en 1870, a définitivement consacré le coq en le plaçant sur la monnaie, les timbres et les uniformes."],["Le coq est partout présent en France : son chant matinal annonce l’aube, les girouettes en forme de coq sur le clocher des églises indiquent la direction du vent.","On le voit aussi sur les maillots des équipes sportives nationales qui défendent l’honneur du pays.","Le cri du coq, rendu par l’onomatopée « cocorico », peut même signifier dans la langue un excès de chauvinisme."],["L’image de cet animal n’est pas toujours flatteuse, le coq apparaît souvent en effet comme un esprit mâle et dominateur, arrogant et fier.","Mais on lui attribue également certains traits positifs dans lesquels les Français veulent bien se reconnaître : combatif, exemplaire, courageux, tenace, indépendant."]],"audioPack":{"chunks":["audio-packs/coq/01.bin"],"segments":[{"start":0,"end":9.216},{"start":9.216,"end":19.872},{"start":19.872,"end":29.256},{"start":29.256,"end":37.152},{"start":37.152,"end":41.688},{"start":41.688,"end":48.576},{"start":48.576,"end":55.8},{"start":55.8,"end":65.376}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +278,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

@@ -1,5 +1,6 @@
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { escapeHtml, readerScript, renderSentence, translationButton } from './reader.mjs';
 import { loadSiteData, ROOT } from './site-data.mjs';
 
 const BASE = '/french-reading-site';
@@ -24,28 +25,6 @@ const topic = data.topics.find((item) => item.id === article?.topic);
 if (!article || !topic) {
   throw new Error(`Unknown article id: ${articleId}`);
 }
-
-const escapeHtml = (value) => String(value)
-  .replaceAll('&', '&amp;')
-  .replaceAll('<', '&lt;')
-  .replaceAll('>', '&gt;')
-  .replaceAll('"', '&quot;')
-  .replaceAll("'", '&#39;');
-
-const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const emphasize = (sentence) => {
-  const terms = [...(article.highlights || [])].sort((a, b) => b.length - a.length);
-  if (!terms.length) return escapeHtml(sentence);
-  const expression = new RegExp(`(${terms.map(escapeRegExp).join('|')})`, 'g');
-  return sentence
-    .split(expression)
-    .map((part) => terms.includes(part)
-      ? `<strong class="term">${escapeHtml(part)}</strong>`
-      : escapeHtml(part))
-    .join('');
-};
-const richChinese = (translation) => escapeHtml(translation)
-  .replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
 
 const articleIndex = data.articleOrder.indexOf(article.id);
 const previousArticle = articleIndex > 0
@@ -76,12 +55,12 @@ let sentenceIndex = 0;
 const readingBlocks = article.groups.map((group) => {
   const sentences = group.map((sentence) => {
     const index = sentenceIndex++;
-    return `<button type="button" class="sentence" data-sentence="${index}" aria-pressed="false"><span class="sentence-no">${String(index + 1).padStart(2, '0')}</span><span class="sentence-fr" lang="fr">${emphasize(sentence)}</span><span class="sentence-zh" data-translation hidden>${richChinese(article.sentenceTranslations[index])}</span></button>`;
+    return renderSentence({ article, sentence, index, base: BASE });
   }).join('');
   return `<section class="reader-block">${sentences}</section>`;
 }).join('');
 
-const cultureBlocks = article.culture.map((item) => `<article class="culture-item"><h3 lang="fr">${escapeHtml(item.title)}</h3><p class="culture-fr" lang="fr">${escapeHtml(item.fr)}</p><p class="culture-zh">${escapeHtml(item.zh)}</p></article>`).join('');
+const cultureBlocks = article.culture.map((item, index) => `<article class="culture-item"><h3 lang="fr">${escapeHtml(item.title)}</h3><p class="culture-fr" lang="fr">${escapeHtml(item.fr)}</p>${translationButton('culture-translation-' + index, '第 ' + (index + 1) + ' 段文化拓展')}<p class="culture-zh" id="culture-translation-${index}" hidden>${escapeHtml(item.zh)}</p></article>`).join('');
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -131,8 +110,9 @@ const html = `<!doctype html>
         <a class="back" href="${BASE}/?topic=${encodeURIComponent(article.topic)}">← 返回“${escapeHtml(topic.zh)}”目录</a>
         <div class="article-meta"><span class="level">${article.level}</span><span>${escapeHtml(topic.fr)} · ${escapeHtml(topic.zh)}</span></div>
         <h1 lang="fr">${escapeHtml(article.title)}</h1>
-        <p class="article-cn-title">${escapeHtml(article.chineseTitle)} · 法语点读</p>
-        <p class="article-summary">${escapeHtml(article.summary)} 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        ${translationButton('title-translation', '标题')}
+        <p class="article-cn-title" id="title-translation" hidden>${escapeHtml(article.chineseTitle)}</p>
+        <p class="article-summary">${escapeHtml(article.summary)} 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
@@ -151,10 +131,11 @@ const html = `<!doctype html>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    ${readerScript}
     const BASE=${JSON.stringify(BASE)},ARTICLE=${clientArticle},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -162,8 +143,32 @@ const html = `<!doctype html>
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

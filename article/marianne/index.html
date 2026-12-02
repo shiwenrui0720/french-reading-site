@@ -134,6 +134,25 @@
 .article-head-visual{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:390px;margin:10px 0 28px;padding:28px 34px 38px;border-radius:28px;color:#fff;background:#2f1d21 var(--hero-image) center/cover no-repeat;box-shadow:0 24px 64px rgba(55,35,29,.2)}.article-head-visual::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(25,16,18,.93) 0%,rgba(25,16,18,.72) 42%,rgba(25,16,18,.25) 76%,rgba(25,16,18,.12) 100%)}.article-head-visual>*{position:relative;z-index:1}.article-head-visual .back{margin-bottom:auto;color:rgba(255,255,255,.8)}.article-head-visual .back:hover{color:#fff}.article-head-visual .article-meta{color:rgba(255,255,255,.78)}.article-head-visual .level{background:#fff;color:var(--wine-deep)}.article-head-visual h1{max-width:570px;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.3)}.article-head-visual .article-cn-title{color:#f1cbd3}.article-head-visual .article-summary{max-width:570px;color:rgba(255,255,255,.86);text-shadow:0 1px 12px rgba(0,0,0,.35)}@media(max-width:720px){.article-head-visual{min-height:360px;padding:22px 22px 28px;background-position:62% center}.article-head-visual::after{background:linear-gradient(90deg,rgba(25,16,18,.92),rgba(25,16,18,.58))}}@media(max-width:520px){.article-head-visual{min-height:390px;border-radius:22px}.article-head-visual h1{font-size:52px}.article-head-visual .article-summary{font-size:14px;line-height:1.65}}
 .site-legal{margin:52px 6px 0;padding:20px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.85;text-align:left}.site-legal strong{display:block;margin-bottom:5px;color:var(--ink);font-size:13px}.site-legal p{margin:0}
 .article-navigation{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:26px 0 0}.article-nav-link{display:flex;flex-direction:column;justify-content:center;min-height:78px;padding:14px 17px;border:1px solid var(--line);border-radius:16px;background:rgba(255,253,248,.72);color:var(--ink);text-decoration:none}.article-nav-link:hover{border-color:rgba(118,39,58,.45);background:#fff}.article-nav-link.next{text-align:right}.article-nav-link small{margin-bottom:5px;color:var(--muted);font-size:11px;letter-spacing:.08em}.article-nav-link strong{font:italic 400 18px/1.25 Georgia,serif}.article-topic-link{display:grid;place-items:center;padding:12px 18px;border-radius:16px;color:var(--wine);background:var(--soft);font-size:13px;font-weight:700;text-align:center;text-decoration:none}@media(max-width:620px){.article-navigation{grid-template-columns:1fr 1fr}.article-topic-link{grid-column:1/-1;grid-row:2}.article-nav-link strong{font-size:16px}}
+
+    .sentence { grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 12px; scroll-margin-top: 105px; }
+    .sentence:target { border-color: var(--wine); background: var(--soft); }
+    .sentence-fr { cursor: pointer; overflow-wrap: anywhere; }
+    .sentence-fr .term { background: none; border: 0; }
+    .sentence-zh { grid-column: 2 / -1; }
+    [hidden] { display: none !important; }
+    .sentence-play, .translation-button {
+      display: inline-grid; place-items: center; min-width: 44px; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--wine-deep);
+    }
+    .translation-button svg { width: 20px; height: 20px; }
+    .translation-button[aria-expanded="true"], .sentence-play[aria-pressed="true"] { background: var(--wine); color: white; }
+    .article-head > .translation-button { align-self: flex-start; margin-top: 12px; }
+    .culture-item > .translation-button { margin-bottom: 8px; }
+    .related-term { color: var(--wine-deep); text-decoration: underline; text-underline-offset: .18em; }
+    .related-term:hover { background: var(--soft); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 520px) { .sentence { gap: 8px; scroll-margin-top: 12px; } }
 </style>
 </head>
 <body>
@@ -144,30 +163,119 @@
         <a class="back" href="/french-reading-site/?topic=history">← 返回“历史、制度”目录</a>
         <div class="article-meta"><span class="level">B1</span><span>Histoire, institutions · 历史、制度</span></div>
         <h1 lang="fr">Marianne</h1>
-        <p class="article-cn-title">玛丽安娜 · 法语点读</p>
-        <p class="article-summary">自由女神、弗里吉亚帽与市政厅半身像共同构成共和国的面孔。 单击播放或暂停；双击句子显示对应中文；粗体标出重点表达及其中文对应。</p>
+        <button type="button" class="translation-button" data-show-translation aria-controls="title-translation" aria-expanded="false" aria-label="显示标题译文" data-label="标题" title="显示标题译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+        <p class="article-cn-title" id="title-translation" hidden>玛丽安娜</p>
+        <p class="article-summary">自由女神、弗里吉亚帽与市政厅半身像共同构成共和国的面孔。 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
         <div class="speed"><span>语速</span><div class="speed-group"><button type="button" data-speed="0.85">0.85× 慢速</button><button type="button" data-speed="1" class="active">1× 自然</button></div></div>
         <div class="status"><span class="dot"></span><span data-status>准备就绪</span></div>
       </section>
-      <section><section class="reader-block"><button type="button" class="sentence" data-sentence="0" aria-pressed="false"><span class="sentence-no">01</span><span class="sentence-fr" lang="fr">Le buste de Marianne est présent dans toutes les mairies françaises, les écoles, <strong class="term">ainsi que</strong> dans de nombreux édifices officiels.</span><span class="sentence-zh" data-translation hidden>玛丽安娜半身像出现在法国所有市政厅、学校，<strong class="term">以及</strong>许多官方建筑中。</span></button><button type="button" class="sentence" data-sentence="1" aria-pressed="false"><span class="sentence-no">02</span><span class="sentence-fr" lang="fr">Marianne est aussi représentée sur les timbres-poste et, jusqu’à récemment, sur les pièces de monnaie.</span><span class="sentence-zh" data-translation hidden>玛丽安娜也出现在邮票上，直到不久前还出现在硬币上。</span></button><button type="button" class="sentence" data-sentence="2" aria-pressed="false"><span class="sentence-no">03</span><span class="sentence-fr" lang="fr">Ce personnage symbolise la France, la République et la principale de ses valeurs : la liberté.</span><span class="sentence-zh" data-translation hidden>这个人物象征法国、共和国及其最重要的价值：自由。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="3" aria-pressed="false"><span class="sentence-no">04</span><span class="sentence-fr" lang="fr">L’origine de Marianne <strong class="term">remonte à</strong> la Révolution française et plus particulièrement à 1792, <strong class="term">lorsque</strong> la République a été proclamée.</span><span class="sentence-zh" data-translation hidden>玛丽安娜的起源<strong class="term">可以追溯到</strong>法国大革命，尤其是1792年共和国宣布成立<strong class="term">之时</strong>。</span></button><button type="button" class="sentence" data-sentence="4" aria-pressed="false"><span class="sentence-no">05</span><span class="sentence-fr" lang="fr">Marianne porte un bonnet phrygien, comme la plupart des révolutionnaires à cette époque.</span><span class="sentence-zh" data-translation hidden>玛丽安娜像当时多数革命者一样戴着弗里吉亚帽。</span></button><button type="button" class="sentence" data-sentence="5" aria-pressed="false"><span class="sentence-no">06</span><span class="sentence-fr" lang="fr">Le bonnet phrygien est <strong class="term">une référence aux</strong> esclaves affranchis sous l’Empire romain, qui portaient ce bonnet <strong class="term">pour marquer</strong> leur liberté retrouvée.</span><span class="sentence-zh" data-translation hidden>弗里吉亚帽<strong class="term">指向</strong>罗马帝国时期获得自由的奴隶；他们佩戴这种帽子，<strong class="term">以标志</strong>重获自由。</span></button><button type="button" class="sentence" data-sentence="6" aria-pressed="false"><span class="sentence-no">07</span><span class="sentence-fr" lang="fr">Au 18e siècle, Marianne était un prénom très fréquent en France, il associe Marie, la mère du Christ, et Anne, la mère de Marie.</span><span class="sentence-zh" data-translation hidden>十八世纪，Marianne是法国非常常见的名字，它结合了基督之母Marie与Marie之母Anne。</span></button></section><section class="reader-block"><button type="button" class="sentence" data-sentence="7" aria-pressed="false"><span class="sentence-no">08</span><span class="sentence-fr" lang="fr">Le tableau d’Eugène Delacroix, La Liberté guidant le peuple, de 1831, représente Marianne combattant avec le peuple parisien pendant les trois journées révolutionnaires de juillet 1830.</span><span class="sentence-zh" data-translation hidden>欧仁·德拉克罗瓦1831年的画作《自由引导人民》，表现玛丽安娜在1830年七月革命的三天中与巴黎人民共同战斗。</span></button><button type="button" class="sentence" data-sentence="8" aria-pressed="false"><span class="sentence-no">09</span><span class="sentence-fr" lang="fr">Plus récemment, des Françaises célèbres <strong class="term">ont servi de modèles</strong> au buste de Marianne : les actrices Brigitte Bardot et Catherine Deneuve, la chanteuse Mireille Mathieu, la mannequin de mode et actrice Laetitia Casta.</span><span class="sentence-zh" data-translation hidden>近现代，一些著名法国女性曾<strong class="term">成为玛丽安娜半身像的原型</strong>：演员碧姬·芭铎与凯瑟琳·德纳芙、歌手米雷耶·马蒂厄，以及模特兼演员莱蒂西娅·卡斯塔。</span></button></section></section>
+      <section><section class="reader-block"><div class="sentence" id="sentence-1" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="0" aria-label="播放或暂停第 1 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Le buste de Marianne est présent dans toutes les mairies françaises, les écoles, <a class="related-term" href="/french-reading-site/article/truffes/#sentence-5" title="再读一次 · Truffes"><strong class="term">ainsi que</strong><span class="sr-only">（再读一次 · Truffes）</span></a> dans de nombreux édifices officiels.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-1" aria-expanded="false" aria-label="显示第 1 句译文" data-label="第 1 句" title="显示第 1 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-1" hidden>玛丽安娜半身像出现在法国所有市政厅、学校，<strong class="term">以及</strong>许多官方建筑中。</div>
+  </div><div class="sentence" id="sentence-2" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="1" aria-label="播放或暂停第 2 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Marianne est aussi représentée sur les timbres-poste et, <a class="related-term" href="/french-reading-site/article/napoleon/#sentence-6" title="再读一次 · Napoléon">jusqu’à récemment<span class="sr-only">（再读一次 · Napoléon）</span></a>, sur les pièces de monnaie.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-2" aria-expanded="false" aria-label="显示第 2 句译文" data-label="第 2 句" title="显示第 2 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-2" hidden>玛丽安娜也出现在邮票上，直到不久前还出现在硬币上。</div>
+  </div><div class="sentence" id="sentence-3" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="2" aria-label="播放或暂停第 3 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Ce personnage symbolise la France, la République et la principale de ses valeurs : la liberté.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-3" aria-expanded="false" aria-label="显示第 3 句译文" data-label="第 3 句" title="显示第 3 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-3" hidden>这个人物象征法国、共和国及其最重要的价值：自由。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-4" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="3" aria-label="播放或暂停第 4 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">L’origine de Marianne <strong class="term">remonte à</strong> la Révolution française et <a class="related-term" href="/french-reading-site/article/les-bleus/#sentence-1" title="再读一次 · Les Bleus">plus particulièrement<span class="sr-only">（再读一次 · Les Bleus）</span></a> à 1792, <strong class="term">lorsque</strong> la République a été proclamée.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-4" aria-expanded="false" aria-label="显示第 4 句译文" data-label="第 4 句" title="显示第 4 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-4" hidden>玛丽安娜的起源<strong class="term">可以追溯到</strong>法国大革命，尤其是1792年共和国宣布成立<strong class="term">之时</strong>。</div>
+  </div><div class="sentence" id="sentence-5" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="4" aria-label="播放或暂停第 5 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Marianne porte un bonnet phrygien, comme la plupart des révolutionnaires à cette époque.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-5" aria-expanded="false" aria-label="显示第 5 句译文" data-label="第 5 句" title="显示第 5 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-5" hidden>玛丽安娜像当时多数革命者一样戴着弗里吉亚帽。</div>
+  </div><div class="sentence" id="sentence-6" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="5" aria-label="播放或暂停第 6 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Le bonnet phrygien est <strong class="term">une référence aux</strong> esclaves affranchis sous l’Empire romain, qui portaient ce bonnet <strong class="term">pour marquer</strong> leur liberté retrouvée.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-6" aria-expanded="false" aria-label="显示第 6 句译文" data-label="第 6 句" title="显示第 6 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-6" hidden>弗里吉亚帽<strong class="term">指向</strong>罗马帝国时期获得自由的奴隶；他们佩戴这种帽子，<strong class="term">以标志</strong>重获自由。</div>
+  </div><div class="sentence" id="sentence-7" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="6" aria-label="播放或暂停第 7 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Au 18e siècle, Marianne était un prénom très fréquent en France, il associe Marie, la mère du Christ, et Anne, la mère de Marie.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-7" aria-expanded="false" aria-label="显示第 7 句译文" data-label="第 7 句" title="显示第 7 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-7" hidden>十八世纪，Marianne是法国非常常见的名字，它结合了基督之母Marie与Marie之母Anne。</div>
+  </div></section><section class="reader-block"><div class="sentence" id="sentence-8" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="7" aria-label="播放或暂停第 8 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Le tableau d’Eugène Delacroix, La Liberté guidant le peuple, de 1831, représente Marianne combattant avec le peuple parisien pendant les trois journées révolutionnaires de juillet 1830.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-8" aria-expanded="false" aria-label="显示第 8 句译文" data-label="第 8 句" title="显示第 8 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-8" hidden>欧仁·德拉克罗瓦1831年的画作《自由引导人民》，表现玛丽安娜在1830年七月革命的三天中与巴黎人民共同战斗。</div>
+  </div><div class="sentence" id="sentence-9" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="8" aria-label="播放或暂停第 9 句" aria-pressed="false">▶</button>
+    <span class="sentence-fr" lang="fr">Plus récemment, des Françaises célèbres <strong class="term">ont servi de modèles</strong> au buste de Marianne : les actrices Brigitte Bardot et Catherine Deneuve, la chanteuse Mireille Mathieu, la mannequin de mode et actrice Laetitia Casta.</span>
+    <button type="button" class="translation-button" data-show-translation aria-controls="translation-9" aria-expanded="false" aria-label="显示第 9 句译文" data-label="第 9 句" title="显示第 9 句译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>
+    <div class="sentence-zh" id="translation-9" hidden>近现代，一些著名法国女性曾<strong class="term">成为玛丽安娜半身像的原型</strong>：演员碧姬·芭铎与凯瑟琳·德纳芙、歌手米雷耶·马蒂厄，以及模特兼演员莱蒂西娅·卡斯塔。</div>
+  </div></section></section>
       <section class="culture">
         <p class="culture-kicker">Culture en contexte</p>
         <h2>从 « Marianne » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
-        <article class="culture-item"><h3 lang="fr">Une allégorie plutôt qu’une personne</h3><p class="culture-fr" lang="fr">Marianne n’a pas de biographie unique parce qu’elle est une allégorie, c’est-à-dire une idée représentée sous une forme humaine. Les artistes lui donnent un visage de femme, un bonnet phrygien, parfois une pique, un drapeau ou un sein découvert. Chaque attribut propose une lecture : liberté, révolution, courage, République nourricière ou vigilance citoyenne. Son apparence change selon les régimes et les sensibilités. Elle peut être combative sur une affiche, solennelle dans une mairie ou familière sur un timbre. Cette souplesse explique sa durée. Au lieu d’imposer un portrait définitif de la France, Marianne offre une figure que chaque époque peut redessiner. Lire une image de Marianne demande donc d’observer la posture, les vêtements, les objets et le contexte de diffusion.</p><p class="culture-zh">玛丽安娜没有唯一传记，因为她是一种寓意，也就是用人的形象表现一个理念。艺术家赋予她女性面孔、弗里吉亚帽，有时还有长矛、旗帜或裸露的胸部。每种属性都提供一种理解：自由、革命、勇气、养育人民的共和国或公民警觉。她的外观随政体和时代感受而改变。海报上她可以充满战斗性，市政厅里庄严，邮票上则亲切。这种灵活性解释了她为何长久存在。玛丽安娜并不强加一张永恒的法国肖像，而是让每个时代重新绘制。阅读她的图像，需要观察姿势、服装、物品和传播语境。</p></article><article class="culture-item"><h3 lang="fr">Le bonnet phrygien et la liberté</h3><p class="culture-fr" lang="fr">Le bonnet rouge est devenu un signe révolutionnaire à la fin du dix-huitième siècle. Les révolutionnaires le rapprochent du bonnet porté dans l’Antiquité par des esclaves affranchis, même si l’histoire exacte des formes est plus complexe. Il rend la liberté immédiatement visible sur une tête humaine. Pendant certaines périodes, les autorités préfèrent une Marianne sans bonnet, jugée plus calme et plus institutionnelle ; dans d’autres, le bonnet souligne l’énergie populaire. Aujourd’hui encore, il apparaît dans le logo de la République française et lors de cérémonies ou de manifestations. Un vêtement très simple peut donc porter une longue mémoire politique. Comme tous les symboles, il change de sens selon celui qui le porte, le lieu où il apparaît et le public qui le regarde.</p><p class="culture-zh">红色帽子在十八世纪末成为革命标志。革命者把它同古代获释奴隶佩戴的帽子联系起来，虽然具体形制的历史更复杂。它让“自由”在人的头顶变得一眼可见。某些时期，官方偏好不戴帽、更安静而制度化的玛丽安娜；另一些时期，帽子则突出人民的力量。今天它仍出现在法兰西共和国标识、典礼或示威中。一件非常简单的服饰由此承载漫长政治记忆。像所有象征一样，它的意义取决于佩戴者、出现地点与观看者。</p></article><article class="culture-item"><h3 lang="fr">Des bustes différents dans les mairies</h3><p class="culture-fr" lang="fr">La présence d’un buste dans la salle du conseil municipal rappelle que la commune agit au nom de la République. Il n’existe pourtant pas un modèle obligatoire unique. Les mairies peuvent choisir des œuvres classiques, contemporaines ou inspirées par des personnalités connues. L’idée de faire élire une célébrité comme modèle a surtout été portée par des associations et des fabricants ; elle ne constitue pas une procédure officielle de l’État. Cette nuance est importante, car elle distingue une tradition médiatique d’une règle républicaine. Certaines communes commandent aujourd’hui des Marianne plus diverses ou utilisent des créations locales. Comparer plusieurs bustes révèle donc autant les goûts d’une époque que l’évolution de la représentation des femmes, de la citoyenneté et de la nation.</p><p class="culture-zh">市议会厅中的半身像提醒人们，市镇以共和国名义行事。但并不存在一个强制统一的造型。市政厅可以选择古典、当代或受知名人物启发的作品。推选名人作为原型的做法主要由协会和制造商推动，并不是国家的正式程序。这一点很重要，因为它区分了媒体传统与共和国规则。今天有些市镇委托创作更多元的玛丽安娜，或采用本地艺术家的作品。比较不同半身像，不仅能看出时代审美，也能看见女性、公民身份与国家形象如何变化。</p></article>
+        <article class="culture-item"><h3 lang="fr">Une allégorie plutôt qu’une personne</h3><p class="culture-fr" lang="fr">Marianne n’a pas de biographie unique parce qu’elle est une allégorie, c’est-à-dire une idée représentée sous une forme humaine. Les artistes lui donnent un visage de femme, un bonnet phrygien, parfois une pique, un drapeau ou un sein découvert. Chaque attribut propose une lecture : liberté, révolution, courage, République nourricière ou vigilance citoyenne. Son apparence change selon les régimes et les sensibilités. Elle peut être combative sur une affiche, solennelle dans une mairie ou familière sur un timbre. Cette souplesse explique sa durée. Au lieu d’imposer un portrait définitif de la France, Marianne offre une figure que chaque époque peut redessiner. Lire une image de Marianne demande donc d’observer la posture, les vêtements, les objets et le contexte de diffusion.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-0" aria-expanded="false" aria-label="显示第 1 段文化拓展译文" data-label="第 1 段文化拓展" title="显示第 1 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-0" hidden>玛丽安娜没有唯一传记，因为她是一种寓意，也就是用人的形象表现一个理念。艺术家赋予她女性面孔、弗里吉亚帽，有时还有长矛、旗帜或裸露的胸部。每种属性都提供一种理解：自由、革命、勇气、养育人民的共和国或公民警觉。她的外观随政体和时代感受而改变。海报上她可以充满战斗性，市政厅里庄严，邮票上则亲切。这种灵活性解释了她为何长久存在。玛丽安娜并不强加一张永恒的法国肖像，而是让每个时代重新绘制。阅读她的图像，需要观察姿势、服装、物品和传播语境。</p></article><article class="culture-item"><h3 lang="fr">Le bonnet phrygien et la liberté</h3><p class="culture-fr" lang="fr">Le bonnet rouge est devenu un signe révolutionnaire à la fin du dix-huitième siècle. Les révolutionnaires le rapprochent du bonnet porté dans l’Antiquité par des esclaves affranchis, même si l’histoire exacte des formes est plus complexe. Il rend la liberté immédiatement visible sur une tête humaine. Pendant certaines périodes, les autorités préfèrent une Marianne sans bonnet, jugée plus calme et plus institutionnelle ; dans d’autres, le bonnet souligne l’énergie populaire. Aujourd’hui encore, il apparaît dans le logo de la République française et lors de cérémonies ou de manifestations. Un vêtement très simple peut donc porter une longue mémoire politique. Comme tous les symboles, il change de sens selon celui qui le porte, le lieu où il apparaît et le public qui le regarde.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-1" aria-expanded="false" aria-label="显示第 2 段文化拓展译文" data-label="第 2 段文化拓展" title="显示第 2 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-1" hidden>红色帽子在十八世纪末成为革命标志。革命者把它同古代获释奴隶佩戴的帽子联系起来，虽然具体形制的历史更复杂。它让“自由”在人的头顶变得一眼可见。某些时期，官方偏好不戴帽、更安静而制度化的玛丽安娜；另一些时期，帽子则突出人民的力量。今天它仍出现在法兰西共和国标识、典礼或示威中。一件非常简单的服饰由此承载漫长政治记忆。像所有象征一样，它的意义取决于佩戴者、出现地点与观看者。</p></article><article class="culture-item"><h3 lang="fr">Des bustes différents dans les mairies</h3><p class="culture-fr" lang="fr">La présence d’un buste dans la salle du conseil municipal rappelle que la commune agit au nom de la République. Il n’existe pourtant pas un modèle obligatoire unique. Les mairies peuvent choisir des œuvres classiques, contemporaines ou inspirées par des personnalités connues. L’idée de faire élire une célébrité comme modèle a surtout été portée par des associations et des fabricants ; elle ne constitue pas une procédure officielle de l’État. Cette nuance est importante, car elle distingue une tradition médiatique d’une règle républicaine. Certaines communes commandent aujourd’hui des Marianne plus diverses ou utilisent des créations locales. Comparer plusieurs bustes révèle donc autant les goûts d’une époque que l’évolution de la représentation des femmes, de la citoyenneté et de la nation.</p><button type="button" class="translation-button" data-show-translation aria-controls="culture-translation-2" aria-expanded="false" aria-label="显示第 3 段文化拓展译文" data-label="第 3 段文化拓展" title="显示第 3 段文化拓展译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button><p class="culture-zh" id="culture-translation-2" hidden>市议会厅中的半身像提醒人们，市镇以共和国名义行事。但并不存在一个强制统一的造型。市政厅可以选择古典、当代或受知名人物启发的作品。推选名人作为原型的做法主要由协会和制造商推动，并不是国家的正式程序。这一点很重要，因为它区分了媒体传统与共和国规则。今天有些市镇委托创作更多元的玛丽安娜，或采用本地艺术家的作品。比较不同半身像，不仅能看出时代审美，也能看见女性、公民身份与国家形象如何变化。</p></article>
       </section>
       <nav class="article-navigation" aria-label="文章导航"><a class="article-nav-link " href="/french-reading-site/article/mai-68/"><small>← 上一篇</small><strong lang="fr">Mai 68</strong></a><a class="article-topic-link" href="/french-reading-site/?topic=history">返回“历史、制度”目录</a><a class="article-nav-link next" href="/french-reading-site/article/marseillaise/"><small>下一篇 →</small><strong lang="fr">Marseillaise</strong></a></nav>
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>
   </main>
   <script>
+    function escapeHtml(value) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return String(value).replace(/[&<>"']/g, character => entities[character]);
+}
+function renderTranslation(text) {
+  return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong class="term">$1</strong>');
+}
+function translationButton(id, label) {
+  return `<button type="button" class="translation-button" data-show-translation aria-controls="${id}" aria-expanded="false" aria-label="显示${label}译文" data-label="${label}" title="显示${label}译文"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M7.5 3v2M4 8c1 3 4 6 7 8M11 5c-1 5-4 8-8 11M12 21l4.5-11L21 21m-7.4-4h5.8"/></svg></button>`;
+}
+function toggleTranslation(button) {
+  const translation = document.getElementById(button.getAttribute('aria-controls'));
+  translation.hidden = !translation.hidden;
+  button.setAttribute('aria-expanded', String(!translation.hidden));
+  const label = (translation.hidden ? '显示' : '收起') + button.dataset.label + '译文';
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+function renderSentence({ article, sentence, index, base, playing = false, current = false }) {
+  const ranges = article.sentenceTerms[index];
+  let french = '';
+  let cursor = 0;
+  for (const { start, end, bold, target } of ranges) {
+    french += escapeHtml(sentence.slice(cursor, start));
+    let term = escapeHtml(sentence.slice(start, end));
+    if (bold) term = `<strong class="term">${term}</strong>`;
+    if (target) {
+      const title = escapeHtml(target.title);
+      term = `<a class="related-term" href="${base}/article/${target.id}/#sentence-${target.index + 1}" title="再读一次 · ${title}">${term}<span class="sr-only">（再读一次 · ${title}）</span></a>`;
+    }
+    french += term;
+    cursor = end;
+  }
+  french += escapeHtml(sentence.slice(cursor));
+  const number = index + 1;
+  const translationId = 'translation-' + number;
+  return `<div class="sentence${current ? ' current' : ''}" id="sentence-${number}" tabindex="-1">
+    <button type="button" class="sentence-play" data-sentence="${index}" aria-label="播放或暂停第 ${number} 句" aria-pressed="${playing && current}">▶</button>
+    <span class="sentence-fr" lang="fr">${french}</span>
+    ${translationButton(translationId, '第 ' + number + ' 句')}
+    <div class="sentence-zh" id="${translationId}" hidden>${renderTranslation(article.sentenceTranslations[index])}</div>
+  </div>`;
+}
     const BASE="/french-reading-site",ARTICLE={"id":"marianne","groups":[["Le buste de Marianne est présent dans toutes les mairies françaises, les écoles, ainsi que dans de nombreux édifices officiels.","Marianne est aussi représentée sur les timbres-poste et, jusqu’à récemment, sur les pièces de monnaie.","Ce personnage symbolise la France, la République et la principale de ses valeurs : la liberté."],["L’origine de Marianne remonte à la Révolution française et plus particulièrement à 1792, lorsque la République a été proclamée.","Marianne porte un bonnet phrygien, comme la plupart des révolutionnaires à cette époque.","Le bonnet phrygien est une référence aux esclaves affranchis sous l’Empire romain, qui portaient ce bonnet pour marquer leur liberté retrouvée.","Au 18e siècle, Marianne était un prénom très fréquent en France, il associe Marie, la mère du Christ, et Anne, la mère de Marie."],["Le tableau d’Eugène Delacroix, La Liberté guidant le peuple, de 1831, représente Marianne combattant avec le peuple parisien pendant les trois journées révolutionnaires de juillet 1830.","Plus récemment, des Françaises célèbres ont servi de modèles au buste de Marianne : les actrices Brigitte Bardot et Catherine Deneuve, la chanteuse Mireille Mathieu, la mannequin de mode et actrice Laetitia Casta."]],"audioPack":{"chunks":["audio-packs/marianne/01.bin"],"segments":[{"start":0,"end":6.48},{"start":6.48,"end":11.832},{"start":11.832,"end":17.448},{"start":17.448,"end":25.056},{"start":25.056,"end":29.664},{"start":29.664,"end":36.456},{"start":36.456,"end":44.544},{"start":44.544,"end":55.008},{"start":55.008,"end":65.808}]}},audio=new Audio();
     const sentences=[...document.querySelectorAll('[data-sentence]')],statusText=document.querySelector('[data-status]'),statusDot=document.querySelector('.dot');
     let current=-1,playing=false,continuous=false,speed=1,segmentEnd=0,audioUrlPromise=null,loadToken=0,clickTimer=0;
-    function update(){sentences.forEach((item,index)=>{item.classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
+    function update(){sentences.forEach((item,index)=>{item.closest('.sentence').classList.toggle('current',index===current);item.setAttribute('aria-pressed',String(index===current&&playing))});statusDot.classList.toggle('playing',playing);statusText.textContent=current<0?'准备就绪':(playing?'正在朗读':'已暂停')+' · 第 '+(current+1)+' / '+sentences.length+' 句'}
     function finish(){current=-1;playing=false;continuous=false;update()}
     function packedAudioUrl(){if(audioUrlPromise)return audioUrlPromise;audioUrlPromise=Promise.all(ARTICLE.audioPack.chunks.map(item=>fetch(BASE+'/'+item).then(response=>{if(!response.ok)throw new Error('audio '+response.status);return response.arrayBuffer()}))).then(parts=>URL.createObjectURL(new Blob(parts,{type:'audio/mpeg'}))).catch(error=>{audioUrlPromise=null;throw error});return audioUrlPromise}
     function ensureSource(source){if(audio.src===source&&audio.readyState>=1)return Promise.resolve();return new Promise((resolve,reject)=>{const done=()=>{clean();resolve()},fail=()=>{clean();reject(new Error('audio metadata'))},clean=()=>{audio.removeEventListener('loadedmetadata',done);audio.removeEventListener('error',fail)};audio.addEventListener('loadedmetadata',done);audio.addEventListener('error',fail);audio.src=source;audio.load()})}
@@ -175,8 +283,32 @@
     function toggleSentence(index){if(current===index&&audio.src){if(audio.paused){audio.playbackRate=speed;audio.play().then(()=>{playing=true;update()}).catch(()=>{playing=false;update()})}else{audio.pause();playing=false;continuous=false;update()}return}play(index,false)}
     audio.addEventListener('timeupdate',()=>{if(!playing)return;const segments=ARTICLE.audioPack.segments;if(continuous){const index=segments.findIndex((segment,position)=>audio.currentTime<segment.end-.02||position===segments.length-1);if(index>=0&&index!==current){current=index;segmentEnd=segments[index].end;update()}}else if(audio.currentTime>=segmentEnd-.03){audio.pause();finish()}});
     audio.addEventListener('ended',finish);
-    document.addEventListener('click',event=>{const sentence=event.target.closest('[data-sentence]');if(sentence){clearTimeout(clickTimer);clickTimer=setTimeout(()=>{clickTimer=0;toggleSentence(Number(sentence.dataset.sentence))},300);return}if(event.target.closest('[data-play-all]')){play(0,true);return}const speedButton=event.target.closest('[data-speed]');if(speedButton){speed=Number(speedButton.dataset.speed);audio.playbackRate=speed;document.querySelectorAll('[data-speed]').forEach(button=>button.classList.toggle('active',button===speedButton))}});
-    document.addEventListener('dblclick',event=>{const sentence=event.target.closest('[data-sentence]');if(!sentence)return;event.preventDefault();clearTimeout(clickTimer);clickTimer=0;const translation=sentence.querySelector('[data-translation]');translation.hidden=!translation.hidden});
+    document.addEventListener('click', event => {
+      const translation = event.target.closest('[data-show-translation]');
+      if (translation) { toggleTranslation(translation); return; }
+      if (event.target.closest('a')) return;
+      const sentence = event.target.closest('.sentence');
+      if (sentence) {
+        const index = Number(sentence.querySelector('[data-sentence]').dataset.sentence);
+        clearTimeout(clickTimer);
+        if (event.target.closest('[data-sentence]')) toggleSentence(index);
+        else clickTimer = setTimeout(() => toggleSentence(index), 300);
+        return;
+      }
+      if (event.target.closest('[data-play-all]')) { play(0, true); return; }
+      const speedButton = event.target.closest('[data-speed]');
+      if (speedButton) {
+        speed = Number(speedButton.dataset.speed);
+        audio.playbackRate = speed;
+        document.querySelectorAll('[data-speed]').forEach(button => button.classList.toggle('active', button === speedButton));
+      }
+    });
+    document.addEventListener('dblclick', event => {
+      const sentence = event.target.closest('.sentence-fr');
+      if (!sentence || event.target.closest('a')) return;
+      clearTimeout(clickTimer);
+      toggleTranslation(sentence.closest('.sentence').querySelector('[data-show-translation]'));
+    });
     update();
   </script>
 </body>

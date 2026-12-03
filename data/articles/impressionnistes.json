@@ -1,0 +1,240 @@
+{
+  "id": "impressionnistes",
+  "title": "Impressionnistes",
+  "chineseTitle": "印象派",
+  "level": "B2",
+  "topic": "culture",
+  "summary": "印象派如何挑战学院派审美规范，并改变绘画中光线、色彩与现实的关系？",
+  "groups": [
+    [
+      "Le 14 juillet 1789, le peuple de Paris s’est révolté pour renverser l'Ancien Régime ; le 15 avril 1874, des artistes se sont réunis dans le cadre d’une exposition pour imposer un nouveau style, contre les canons esthétiques classiques.",
+      "Le succès des peintres impressionnistes n’a pas été aussi immédiat que celui des révolutionnaires, mais leurs œuvres ont finalement donné naissance à l’art moderne."
+    ],
+    [
+      "En 1872, Claude Monet nomme son tableau Impression, soleil levant, trois mots qui résument les idées essentielles de cette nouvelle génération de peintres : attention au fugitif, à l'instant, à l'impression créée par le mouvement ; importance du sujet situé en plein air, à l'extérieur ; prééminence des couleurs, de la lumière, des reflets ; et ce « soleil levant » n'est-il pas aussi une référence au Japon ?",
+      "Ce Japon des peintres de l’ukiyo-e (images du monde flottant), comme Hokusai et Hiroshige, qui ont tant inspiré les impressionnistes."
+    ],
+    [
+      "Les œuvres de Monet coûtent aujourd’hui des sommes faramineuses, mais les impressionnistes ont été moqués et attaqués par les journalistes et les critiques d'art de l’époque, par leurs collègues de la tradition académique.",
+      "Certains amis de Monet, comme Camille Pissarro, ont longtemps vécu dans la misère."
+    ],
+    [
+      "Avec les impressionnistes, l’art prend un nouveau sens : ce ne sont plus la vraisemblance, la ressemblance, les formes, la narration qui comptent dans la création ; le sujet est désormais la relation de l'artiste au monde et l'impression que ce monde produit sur lui."
+    ]
+  ],
+  "sentenceTranslations": [
+    "1789年7月14日，巴黎人民**起义，推翻**旧制度；1874年4月15日，一群艺术家**在一次展览中聚集起来**，试图反对古典审美规范，**确立一种新风格**。",
+    "印象派画家取得成功的速度并不像革命者那样迅速，但他们的作品**最终催生了**现代艺术。",
+    "1872年，克洛德·莫奈将自己的画作命名为《印象·日出》。这三个词概括了新一代画家的**核心理念**：**关注转瞬即逝的事物**和瞬间，关注运动产生的印象；重视户外题材；**强调色彩**、光线和倒影；而“日出”是否也指向日本？",
+    "正是浮世绘画家北斋和广重所代表的日本艺术，对印象派产生了深远影响。",
+    "如今，莫奈的作品价值惊人，但当年的印象派画家曾遭到记者、艺术评论家和学院派同行的嘲笑与攻击。",
+    "莫奈的一些朋友，例如卡米耶·毕沙罗，曾长期生活在贫困之中。",
+    "印象派**赋予艺术新的意义**：创作中重要的不再是逼真、相似、形式和叙事；如今，重要的是艺术家与世界之间的关系，以及世界在艺术家身上产生的印象。"
+  ],
+  "highlights": [
+    "s’est révolté pour renverser",
+    "se sont réunis dans le cadre d’une exposition",
+    "imposer un nouveau style",
+    "ont finalement donné naissance",
+    "les idées essentielles",
+    "attention au fugitif",
+    "prééminence des couleurs",
+    "prend un nouveau sens"
+  ],
+  "vocabulary": [
+    {
+      "fr": "renverser",
+      "pos": "v.t.",
+      "definition": "mettre à bas, vaincre un pouvoir",
+      "zh": "推翻"
+    },
+    {
+      "fr": "canon",
+      "pos": "n.m.",
+      "definition": "une règle ou un modèle reconnu",
+      "zh": "规范；典范"
+    },
+    {
+      "fr": "fugitif, ive",
+      "pos": "adj.",
+      "definition": "qui ne dure qu’un instant",
+      "zh": "短暂的；转瞬即逝的"
+    },
+    {
+      "fr": "prééminence",
+      "pos": "n.f.",
+      "definition": "la supériorité ou la prédominance",
+      "zh": "优势；主导地位"
+    },
+    {
+      "fr": "reflet",
+      "pos": "n.m.",
+      "definition": "une image produite par la lumière sur une surface",
+      "zh": "倒影；反光"
+    },
+    {
+      "fr": "faramineux, se",
+      "pos": "adj.",
+      "definition": "extraordinaire, très important",
+      "zh": "惊人的；巨大的"
+    },
+    {
+      "fr": "vraisemblance",
+      "pos": "n.f.",
+      "definition": "le caractère de ce qui semble vrai",
+      "zh": "逼真性"
+    },
+    {
+      "fr": "narration",
+      "pos": "n.f.",
+      "definition": "la manière de raconter une histoire",
+      "zh": "叙事"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "dans le cadre de",
+      "zh": "在……框架内",
+      "example": "Les artistes se réunissent dans le cadre d’une exposition."
+    },
+    {
+      "fr": "donner naissance à",
+      "zh": "催生；产生",
+      "example": "Ce mouvement donne naissance à l’art moderne."
+    },
+    {
+      "fr": "être inspiré par",
+      "zh": "受到……启发",
+      "example": "Les peintres sont inspirés par l’art japonais."
+    },
+    {
+      "fr": "coûter une somme faramineuse",
+      "zh": "价值惊人",
+      "example": "Certaines œuvres coûtent des sommes faramineuses."
+    },
+    {
+      "fr": "être moqué et attaqué",
+      "zh": "遭到嘲笑和攻击",
+      "example": "Les artistes ont été moqués par la presse."
+    },
+    {
+      "fr": "prendre un nouveau sens",
+      "zh": "获得新的意义",
+      "example": "L’art prend un nouveau sens."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动语态：se réunir / être réuni",
+      "detail": "des artistes se sont réunis 表示艺术家们聚集起来；être réuni 强调被组织或召集。",
+      "examples": [
+        {
+          "fr": "Des artistes se sont réunis pour présenter leurs œuvres.",
+          "zh": "艺术家们聚集起来展示作品。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "les formes… qui comptent 中，qui 指代前面的名词，说明哪些元素在创作中重要。",
+      "examples": [
+        {
+          "fr": "Ce sont les couleurs qui comptent.",
+          "zh": "重要的是色彩。"
+        }
+      ]
+    },
+    {
+      "title": "ce ne sont plus… qui…",
+      "detail": "强调结构，表示“如今不再是……起作用，而是……”。",
+      "examples": [
+        {
+          "fr": "Ce ne sont plus les formes qui comptent, mais l’impression.",
+          "zh": "如今重要的不再是形式，而是印象。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "L’exposition de 1874",
+      "fr": "En avril 1874, un groupe d’artistes organise une exposition indépendante à Paris. Ils souhaitent présenter leurs œuvres en dehors des institutions officielles et des critères académiques. Le tableau de Monet Impression, soleil levant attire l’attention des critiques. Le nom « impressionnistes » est d’abord utilisé de manière moqueuse, avant de devenir le nom d’un mouvement artistique.",
+      "zh": "1874年4月，一群艺术家在巴黎举办了一场独立展览。他们希望在官方机构和学院派标准之外展示作品。莫奈的《印象·日出》引起评论家的注意。“印象派”这一名称最初带有嘲讽意味，后来才成为这一艺术运动的名称。",
+      "zhSentences": [
+        "1874年4月，一群艺术家在巴黎举办了一场独立展览。",
+        "他们希望在官方机构和学院派标准之外展示作品。",
+        "莫奈的《印象·日出》引起评论家的注意。",
+        "“印象派”这一名称最初带有嘲讽意味，后来才成为这一艺术运动的名称。"
+      ]
+    },
+    {
+      "title": "Peindre la lumière",
+      "fr": "Les impressionnistes travaillent souvent en plein air. Ils observent les changements de lumière, les couleurs à différents moments de la journée et les effets de l’atmosphère. Ils ne cherchent pas toujours à représenter chaque détail avec précision. Ils veulent plutôt saisir une impression visuelle, un instant qui change rapidement.",
+      "zh": "印象派画家经常在户外作画。他们观察光线变化、一天中不同时刻的色彩，以及大气产生的效果。他们并不总是追求精确描绘每一个细节，而是更希望捕捉视觉印象和迅速变化的瞬间。",
+      "zhSentences": [
+        "印象派画家经常在户外作画。",
+        "他们观察光线变化、一天中不同时刻的色彩，以及大气产生的效果。",
+        "他们并不总是追求精确描绘每一个细节，而是更希望捕捉视觉印象和迅速变化的瞬间。"
+      ]
+    },
+    {
+      "title": "L’influence de l’art japonais",
+      "fr": "Au XIXe siècle, les estampes japonaises circulent en Europe et attirent l’attention de nombreux artistes. Leur composition, leurs couleurs et leurs points de vue influencent plusieurs peintres impressionnistes. Cette rencontre montre que les mouvements artistiques ne se développent pas toujours à l’intérieur d’un seul pays : ils se transforment aussi grâce aux échanges culturels.",
+      "zh": "19世纪，日本版画在欧洲流传，吸引了许多艺术家的注意。它们的构图、色彩和视角影响了多位印象派画家。这种相遇说明，艺术运动并不总是在一个国家内部发展，也会在文化交流中发生变化。",
+      "zhSentences": [
+        "19世纪，日本版画在欧洲流传，吸引了许多艺术家的注意。",
+        "它们的构图、色彩和视角影响了多位印象派画家。",
+        "这种相遇说明，艺术运动并不总是在一个国家内部发展，也会在文化交流中发生变化。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quand les artistes impressionnistes ont-ils organisé leur exposition ?",
+    "Quel événement historique le texte compare-t-il à la naissance de l’impressionnisme ?",
+    "Quelles idées sont associées au tableau Impression, soleil levant ?",
+    "Quel rôle l’art japonais a-t-il joué ?",
+    "Comment les impressionnistes ont-ils été accueillis à leurs débuts ?",
+    "Qu’est-ce qui devient important dans la création artistique selon le texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了法国大革命、1874年独立展览、莫奈、北斋、广重、雷诺阿、毕沙罗和印象派名称的由来。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "211–213",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/impressionnistes/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 16.0939
+      },
+      {
+        "start": 16.2639,
+        "end": 25.2571
+      },
+      {
+        "start": 25.6171,
+        "end": 49.0532
+      },
+      {
+        "start": 49.2232,
+        "end": 56.4517
+      },
+      {
+        "start": 56.8117,
+        "end": 67.9877
+      },
+      {
+        "start": 68.1577,
+        "end": 72.7856
+      },
+      {
+        "start": 73.1456,
+        "end": 88.0019
+      }
+    ]
+  }
+}

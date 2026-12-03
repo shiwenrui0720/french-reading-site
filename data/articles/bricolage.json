@@ -1,0 +1,246 @@
+{
+  "id": "bricolage",
+  "title": "Bricolage",
+  "chineseTitle": "修修补补",
+  "level": "A2",
+  "topic": "daily",
+  "summary": "自己动手修理不仅能省钱，也体现了一种强调自主与自我依靠的生活伦理。",
+  "groups": [
+    [
+      "Le bricolage consiste à faire soi-même des travaux qui sont généralement le domaine de spécialistes : construire des étagères, repeindre des murs, réparer une installation électrique défaillante, une plomberie défectueuse.",
+      "À chaque tâche accomplie, le bricoleur ressent une fierté légitime : il a prouvé son autonomie, sa capacité d'entreprise et il a économisé une bonne somme d'argent."
+    ],
+    [
+      "Le bricoleur est aussi un inventeur, il pense en permanence à des solutions, il veut améliorer, innover, il réserve ses week-ends à des expériences qu’il a mûries pendant la semaine.",
+      "Le dimanche matin, à l'heure où tout le monde se repose, le bricoleur prend son marteau et ses clous, scie des planches, fait tourner sa perceuse.",
+      "Dans sa solitude concentrée, il part à la réalisation de son projet."
+    ],
+    [
+      "Le bricoleur a ses magazines spécialisés, ses supermarchés, ses émissions de télévision, ses clubs.",
+      "C’est aussi un collectionneur, il possède les meilleurs outils (beaucoup sont hérités de son père et de son grand-père), il les entretient méticuleusement dans son atelier (une partie du garage ou d’une remise)."
+    ],
+    [
+      "Le bricoleur et la bricoleuse — car beaucoup sont des femmes — personnifient ainsi un certain individualisme, le succès d’une éthique : compter seulement sur soi-même."
+    ]
+  ],
+  "sentenceTranslations": [
+    "“Bricolage”**指自己动手完成**通常**属于专业人员的工作**，例如安装架子、重新粉刷墙壁、修理故障电路或损坏的管道。",
+    "**每完成一项任务**，动手修理的人都会感到合理的自豪：他**证明了自己的自主能力**和行动能力，还节省了一大笔钱。",
+    "动手修理的人也是发明者。他**不断思考解决办法**，希望改进和创新，并**把周末留给**那些在工作日已经反复酝酿的尝试。",
+    "星期天早晨，当所有人都在休息时，他拿起锤子和钉子，锯木板，启动电钻。",
+    "**在专注而独处的状态中**，他开始实现自己的计划。",
+    "动手修理的人有自己的专业杂志、超市、电视节目和俱乐部。",
+    "他也是收藏者，拥有最好的工具（其中许多继承自父亲和祖父），并在自己的工作间里一丝不苟地维护它们；工作间可能是车库或储藏室的一部分。",
+    "男性和女性动手修理者由此体现出某种个人主义，以及一种生活伦理：**只依靠自己**。"
+  ],
+  "highlights": [
+    "consiste à faire soi-même",
+    "le domaine de spécialistes",
+    "À chaque tâche accomplie",
+    "a prouvé son autonomie",
+    "pense en permanence à des solutions",
+    "réserve ses week-ends à",
+    "Dans sa solitude concentrée",
+    "compter seulement sur soi-même"
+  ],
+  "vocabulary": [
+    {
+      "fr": "bricolage",
+      "pos": "n.m.",
+      "definition": "des petits travaux réalisés soi-même",
+      "zh": "自己动手修理；DIY"
+    },
+    {
+      "fr": "défaillant, e",
+      "pos": "adj.",
+      "definition": "qui ne fonctionne pas correctement",
+      "zh": "故障的"
+    },
+    {
+      "fr": "plomberie",
+      "pos": "n.f.",
+      "definition": "les conduites et installations d’eau",
+      "zh": "管道系统"
+    },
+    {
+      "fr": "fierté",
+      "pos": "n.f.",
+      "definition": "un sentiment de satisfaction personnelle",
+      "zh": "自豪"
+    },
+    {
+      "fr": "mûrir",
+      "pos": "v.t./v.i.",
+      "definition": "réfléchir longuement à un projet",
+      "zh": "酝酿；深思熟虑"
+    },
+    {
+      "fr": "scier",
+      "pos": "v.t.",
+      "definition": "couper du bois avec une scie",
+      "zh": "锯开"
+    },
+    {
+      "fr": "outil",
+      "pos": "n.m.",
+      "definition": "un instrument de travail",
+      "zh": "工具"
+    },
+    {
+      "fr": "éthique",
+      "pos": "n.f.",
+      "definition": "un ensemble de principes moraux",
+      "zh": "伦理；行为准则"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "consister à + infinitif",
+      "zh": "在于做……",
+      "example": "Le bricolage consiste à réparer soi-même."
+    },
+    {
+      "fr": "faire soi-même",
+      "zh": "自己动手做",
+      "example": "Il préfère faire les réparations lui-même."
+    },
+    {
+      "fr": "être le domaine de",
+      "zh": "属于……的领域",
+      "example": "La plomberie est souvent le domaine de spécialistes."
+    },
+    {
+      "fr": "ressentir une fierté",
+      "zh": "感到自豪",
+      "example": "Il ressent une fierté après chaque tâche."
+    },
+    {
+      "fr": "réserver du temps à",
+      "zh": "把时间留给……",
+      "example": "Elle réserve ses week-ends à ses projets."
+    },
+    {
+      "fr": "compter sur soi-même",
+      "zh": "依靠自己",
+      "example": "Il préfère compter sur lui-même."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "consister à + infinitif",
+      "detail": "表示“在于做某事”，用于解释一项活动的主要内容。",
+      "examples": [
+        {
+          "fr": "Le bricolage consiste à faire soi-même des travaux.",
+          "zh": "DIY在于自己动手完成一些工作。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作形容词：accomplie",
+      "detail": "à chaque tâche accomplie 中，accomplie 与 tâche 阴性单数一致，表示“每完成一项任务”。",
+      "examples": [
+        {
+          "fr": "À chaque tâche accomplie, il est fier.",
+          "zh": "每完成一项任务，他都感到自豪。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 que",
+      "detail": "des expériences qu’il a mûries 中，que 指代 expériences，作 mûrir 的宾语。",
+      "examples": [
+        {
+          "fr": "Les idées qu’il a mûries pendant la semaine.",
+          "zh": "他在一周中反复酝酿的想法。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le bricolage et les magasins spécialisés",
+      "fr": "En France, les magasins de bricolage vendent des outils, des matériaux et des équipements pour la maison. Ils proposent aussi des conseils et parfois des ateliers. Les clients peuvent apprendre à poser une étagère, peindre un mur ou entretenir un jardin. Le bricolage devient ainsi une activité de loisir autant qu’une manière de réparer son logement.",
+      "zh": "在法国，DIY商店出售工具、材料和家庭设备，也提供建议，有时还开设工作坊。顾客可以学习安装架子、粉刷墙壁或维护花园。因此，自己动手修理既是一种休闲活动，也是一种维护住房的方式。",
+      "zhSentences": [
+        "在法国，DIY商店出售工具、材料和家庭设备，也提供建议，有时还开设工作坊。",
+        "顾客可以学习安装架子、粉刷墙壁或维护花园。",
+        "因此，自己动手修理既是一种休闲活动，也是一种维护住房的方式。"
+      ]
+    },
+    {
+      "title": "L’autonomie domestique",
+      "fr": "Faire soi-même une réparation peut donner un sentiment d’autonomie. On apprend à comprendre le fonctionnement des objets et à résoudre certains problèmes sans appeler immédiatement un professionnel. Mais cette autonomie a des limites : les travaux dangereux ou complexes doivent être confiés à des spécialistes, notamment lorsqu’ils concernent l’électricité ou le gaz.",
+      "zh": "自己动手修理可以带来自主感。人们学会理解物品的运作方式，并在不立即求助专业人员的情况下解决一些问题。但这种自主性也有边界：危险或复杂的工作必须交给专业人员，尤其是涉及电力或燃气时。",
+      "zhSentences": [
+        "自己动手修理可以带来自主感。",
+        "人们学会理解物品的运作方式，并在不立即求助专业人员的情况下解决一些问题。",
+        "但这种自主性也有边界：危险或复杂的工作必须交给专业人员，尤其是涉及电力或燃气时。"
+      ]
+    },
+    {
+      "title": "Le travail manuel et la valeur personnelle",
+      "fr": "Le bricolage donne une valeur particulière au travail manuel. Le résultat est visible : une étagère est installée, un mur est repeint ou un objet est réparé. La personne peut relier directement son effort au résultat obtenu. Cette expérience peut renforcer la confiance en soi et le sentiment de compétence.",
+      "zh": "DIY赋予体力劳动一种特殊价值。成果是可见的：架子装好了，墙壁重新粉刷了，物品也修好了。人们能够直接把自己的努力与结果联系起来。这种经验可能增强自信和能力感。",
+      "zhSentences": [
+        "DIY赋予体力劳动一种特殊价值。",
+        "成果是可见的：架子装好了，墙壁重新粉刷了，物品也修好了。",
+        "人们能够直接把自己的努力与结果联系起来。",
+        "这种经验可能增强自信和能力感。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Qu’est-ce que le bricolage ?",
+    "Quels travaux le bricoleur peut-il réaliser ?",
+    "Pourquoi ressent-il de la fierté après une tâche accomplie ?",
+    "Quand travaille-t-il généralement ?",
+    "Quels outils possède-t-il ?",
+    "Quelle philosophie le bricoleur représente-t-il ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了法国人工装修和维修费用较高的背景，以及Systeme D杂志、Bricomarché商场和电视节目La Maison等资源。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "241–243",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/bricolage/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 12.9011
+      },
+      {
+        "start": 13.0712,
+        "end": 22.761
+      },
+      {
+        "start": 23.121,
+        "end": 34.2156
+      },
+      {
+        "start": 34.3857,
+        "end": 42.8681
+      },
+      {
+        "start": 43.0381,
+        "end": 47.3525
+      },
+      {
+        "start": 47.7125,
+        "end": 54.4999
+      },
+      {
+        "start": 54.6699,
+        "end": 65.6484
+      },
+      {
+        "start": 66.0084,
+        "end": 75.7912
+      }
+    ]
+  }
+}

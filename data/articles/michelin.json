@@ -1,0 +1,237 @@
+{
+  "id": "michelin",
+  "title": "Michelin",
+  "chineseTitle": "米其林",
+  "level": "B1",
+  "topic": "work",
+  "summary": "米其林轮胎人如何从广告形象变成法国道路、旅行与美食文化的象征？",
+  "groups": [
+    [
+      "Bibendum, le fameux bonhomme Michelin, est présent partout sur les routes de France, à l'entrée des stations-service, à la porte des garages, sur les panneaux publicitaires.",
+      "Dans les années 60 et 70, on voyait Bibendum sur les plages pendant l'été pour des opérations de promotion, organisant des jeux pour les enfants, il se transformait en bouée pour la baignade, en ballon pour le sport."
+    ],
+    [
+      "Le fabricant de pneus de Clermont-Ferrand a réussi à imposer depuis 1898 l’une des images les plus familières de la publicité mondiale.",
+      "En 2000, un panel international d'experts réuni par le Financial Times a déclaré Bibendum « Meilleur logo de l’histoire »."
+    ],
+    [
+      "L'énergie exemplaire de ce bonhomme, sa bonne humeur, sa gentillesse naturelle et son humanité sont indissociables de tous les produits qu’il promeut : des pneus, des cartes routières, des guides touristiques."
+    ],
+    [
+      "En un siècle, le bonhomme Michelin est ainsi devenu le symbole de l'évasion, des vacances, du tourisme, de la gastronomie, de la découverte.",
+      "Il est aussi le compagnon de voyage des enfants impatients d'arriver à destination."
+    ]
+  ],
+  "sentenceTranslations": [
+    "著名的米其林轮胎人Bibendum**遍布法国道路**：加油站入口、汽车修理厂门口以及各种广告牌上都能看到它。",
+    "在20世纪60至70年代的夏季促销活动中，人们还会**在海滩上看到Bibendum**：它为孩子们组织游戏，变成游泳用的救生圈，也变成运动用的球。",
+    "这家位于克莱蒙费朗的轮胎制造商，自1898年以来**成功打造了**全球广告界**最熟悉的形象之一**。",
+    "2000年，《金融时报》召集的国际专家评审团将Bibendum评为“历史上最优秀的标志”。",
+    "这个形象充沛的活力、愉快的情绪、天然的友善和人情味，与它所推广的各种产品**密不可分**：轮胎、道路地图和旅游指南。",
+    "一个世纪以来，米其林轮胎人逐渐成为逃离日常、假期、旅游、美食和探索的象征。",
+    "它也是孩子们旅途中期待抵达目的地时的伙伴。"
+  ],
+  "highlights": [
+    "est présent partout sur les routes de France",
+    "on voyait Bibendum sur les plages",
+    "a réussi à imposer",
+    "l’une des images les plus familières",
+    "sont indissociables de"
+  ],
+  "vocabulary": [
+    {
+      "fr": "station-service",
+      "pos": "n.f.",
+      "definition": "un lieu où l’on peut acheter du carburant",
+      "zh": "加油站"
+    },
+    {
+      "fr": "bouée",
+      "pos": "n.f.",
+      "definition": "un anneau gonflé d’air qui permet de flotter",
+      "zh": "救生圈"
+    },
+    {
+      "fr": "baignade",
+      "pos": "n.f.",
+      "definition": "le fait de nager ou de prendre un bain",
+      "zh": "游泳；戏水"
+    },
+    {
+      "fr": "promotion",
+      "pos": "n.f.",
+      "definition": "une action destinée à faire connaître un produit",
+      "zh": "促销；推广"
+    },
+    {
+      "fr": "pneu",
+      "pos": "n.m.",
+      "definition": "une enveloppe de caoutchouc autour d’une roue",
+      "zh": "轮胎"
+    },
+    {
+      "fr": "indissociable",
+      "pos": "adj.",
+      "definition": "qu’on ne peut pas séparer",
+      "zh": "不可分割的"
+    },
+    {
+      "fr": "évasion",
+      "pos": "n.f.",
+      "definition": "le fait de s’échapper du quotidien",
+      "zh": "逃离；放松"
+    },
+    {
+      "fr": "destination",
+      "pos": "n.f.",
+      "definition": "le lieu où l’on veut arriver",
+      "zh": "目的地"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être présent partout",
+      "zh": "随处可见",
+      "example": "Cette marque est présente partout en France."
+    },
+    {
+      "fr": "réussir à + infinitif",
+      "zh": "成功做到……",
+      "example": "L’entreprise a réussi à imposer son logo."
+    },
+    {
+      "fr": "être indissociable de",
+      "zh": "与……密不可分",
+      "example": "Cette image est indissociable du voyage."
+    },
+    {
+      "fr": "devenir le symbole de",
+      "zh": "成为……的象征",
+      "example": "Le personnage est devenu le symbole de la marque."
+    },
+    {
+      "fr": "être impatient de + infinitif",
+      "zh": "迫不及待地想……",
+      "example": "Les enfants sont impatients d’arriver."
+    },
+    {
+      "fr": "arriver à destination",
+      "zh": "抵达目的地",
+      "example": "Nous sommes arrivés à destination."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "过去时：imparfait 描写过去习惯",
+      "detail": "on voyait 描述20世纪60、70年代反复发生的促销活动，而不是一次性事件。",
+      "examples": [
+        {
+          "fr": "Dans les années 60, on voyait Bibendum sur les plages.",
+          "zh": "在20世纪60年代，人们经常在海滩上看到Bibendum。"
+        }
+      ]
+    },
+    {
+      "title": "réussir à + infinitif",
+      "detail": "表示“成功做到某事”，后面接动词原形。",
+      "examples": [
+        {
+          "fr": "Le fabricant a réussi à imposer cette image.",
+          "zh": "制造商成功推广了这一形象。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 que",
+      "detail": "les produits qu’il promeut 中的 que 指代前面的 produits，作动词 promouvoir 的宾语。",
+      "examples": [
+        {
+          "fr": "Les produits qu’il promeut sont connus.",
+          "zh": "它所推广的产品广为人知。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La naissance de Bibendum",
+      "fr": "Le personnage Bibendum apparaît à la fin du XIXe siècle, lorsque les frères Michelin développent leur entreprise de pneumatiques. Son apparence est construite à partir d’une accumulation de pneus. Le dessin est ensuite travaillé pour devenir un personnage reconnaissable, souriant et facile à utiliser dans la publicité. Il montre comment une entreprise peut transformer un produit industriel en figure populaire.",
+      "zh": "Bibendum诞生于19世纪末，当时米其林兄弟正在发展轮胎企业。它的外形最初由一摞摞轮胎构成，后来经过设计，逐渐成为一个容易辨认、面带笑容、适合广告传播的角色。这说明企业如何把工业产品转化为大众熟悉的形象。",
+      "zhSentences": [
+        "Bibendum诞生于19世纪末，当时米其林兄弟正在发展轮胎企业。",
+        "它的外形最初由一摞摞轮胎构成，后来经过设计，逐渐成为一个容易辨认、面带笑容、适合广告传播的角色。",
+        "这说明企业如何把工业产品转化为大众熟悉的形象。"
+      ]
+    },
+    {
+      "title": "Le Guide Michelin et le voyage",
+      "fr": "Le Guide Michelin est lancé au début du XXe siècle pour accompagner les automobilistes. Il propose des informations pratiques sur les routes, les hôtels et les restaurants. Avec le temps, les guides deviennent aussi un outil de classement gastronomique. La marque Michelin se trouve ainsi associée non seulement aux pneus, mais aussi à la mobilité, au tourisme et à la cuisine.",
+      "zh": "《米其林指南》于20世纪初推出，最初为汽车驾驶者提供服务，介绍道路、酒店和餐厅等实用信息。随着时间推移，指南也成为美食评价和排名的工具。因此，米其林品牌不仅与轮胎联系在一起，也与交通、旅游和烹饪文化相关。",
+      "zhSentences": [
+        "《米其林指南》于20世纪初推出，最初为汽车驾驶者提供服务，介绍道路、酒店和餐厅等实用信息。",
+        "随着时间推移，指南也成为美食评价和排名的工具。",
+        "因此，米其林品牌不仅与轮胎联系在一起，也与交通、旅游和烹饪文化相关。"
+      ]
+    },
+    {
+      "title": "Un personnage publicitaire qui dure",
+      "fr": "Un personnage publicitaire doit être facile à reconnaître et à mémoriser. Bibendum a réussi parce qu’il possède une silhouette simple, une personnalité sympathique et de nombreuses possibilités de mise en scène. Il peut apparaître dans des situations très différentes sans perdre son identité. Cette continuité explique pourquoi il reste connu bien au-delà du monde de l’automobile.",
+      "zh": "广告角色需要容易辨认和记忆。Bibendum之所以成功，是因为它拥有简洁的轮廓、友善的性格，以及多种呈现方式。它可以出现在不同情境中，同时保持自身辨识度。这种连续性解释了为什么它的知名度早已超出汽车领域。",
+      "zhSentences": [
+        "广告角色需要容易辨认和记忆。",
+        "Bibendum之所以成功，是因为它拥有简洁的轮廓、友善的性格，以及多种呈现方式。",
+        "它可以出现在不同情境中，同时保持自身辨识度。",
+        "这种连续性解释了为什么它的知名度早已超出汽车领域。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Qui est Bibendum ?",
+    "Où peut-on voir Bibendum en France ?",
+    "Que faisait-il pendant les opérations de promotion dans les années 60 et 70 ?",
+    "Quel titre lui a été attribué en 2000 ?",
+    "Quels produits Bibendum promeut-il ?",
+    "De quoi est-il devenu le symbole ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了米其林集团、克莱蒙费朗、Financial Times，以及《米其林指南》和《绿色指南》的历史。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "161–163",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/michelin/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 9.8361
+      },
+      {
+        "start": 10.0061,
+        "end": 21.7974
+      },
+      {
+        "start": 22.1574,
+        "end": 30.1638
+      },
+      {
+        "start": 30.3338,
+        "end": 38.2705
+      },
+      {
+        "start": 38.6305,
+        "end": 51.0487
+      },
+      {
+        "start": 51.4087,
+        "end": 60.5877
+      },
+      {
+        "start": 60.7577,
+        "end": 65.4669
+      }
+    ]
+  }
+}

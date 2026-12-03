@@ -1,0 +1,232 @@
+{
+  "id": "baguette-beret",
+  "title": "Baguette et béret",
+  "chineseTitle": "长棍面包与贝雷帽",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "长棍面包与贝雷帽如何成为法国形象的符号？这些符号又与真实生活有多大距离？",
+  "groups": [
+    [
+      "Comme les deux faces d’une pièce de monnaie qui se complètent pour constituer une valeur, la baguette et le béret se sont associés pour représenter la France et les Français au reste du monde."
+    ],
+    [
+      "On va chercher la baguette de pain fraîche et croustillante chez le boulanger le matin ; on la met sous le bras, si les mains sont déjà occupées à tenir quelque chose.",
+      "Casser une baguette en deux pour la mettre dans un sac est déconseillé, c'est à table qu'elle est coupée — ou rompue — en petits morceaux qui sont placés dans la corbeille à pain."
+    ],
+    [
+      "Le béret, celui de l’artiste-peintre, du monsieur âgé, de l’écolier ou du militaire, est beaucoup moins formel que le chapeau, et vraiment plus pratique : on le plie en deux ou en quatre, puis on le met dans la poche."
+    ],
+    [
+      "Ce béret vient du Béarn, aux pieds des Pyrénées, les bergers le portaient pour se protéger de la pluie, du vent, de la chaleur et du froid.",
+      "On n’en voit plus beaucoup aujourd’hui, sauf sur la tête de vieux paysans, de joueurs de pétanque ou dans les fêtes basques, mais il continue à donner la touche finale au portrait universel du Français."
+    ]
+  ],
+  "sentenceTranslations": [
+    "就像**一枚硬币的两面**相互补充、共同构成价值一样，长棍面包和贝雷帽**也结合起来，成为世界认识法国和法国人的象征**。",
+    "早晨，人们会去面包店买**新鲜酥脆**的长棍面包；如果双手已经拿着东西，就把面包夹在腋下。",
+    "**不建议**把长棍面包掰成两半后放进袋子里；它应该在餐桌上切开——或者掰开——成为小块，再放进面包篮。",
+    "贝雷帽可能戴在画家、老人、小学生或军人头上。**与礼帽相比，它不那么正式**，也更加实用：可以对折或折成四层，然后放进口袋。",
+    "这种贝雷帽来自比利牛斯山脚下的贝阿恩地区。牧羊人戴它是为了**抵御**雨水、风、炎热和寒冷。",
+    "如今，人们已经很少看到贝雷帽，只有一些老农民、滚球游戏玩家或巴斯克节日参加者仍会佩戴；但它依然为法国人的经典形象**画上最后一笔**。"
+  ],
+  "highlights": [
+    "les deux faces d’une pièce de monnaie",
+    "se sont associés pour représenter",
+    "fraîche et croustillante",
+    "est déconseillé",
+    "moins formel que le chapeau",
+    "se protéger de",
+    "donner la touche finale"
+  ],
+  "vocabulary": [
+    {
+      "fr": "croustillant, e",
+      "pos": "adj.",
+      "definition": "qui craque sous la dent",
+      "zh": "酥脆的"
+    },
+    {
+      "fr": "boulanger",
+      "pos": "n.m.",
+      "definition": "une personne qui fabrique et vend du pain",
+      "zh": "面包师"
+    },
+    {
+      "fr": "déconseillé, e",
+      "pos": "adj.",
+      "definition": "qui n’est pas recommandé",
+      "zh": "不建议的"
+    },
+    {
+      "fr": "rompre",
+      "pos": "v.t.",
+      "definition": "casser, séparer en morceaux",
+      "zh": "掰开；折断"
+    },
+    {
+      "fr": "béret",
+      "pos": "n.m.",
+      "definition": "un chapeau rond et souple",
+      "zh": "贝雷帽"
+    },
+    {
+      "fr": "berger, ère",
+      "pos": "n.",
+      "definition": "une personne qui garde les moutons",
+      "zh": "牧羊人"
+    },
+    {
+      "fr": "se protéger de",
+      "pos": "v.pr.",
+      "definition": "éviter les effets d’un danger ou d’un élément",
+      "zh": "保护自己免受……"
+    },
+    {
+      "fr": "touche finale",
+      "pos": "n.f.",
+      "definition": "le dernier détail qui complète un ensemble",
+      "zh": "最后一笔；点睛之处"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "se compléter pour",
+      "zh": "相互补充以……",
+      "example": "Les deux éléments se complètent pour former un symbole."
+    },
+    {
+      "fr": "mettre sous le bras",
+      "zh": "夹在腋下",
+      "example": "Il met la baguette sous le bras."
+    },
+    {
+      "fr": "avoir les mains occupées",
+      "zh": "双手正忙着",
+      "example": "Elle a les mains occupées."
+    },
+    {
+      "fr": "être déconseillé",
+      "zh": "不被建议",
+      "example": "Il est déconseillé de casser la baguette en deux."
+    },
+    {
+      "fr": "se protéger de",
+      "zh": "保护自己免受……",
+      "example": "Le béret protège de la pluie et du vent."
+    },
+    {
+      "fr": "donner la touche finale à",
+      "zh": "为……画上最后一笔",
+      "example": "Le béret donne la touche finale au portrait."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "les deux faces… qui se complètent 中，qui 指代 faces，说明两面如何构成整体。",
+      "examples": [
+        {
+          "fr": "Les deux éléments qui se complètent.",
+          "zh": "相互补充的两个元素。"
+        }
+      ]
+    },
+    {
+      "title": "代词 le / la：代替前文名词",
+      "detail": "on la met sous le bras 中，la 代替 baguette，避免重复。",
+      "examples": [
+        {
+          "fr": "On achète la baguette et on la met sous le bras.",
+          "zh": "人们买了长棍面包，把它夹在腋下。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态：être déconseillé",
+      "detail": "est déconseillé 表示“不被建议”，语气比直接命令更委婉。",
+      "examples": [
+        {
+          "fr": "Il est déconseillé de casser le pain.",
+          "zh": "不建议把面包掰开。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La baguette dans la vie quotidienne",
+      "fr": "La baguette est un pain long et léger, souvent acheté chaque matin dans une boulangerie. Elle accompagne de nombreux repas et peut être partagée à table. En France, le pain possède une place culturelle importante : il est lié aux habitudes alimentaires, aux commerces de quartier et aux moments de convivialité.",
+      "zh": "长棍面包是一种细长、较轻的面包，人们常在早晨到面包店购买。它伴随许多餐食，也可以在餐桌上与他人分享。在法国，面包具有重要的文化地位：它与饮食习惯、街区商店和社交时刻联系在一起。",
+      "zhSentences": [
+        "长棍面包是一种细长、较轻的面包，人们常在早晨到面包店购买。",
+        "它伴随许多餐食，也可以在餐桌上与他人分享。",
+        "在法国，面包具有重要的文化地位：它与饮食习惯、街区商店和社交时刻联系在一起。"
+      ]
+    },
+    {
+      "title": "Le béret et les identités régionales",
+      "fr": "Le béret est associé à plusieurs régions du sud-ouest de la France, notamment au Béarn et au Pays basque. Il a d’abord une fonction pratique : protéger la tête du soleil, du vent et de la pluie. Avec le temps, il devient aussi un signe régional et un accessoire utilisé dans les représentations touristiques de la France.",
+      "zh": "贝雷帽与法国西南部多个地区联系在一起，尤其是贝阿恩和巴斯克地区。它最初具有实用功能：保护头部免受阳光、风和雨水影响。随着时间推移，它也成为地方标志，并被用于法国的旅游形象展示。",
+      "zhSentences": [
+        "贝雷帽与法国西南部多个地区联系在一起，尤其是贝阿恩和巴斯克地区。",
+        "它最初具有实用功能：保护头部免受阳光、风和雨水影响。",
+        "随着时间推移，它也成为地方标志，并被用于法国的旅游形象展示。"
+      ]
+    },
+    {
+      "title": "Les clichés nationaux",
+      "fr": "Une baguette, un béret et une marinière forment parfois l’image stéréotypée du Français. Ces symboles sont faciles à reconnaître, mais ils ne décrivent pas toute la diversité de la société française. Les clichés simplifient une réalité complexe : ils peuvent être amusants, mais ils peuvent aussi cacher les différences régionales, sociales et générationnelles.",
+      "zh": "长棍面包、贝雷帽和海魂衫有时构成了法国人的刻板形象。这些符号容易辨认，却无法呈现法国社会的全部多样性。刻板印象简化了复杂现实：它们有时很有趣，但也可能遮蔽地区、社会和代际差异。",
+      "zhSentences": [
+        "长棍面包、贝雷帽和海魂衫有时构成了法国人的刻板形象。",
+        "这些符号容易辨认，却无法呈现法国社会的全部多样性。",
+        "刻板印象简化了复杂现实：它们有时很有趣，但也可能遮蔽地区、社会和代际差异。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quels objets représentent la France dans le texte ?",
+    "Où achète-t-on la baguette le matin ?",
+    "Comment porte-t-on une baguette lorsque les mains sont occupées ?",
+    "Pourquoi ne faut-il pas casser la baguette avant le repas ?",
+    "De quelle région vient le béret ?",
+    "Pourquoi les bergers portaient-ils le béret ?"
+  ],
+  "sourceNotes": [
+    "原书注释解释了couper与rompre的区别、贝阿恩地区、巴斯克节日，以及长棍面包与贝雷帽构成的法国男性刻板形象。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "238–240",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/baguette-beret/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 9.987
+      },
+      {
+        "start": 10.347,
+        "end": 18.6321
+      },
+      {
+        "start": 18.8021,
+        "end": 27.5399
+      },
+      {
+        "start": 27.8999,
+        "end": 40.4342
+      },
+      {
+        "start": 40.7942,
+        "end": 48.3942
+      },
+      {
+        "start": 48.5643,
+        "end": 58.9043
+      }
+    ]
+  }
+}

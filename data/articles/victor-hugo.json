@@ -1,0 +1,266 @@
+{
+  "id": "victor-hugo",
+  "title": "Victor Hugo",
+  "chineseTitle": "维克多·雨果",
+  "level": "B2",
+  "topic": "culture",
+  "summary": "雨果的文学影响为何不仅来自作品数量，也来自他对贫困者、受压迫者和公共生活的关注？",
+  "groups": [
+    [
+      "La première chose qu’on associe à Victor Hugo c’est l'ampleur, l'échelle, le volume de sa production.",
+      "Il s’est exprimé dans des genres aussi différents que le roman, la poésie, le théâtre et l’essai."
+    ],
+    [
+      "Hugo a également été un homme engagé : élu député en 1848, il quitte la France trois ans plus tard à la suite du coup d'état de Louis-Napoléon Bonaparte.",
+      "Quand il rentre enfin après la défaite du Second Empire, Victor Hugo a passé vingt ans en exil.",
+      "Il meurt en 1885 à Paris, à l’âge de 82 ans.",
+      "Des millions de Parisiens assistent à ses funérailles au Panthéon."
+    ],
+    [
+      "L'œuvre de Victor Hugo est un pôle majeur de la littérature française : romantique et baroque, son œuvre continue de surprendre par son exubérance et sa générosité.",
+      "Il reste aujourd’hui le plus populaire des auteurs français, on apprécie ses tableaux éloquents de la condition des plus pauvres, des opprimés, du peuple silencieux."
+    ],
+    [
+      "Victor Hugo irrite aussi parfois et pour les mêmes raisons qu’il est aimé : lorsqu'on lui demandait qui était le plus grand poète français, André Gide a répondu : « Victor Hugo, hélas ! »"
+    ],
+    [
+      "Victor Hugo est incontournable : on marche partout en France le long d’avenues ou de boulevards Victor Hugo, on s'arrête sur des places Victor Hugo, on déjeune dans des brasseries Victor Hugo, les enfants étudient dans des « écoles Victor Hugo ».",
+      "Le visage aux cheveux blancs du penseur social au front si large a même figuré longtemps sur les billets de 5 francs."
+    ]
+  ],
+  "sentenceTranslations": [
+    "人们首先会把**宏大、规模和作品数量**与维克多·雨果联系起来。",
+    "他**涉足多种文学体裁**，包括小说、诗歌、戏剧和随笔。",
+    "雨果也是**一位积极投身公共事务的人**：1848年当选议员，三年后**因路易-拿破仑·波拿巴发动政变**而离开法国。",
+    "第二帝国覆灭后，他终于回到法国；此前他已**在流亡中度过二十年**。",
+    "他于1885年在巴黎去世，享年82岁。",
+    "数百万巴黎人参加了他在先贤祠举行的葬礼。",
+    "维克多·雨果的作品是**法国文学的重要支柱**。他的作品兼具浪漫主义和巴洛克风格，至今仍以其丰富、奔放和慷慨的气质令人惊叹。",
+    "他至今仍是最受欢迎的法国作家，人们欣赏他**对穷人、受压迫者和沉默大众处境的生动描绘**。",
+    "雨果有时也令人恼火，原因恰恰与他受人喜爱的原因相同。有人问谁是法国最伟大的诗人时，安德烈·纪德回答：“维克多·雨果，唉！”",
+    "维克多·雨果**无处不在**：法国各地有以他命名的大道和林荫道，有雨果广场、雨果啤酒店，孩子们也在“雨果学校”读书。",
+    "这位白发苍苍、额头宽阔的社会思想家形象，甚至曾长期印在法国五法郎纸币上。"
+  ],
+  "highlights": [
+    "l'ampleur, l'échelle, le volume",
+    "s’est exprimé dans des genres",
+    "un homme engagé",
+    "à la suite du coup d'état",
+    "a passé vingt ans en exil",
+    "un pôle majeur de la littérature française",
+    "la condition des plus pauvres",
+    "est incontournable"
+  ],
+  "vocabulary": [
+    {
+      "fr": "ampleur",
+      "pos": "n.f.",
+      "definition": "la grande dimension, l’importance",
+      "zh": "规模；宏大"
+    },
+    {
+      "fr": "échelle",
+      "pos": "n.f.",
+      "definition": "la dimension ou le niveau d’un phénomène",
+      "zh": "规模；层次"
+    },
+    {
+      "fr": "production",
+      "pos": "n.f.",
+      "definition": "l’ensemble des œuvres créées",
+      "zh": "创作成果"
+    },
+    {
+      "fr": "engagé, e",
+      "pos": "adj.",
+      "definition": "qui prend position dans la vie sociale ou politique",
+      "zh": "积极参与公共事务的"
+    },
+    {
+      "fr": "député",
+      "pos": "n.m.",
+      "definition": "un représentant élu à l’Assemblée",
+      "zh": "议员"
+    },
+    {
+      "fr": "exil",
+      "pos": "n.m.",
+      "definition": "l’éloignement forcé de son pays",
+      "zh": "流亡"
+    },
+    {
+      "fr": "funérailles",
+      "pos": "n.f.pl.",
+      "definition": "une cérémonie organisée après un décès",
+      "zh": "葬礼"
+    },
+    {
+      "fr": "opprimé, e",
+      "pos": "adj.",
+      "definition": "qui subit une domination ou une injustice",
+      "zh": "受压迫的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "associer A à B",
+      "zh": "把A与B联系起来",
+      "example": "On associe souvent Hugo à la littérature romantique."
+    },
+    {
+      "fr": "s’exprimer dans un genre",
+      "zh": "以某种体裁进行表达",
+      "example": "Il s’exprime dans le roman et la poésie."
+    },
+    {
+      "fr": "à la suite de",
+      "zh": "由于；继……之后",
+      "example": "Il part à la suite du coup d’État."
+    },
+    {
+      "fr": "passer du temps en exil",
+      "zh": "在流亡中度过时间",
+      "example": "Il a passé vingt ans en exil."
+    },
+    {
+      "fr": "assister à",
+      "zh": "参加；出席",
+      "example": "Des milliers de personnes assistent aux funérailles."
+    },
+    {
+      "fr": "surprendre par",
+      "zh": "以……令人惊讶",
+      "example": "Son œuvre surprend par sa richesse."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动语态：être élu",
+      "detail": "élu député en 1848 是过去分词短语，表示“于1848年当选议员”。",
+      "examples": [
+        {
+          "fr": "Élu député, il quitte ensuite la France.",
+          "zh": "当选议员后，他随后离开法国。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 où / lorsque",
+      "detail": "lorsqu’on lui demandait… 引出过去反复发生的情境；où 可引导地点或抽象情境关系从句。",
+      "examples": [
+        {
+          "fr": "Lorsqu’on lui demandait son avis, il répondait avec humour.",
+          "zh": "人们问他意见时，他总是幽默地回答。"
+        }
+      ]
+    },
+    {
+      "title": "比较结构：pour les mêmes raisons que",
+      "detail": "表示“出于与……相同的原因”，用于解释两种看似相反的评价。",
+      "examples": [
+        {
+          "fr": "Il est aimé et critiqué pour les mêmes raisons.",
+          "zh": "他因同样的原因受到喜爱和批评。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le Panthéon et la mémoire nationale",
+      "fr": "Le Panthéon se trouve dans le Quartier latin à Paris. Il accueille les tombeaux de plusieurs personnalités auxquelles la République rend hommage. Y être inhumé signifie entrer dans une mémoire nationale officielle. La cérémonie autour de Victor Hugo en 1885 a été un événement majeur, qui a montré l’importance de l’écrivain dans la vie publique française.",
+      "zh": "先贤祠位于巴黎拉丁区，是多位受到共和国纪念的人物的安葬地。被安葬于此意味着进入国家正式记忆。1885年围绕维克多·雨果举行的葬礼是一件重大公共事件，显示出这位作家在法国公共生活中的重要地位。",
+      "zhSentences": [
+        "先贤祠位于巴黎拉丁区，是多位受到共和国纪念的人物的安葬地。",
+        "被安葬于此意味着进入国家正式记忆。",
+        "1885年围绕维克多·雨果举行的葬礼是一件重大公共事件，显示出这位作家在法国公共生活中的重要地位。"
+      ]
+    },
+    {
+      "title": "Victor Hugo, écrivain et homme politique",
+      "fr": "Victor Hugo ne se limite pas à la littérature. Il prend position sur la peine de mort, la pauvreté, l’éducation et la liberté politique. Ses discours et ses textes montrent qu’un écrivain peut intervenir dans les débats de son époque. Son parcours associe ainsi création littéraire, engagement politique et expérience de l’exil.",
+      "zh": "维克多·雨果的身份并不局限于文学。他对死刑、贫困、教育和政治自由等问题表达立场。他的演讲和作品说明，作家也可以参与自己所处时代的公共讨论。因此，他的人生经历将文学创作、政治参与和流亡经验联系在一起。",
+      "zhSentences": [
+        "维克多·雨果的身份并不局限于文学。",
+        "他对死刑、贫困、教育和政治自由等问题表达立场。",
+        "他的演讲和作品说明，作家也可以参与自己所处时代的公共讨论。",
+        "因此，他的人生经历将文学创作、政治参与和流亡经验联系在一起。"
+      ]
+    },
+    {
+      "title": "Les Misérables et la représentation du peuple",
+      "fr": "Dans Les Misérables, Hugo raconte des vies marquées par la pauvreté, la violence sociale et l’injustice. Le roman donne une place importante aux personnages ordinaires et aux personnes exclues. Il ne présente pas seulement des destins individuels : il interroge aussi les institutions et les conditions sociales qui produisent la misère.",
+      "zh": "在《悲惨世界》中，雨果讲述了被贫困、社会暴力和不公正塑造的人生。小说赋予普通人物和被排斥者重要位置。它不仅呈现个人命运，也追问制造贫困的制度和社会条件。",
+      "zhSentences": [
+        "在《悲惨世界》中，雨果讲述了被贫困、社会暴力和不公正塑造的人生。",
+        "小说赋予普通人物和被排斥者重要位置。",
+        "它不仅呈现个人命运，也追问制造贫困的制度和社会条件。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quels genres littéraires Victor Hugo a-t-il pratiqués ?",
+    "Pourquoi a-t-il quitté la France en 1851 ?",
+    "Combien de temps a-t-il vécu en exil ?",
+    "Pourquoi son œuvre est-elle importante dans la littérature française ?",
+    "Quelles catégories de personnes sont mises en valeur dans ses œuvres ?",
+    "Pourquoi le texte le présente-t-il comme incontournable ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了雨果的生平与代表作、1848年第二共和国、拿破仑三世、先贤祠、安德烈·纪德，以及以雨果命名的公共空间。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "207–210",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/victor-hugo/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 5.9584
+      },
+      {
+        "start": 6.1284,
+        "end": 11.6038
+      },
+      {
+        "start": 11.9638,
+        "end": 21.2125
+      },
+      {
+        "start": 21.3825,
+        "end": 27.1133
+      },
+      {
+        "start": 27.2834,
+        "end": 31.412
+      },
+      {
+        "start": 31.582,
+        "end": 35.0605
+      },
+      {
+        "start": 35.4205,
+        "end": 45.7257
+      },
+      {
+        "start": 45.8957,
+        "end": 55.1908
+      },
+      {
+        "start": 55.5508,
+        "end": 66.0534
+      },
+      {
+        "start": 66.4134,
+        "end": 80.9678
+      },
+      {
+        "start": 81.1378,
+        "end": 87.1357
+      }
+    ]
+  }
+}

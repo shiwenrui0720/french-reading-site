@@ -1,0 +1,227 @@
+{
+  "id": "tgv",
+  "title": "TGV",
+  "chineseTitle": "高速列车",
+  "level": "A2",
+  "topic": "work",
+  "summary": "高速铁路如何改变法国人对距离、通勤和区域旅游的理解？",
+  "groups": [
+    [
+      "Le Train à Grande Vitesse (TGV) est l’un des plus rapides de la planète et, depuis trente ans, ce phénomène de la technologie ferroviaire française a révolutionné la notion de distance dans le pays.",
+      "Grâce à ce bolide qui traverse le territoire dans toutes les directions, l'Atlantique et la Méditerranée, autrefois des rivages si éloignés, sont maintenant à moins de trois heures de la capitale.",
+      "Les grandes villes de France et les pays voisins paraissent aussi tout proches."
+    ],
+    [
+      "Avec le TGV, habiter à Lyon et travailler à Paris n’est plus une chose inimaginable, passer de courts week-ends à 800 km de chez soi est devenu tout à fait possible : « TGV, plus de vie dans votre vie », assure le slogan publicitaire."
+    ],
+    [
+      "Le TGV a contribué massivement à l'essor du tourisme régional, il est aussi largement responsable de la flambée des prix immobiliers dans le sud de la France."
+    ]
+  ],
+  "sentenceTranslations": [
+    "高速列车（TGV）是世界上速度最快的列车之一。三十年来，这一法国铁路技术的代表**改变了法国人对距离的理解**。",
+    "**凭借这种能够向各个方向穿越国土的高速列车**，过去距离首都很远的大西洋和地中海沿岸，如今都在**三小时以内**。",
+    "法国的大城市和邻国**看起来也近在咫尺**。",
+    "有了TGV，住在里昂、在巴黎工作**不再是难以想象的事情**；在离家800公里的地方度过一个短周末，也**完全成为可能**。广告口号这样说：“TGV，让你的生活更加丰富。”",
+    "TGV**极大地促进了地区旅游的发展**，同时也在很大程度上推动了法国南部**房地产价格的快速上涨**。"
+  ],
+  "highlights": [
+    "a révolutionné la notion de distance",
+    "à moins de trois heures",
+    "paraissent aussi tout proches",
+    "n’est plus une chose inimaginable",
+    "tout à fait possible",
+    "contribué massivement à l'essor",
+    "flambée des prix immobiliers",
+    "Grâce à ce bolide"
+  ],
+  "vocabulary": [
+    {
+      "fr": "ferroviaire",
+      "pos": "adj.",
+      "definition": "qui se rapporte au chemin de fer",
+      "zh": "铁路的"
+    },
+    {
+      "fr": "bolide",
+      "pos": "n.m.",
+      "definition": "un véhicule très rapide",
+      "zh": "高速交通工具"
+    },
+    {
+      "fr": "autrefois",
+      "pos": "adv.",
+      "definition": "avant, dans le passé",
+      "zh": "从前；过去"
+    },
+    {
+      "fr": "éloigné, e",
+      "pos": "adj.",
+      "definition": "situé à grande distance",
+      "zh": "遥远的"
+    },
+    {
+      "fr": "essor",
+      "pos": "n.m.",
+      "definition": "la croissance, le développement",
+      "zh": "发展；兴起"
+    },
+    {
+      "fr": "flambée",
+      "pos": "n.f.",
+      "definition": "une augmentation rapide et forte",
+      "zh": "暴涨"
+    },
+    {
+      "fr": "immobilier, ère",
+      "pos": "adj.",
+      "definition": "qui se rapporte aux logements et aux propriétés",
+      "zh": "房地产的"
+    },
+    {
+      "fr": "rivage",
+      "pos": "n.m.",
+      "definition": "le bord de la mer",
+      "zh": "海岸"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "grâce à",
+      "zh": "得益于；由于",
+      "example": "Grâce au train, le trajet est plus rapide."
+    },
+    {
+      "fr": "à moins de trois heures de",
+      "zh": "距离……不到三小时",
+      "example": "La ville est à moins de trois heures de Paris."
+    },
+    {
+      "fr": "ne plus être une chose inimaginable",
+      "zh": "不再是难以想象的事",
+      "example": "Travailler à distance n’est plus inimaginable."
+    },
+    {
+      "fr": "tout à fait possible",
+      "zh": "完全可能",
+      "example": "Un court séjour est tout à fait possible."
+    },
+    {
+      "fr": "contribuer à l’essor de",
+      "zh": "促进……的发展",
+      "example": "Le train contribue à l’essor du tourisme."
+    },
+    {
+      "fr": "être responsable de",
+      "zh": "对……负有责任；导致",
+      "example": "La demande est responsable de la hausse des prix."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "比较级：l’un des plus…",
+      "detail": "l’un des plus rapides 表示“最快的……之一”，后接形容词最高级形式。",
+      "examples": [
+        {
+          "fr": "Le TGV est l’un des trains les plus rapides.",
+          "zh": "TGV是速度最快的列车之一。"
+        }
+      ]
+    },
+    {
+      "title": "grâce à + 名词",
+      "detail": "表示积极原因或有利条件，意思是“得益于”。",
+      "examples": [
+        {
+          "fr": "Grâce au TGV, les villes sont plus proches.",
+          "zh": "得益于TGV，城市之间显得更近。"
+        }
+      ]
+    },
+    {
+      "title": "ne… plus：不再",
+      "detail": "n’est plus une chose inimaginable 表示某件事不再难以想象。",
+      "examples": [
+        {
+          "fr": "Habiter loin de son travail n’est plus inimaginable.",
+          "zh": "住在离工作地点很远的地方不再难以想象。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La naissance du TGV",
+      "fr": "Le TGV entre en service commercial en France en 1981, sur la ligne Paris–Lyon. Il devient rapidement un symbole de la modernisation ferroviaire. Les lignes à grande vitesse réduisent le temps de trajet entre les grandes villes et transforment les habitudes de déplacement. Le réseau s’étend ensuite vers l’ouest, le nord et le sud du pays.",
+      "zh": "法国TGV于1981年在巴黎—里昂线路上开始商业运营。它很快成为铁路现代化的象征。高速铁路缩短了大城市之间的旅行时间，也改变了人们的出行习惯。此后，高速铁路网逐渐向法国西部、北部和南部延伸。",
+      "zhSentences": [
+        "法国TGV于1981年在巴黎—里昂线路上开始商业运营。",
+        "它很快成为铁路现代化的象征。",
+        "高速铁路缩短了大城市之间的旅行时间，也改变了人们的出行习惯。",
+        "此后，高速铁路网逐渐向法国西部、北部和南部延伸。"
+      ]
+    },
+    {
+      "title": "La grande vitesse et les territoires",
+      "fr": "Une gare TGV peut rapprocher une ville d’un grand centre économique. Les entreprises, les touristes et les habitants peuvent profiter de trajets plus rapides. Mais les effets ne sont pas toujours identiques : certaines villes bénéficient d’une meilleure connexion, tandis que d’autres restent à l’écart du réseau. Les prix immobiliers peuvent aussi augmenter près des gares.",
+      "zh": "一座TGV车站可以让一座城市与大型经济中心的距离变得更近。企业、游客和居民都可能从更快的交通中受益。但影响并不总是相同：有些城市获得了更好的连接，另一些城市却仍处于铁路网之外。车站附近的房地产价格也可能上涨。",
+      "zhSentences": [
+        "一座TGV车站可以让一座城市与大型经济中心的距离变得更近。",
+        "企业、游客和居民都可能从更快的交通中受益。",
+        "但影响并不总是相同：有些城市获得了更好的连接，另一些城市却仍处于铁路网之外。",
+        "车站附近的房地产价格也可能上涨。"
+      ]
+    },
+    {
+      "title": "Le train et la transition écologique",
+      "fr": "Le train peut transporter beaucoup de voyageurs avec une consommation d’énergie par personne généralement inférieure à celle de l’avion ou de la voiture individuelle. Son bilan dépend toutefois de la production d’électricité, de la construction des lignes et du taux de remplissage. Le choix du transport doit donc tenir compte de la distance, du temps disponible et des infrastructures.",
+      "zh": "与飞机或私人汽车相比，火车通常能够以更低的人均能耗运送大量旅客。不过，它的环境影响仍取决于电力生产、铁路建设和上座率。因此，选择交通方式时，需要考虑距离、可用时间和基础设施。",
+      "zhSentences": [
+        "与飞机或私人汽车相比，火车通常能够以更低的人均能耗运送大量旅客。",
+        "不过，它的环境影响仍取决于电力生产、铁路建设和上座率。",
+        "因此，选择交通方式时，需要考虑距离、可用时间和基础设施。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quelle est la caractéristique principale du TGV ?",
+    "Depuis quand le TGV a-t-il révolutionné la notion de distance en France ?",
+    "Combien de temps faut-il pour rejoindre les côtes depuis Paris selon le texte ?",
+    "Qu’est-ce que le TGV permet de faire aujourd’hui ?",
+    "Pourquoi le tourisme régional bénéficie-t-il du TGV ?",
+    "Quel impact le TGV a-t-il sur les prix immobiliers ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了法国高速铁路的发展、欧洲跨境线路以及大西洋线和地中海线。原书中的线路时间和运营数据应视为出版时信息。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "170–172",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/tgv/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 10.4979
+      },
+      {
+        "start": 10.6679,
+        "end": 21.1356
+      },
+      {
+        "start": 21.3056,
+        "end": 25.3878
+      },
+      {
+        "start": 25.7478,
+        "end": 39.002
+      },
+      {
+        "start": 39.362,
+        "end": 47.38
+      }
+    ]
+  }
+}

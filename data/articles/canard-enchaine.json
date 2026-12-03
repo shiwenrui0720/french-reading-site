@@ -1,0 +1,250 @@
+{
+  "id": "canard-enchaine",
+  "title": "Canard Enchaîné",
+  "chineseTitle": "《鸭鸣报》",
+  "level": "B2",
+  "topic": "culture",
+  "summary": "《鸭鸣报》如何通过讽刺、调查报道和独立经营，成为法国新闻自由的象征？",
+  "groups": [
+    [
+      "Le journal le plus respecté — et le plus craint de France — a publié son premier numéro pendant la Grande Guerre (1914–1918).",
+      "Son fondateur, Maurice Maréchal, voulait contrer avec humour la voix du gouvernement, qu'il qualifiait de « bourrage de crâne »."
+    ],
+    [
+      "Le Canard Enchaîné n'a pas cessé de paraître depuis, à l'exception de la période de l'Occupation de 1940 à 1944.",
+      "Chaque mercredi, jour de la publication de l'hebdomadaire satirique, une certaine nervosité s’installe : le Canard va-t-il révéler un nouveau scandale, dénoncer la fraude d’un ministre ou révéler une « affaire » qui va déstabiliser un haut-responsable du monde politique ou de la finance ?",
+      "Sur un ton ironique, le journal commente l'actualité d’une autre manière, en spectateur et en témoin."
+    ],
+    [
+      "Le Canard, comme il est communément appelé, bénéficie d’un réseau de sources proches des milieux du gouvernement, de l'administration et des affaires.",
+      "Ces sources lui permettent généralement d'obtenir des informations fiables et exclusives, qui alimentent les articles et les enquêtes.",
+      "Lorsqu'un « couac » (information erronée) a été publié, le journal corrige aussitôt avec une note dans la rubrique « Pan sur le bec ! »."
+    ],
+    [
+      "Emblème de la liberté de la presse et de son indépendance face au pouvoir, le Canard ne contient aucune publicité, ses revenus viennent essentiellement d’un lectorat fidèle et de ses nombreux abonnés."
+    ]
+  ],
+  "sentenceTranslations": [
+    "法国**最受尊敬**、也最令人畏惧的报纸，在第一次世界大战期间（1914—1918）发行了创刊号。",
+    "创办人莫里斯·马雷夏尔希望**用幽默抵制**政府的声音，并把政府的宣传称为“洗脑”。",
+    "除了1940年至1944年德国占领时期，《鸭鸣报》此后**从未停止出版**。",
+    "每到星期三——这份讽刺周报的出版日——人们便会有些紧张：它会不会**揭露新的丑闻**、指控某位部长欺诈，或曝光一桩足以动摇政界或金融界高层的“事件”？",
+    "这份报纸**以讽刺的语气**，从旁观者和见证者的角度，以不同方式评论时事。",
+    "通常被简称为“鸭报”的它，**拥有一个接近政府、行政部门和商业领域的人脉消息网络**。",
+    "这些消息来源通常使它能够获得可靠而独家的信息，为文章和调查报道提供材料。",
+    "如果报纸刊登了错误信息，它会立即在“拍一下鸭嘴！”栏目中刊登说明予以更正。",
+    "作为新闻自由以及不受权力控制的独立性的象征，《鸭鸣报》**不刊登任何广告**，其收入主要来自忠实读者和大量订户。"
+  ],
+  "highlights": [
+    "le plus respecté",
+    "contrer avec humour",
+    "n'a pas cessé de paraître",
+    "révéler un nouveau scandale",
+    "bénéficie d’un réseau de sources",
+    "ne contient aucune publicité",
+    "Sur un ton ironique"
+  ],
+  "vocabulary": [
+    {
+      "fr": "craint, e",
+      "pos": "adj.",
+      "definition": "qui inspire la peur",
+      "zh": "令人畏惧的"
+    },
+    {
+      "fr": "bourrage de crâne",
+      "pos": "n.m.",
+      "definition": "une propagande destinée à influencer les esprits",
+      "zh": "洗脑式宣传"
+    },
+    {
+      "fr": "hebdomadaire",
+      "pos": "n.m.",
+      "definition": "un journal publié chaque semaine",
+      "zh": "周刊"
+    },
+    {
+      "fr": "témoin",
+      "pos": "n.m.",
+      "definition": "une personne qui observe et rapporte un fait",
+      "zh": "见证者"
+    },
+    {
+      "fr": "réseau",
+      "pos": "n.m.",
+      "definition": "un ensemble de relations ou de contacts",
+      "zh": "网络；人脉"
+    },
+    {
+      "fr": "fiable",
+      "pos": "adj.",
+      "definition": "qui inspire confiance",
+      "zh": "可靠的"
+    },
+    {
+      "fr": "lectorat",
+      "pos": "n.m.",
+      "definition": "l’ensemble des lecteurs d’une publication",
+      "zh": "读者群"
+    },
+    {
+      "fr": "abonné",
+      "pos": "n.m.",
+      "definition": "un lecteur qui paie pour recevoir une publication",
+      "zh": "订户"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "ne pas cesser de + infinitif",
+      "zh": "持续不断地……",
+      "example": "Le journal n’a pas cessé de paraître."
+    },
+    {
+      "fr": "à l’exception de",
+      "zh": "除了……之外",
+      "example": "Le journal paraît chaque semaine, à l’exception de certaines périodes."
+    },
+    {
+      "fr": "sur un ton ironique",
+      "zh": "以讽刺的语气",
+      "example": "Le journaliste écrit sur un ton ironique."
+    },
+    {
+      "fr": "bénéficier de",
+      "zh": "受益于；拥有",
+      "example": "Le journal bénéficie d’un réseau de sources."
+    },
+    {
+      "fr": "obtenir des informations fiables",
+      "zh": "获得可靠信息",
+      "example": "Les journalistes cherchent à obtenir des informations fiables."
+    },
+    {
+      "fr": "être indépendant face à",
+      "zh": "在……面前保持独立",
+      "example": "La presse doit être indépendante face au pouvoir."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "à l’exception de：排除某一时期",
+      "detail": "表示“除了……之外”，用于说明一个持续状态中唯一的例外。",
+      "examples": [
+        {
+          "fr": "Le journal paraît depuis 1915, à l’exception de la période de l’Occupation.",
+          "zh": "这份报纸自1915年以来持续出版，德国占领时期除外。"
+        }
+      ]
+    },
+    {
+      "title": "将来时疑问：va-t-il révéler… ?",
+      "detail": "va-t-il + infinitif 是近将来倒装疑问句，表达对即将发生事件的猜测。",
+      "examples": [
+        {
+          "fr": "Le journal va-t-il révéler un scandale ?",
+          "zh": "这份报纸会揭露一桩丑闻吗？"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "des informations fiables et exclusives, qui alimentent… 中，qui 指代 informations，补充其作用。",
+      "examples": [
+        {
+          "fr": "Les informations qui alimentent les enquêtes.",
+          "zh": "为调查报道提供材料的信息。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La presse satirique en France",
+      "fr": "La presse satirique utilise l’humour, l’ironie et parfois le dessin pour commenter la vie politique et sociale. Elle ne cherche pas seulement à informer : elle met en évidence les contradictions et les comportements qu’elle juge discutables. En France, les journaux satiriques ont une longue histoire, liée aux débats sur la liberté d’expression, la censure et la critique du pouvoir.",
+      "zh": "讽刺性报刊利用幽默、反讽，有时也借助漫画来评论政治和社会生活。它的目标不只是提供信息，也会突出它认为值得质疑的矛盾和行为。在法国，讽刺报刊有着悠久历史，与言论自由、审查制度和权力批评等讨论密切相关。",
+      "zhSentences": [
+        "讽刺性报刊利用幽默、反讽，有时也借助漫画来评论政治和社会生活。",
+        "它的目标不只是提供信息，也会突出它认为值得质疑的矛盾和行为。",
+        "在法国，讽刺报刊有着悠久历史，与言论自由、审查制度和权力批评等讨论密切相关。"
+      ]
+    },
+    {
+      "title": "L’indépendance économique d’un journal",
+      "fr": "Un journal peut dépendre de plusieurs ressources : les ventes, les abonnements, la publicité et parfois des aides publiques. Chaque source de financement peut créer des relations particulières avec des acteurs extérieurs. L’absence de publicité est parfois présentée comme une manière de protéger l’indépendance éditoriale. Mais elle impose aussi de conserver un lectorat fidèle et suffisamment nombreux.",
+      "zh": "报纸可能依靠多种收入来源：零售、订阅、广告，有时也包括公共补助。每一种资金来源都可能使报纸与外部行动者形成特定关系。不刊登广告有时被视为保护编辑独立性的一种方式，但这也要求报纸维持足够稳定、数量充足的读者群。",
+      "zhSentences": [
+        "报纸可能依靠多种收入来源：零售、订阅、广告，有时也包括公共补助。",
+        "每一种资金来源都可能使报纸与外部行动者形成特定关系。",
+        "不刊登广告有时被视为保护编辑独立性的一种方式，但这也要求报纸维持足够稳定、数量充足的读者群。"
+      ]
+    },
+    {
+      "title": "La correction des erreurs",
+      "fr": "Une rédaction indépendante doit aussi reconnaître ses erreurs. Lorsqu’une information est fausse ou incomplète, la correction permet de rétablir les faits et de maintenir la confiance des lecteurs. La transparence ne consiste donc pas à prétendre qu’un journal ne se trompe jamais, mais à expliquer ce qui a été corrigé et pourquoi.",
+      "zh": "独立的编辑部也必须承认错误。当一条信息有误或不完整时，更正能够恢复事实，并维持读者的信任。因此，透明并不意味着声称报纸从不出错，而是说明哪些内容得到更正，以及更正的原因。",
+      "zhSentences": [
+        "独立的编辑部也必须承认错误。",
+        "当一条信息有误或不完整时，更正能够恢复事实，并维持读者的信任。",
+        "因此，透明并不意味着声称报纸从不出错，而是说明哪些内容得到更正，以及更正的原因。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quand le Canard Enchaîné a-t-il publié son premier numéro ?",
+    "Pourquoi son fondateur voulait-il créer ce journal ?",
+    "À quelle fréquence le journal paraît-il ?",
+    "Quelles sortes d’informations cherche-t-il à révéler ?",
+    "Comment le journal obtient-il des informations exclusives ?",
+    "Quelles sont ses principales sources de revenus ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了《鸭鸣报》的创刊背景、创办人Maurice Maréchal、名称与新闻审查的关系，以及其更正栏目。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "188–190",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/canard-enchaine/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 9.1279
+      },
+      {
+        "start": 9.2979,
+        "end": 16.5729
+      },
+      {
+        "start": 16.9329,
+        "end": 24.2427
+      },
+      {
+        "start": 24.4127,
+        "end": 40.5461
+      },
+      {
+        "start": 40.7161,
+        "end": 47.2596
+      },
+      {
+        "start": 47.6196,
+        "end": 55.5912
+      },
+      {
+        "start": 55.7612,
+        "end": 62.7343
+      },
+      {
+        "start": 62.9044,
+        "end": 70.2374
+      },
+      {
+        "start": 70.5974,
+        "end": 81.8429
+      }
+    ]
+  }
+}

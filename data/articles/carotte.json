@@ -1,0 +1,252 @@
+{
+  "id": "carotte",
+  "title": "Carotte",
+  "chineseTitle": "烟店招牌",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "法国烟店门口的红色“胡萝卜”标志，背后隐藏着烟草贸易、监管与日常生活的历史。",
+  "groups": [
+    [
+      "Ce losange rouge est l’une des enseignes les plus familières des villes de France.",
+      "La « carotte » annonce un « bureau » de tabac, qui est en fait souvent un café et, parfois, un marchand de journaux.",
+      "Pourquoi une carotte ? Tout simplement parce qu'un morceau de carotte placé dans un paquet de tabac aide à conserver sa fraîcheur."
+    ],
+    [
+      "Le jour comme la nuit, cette enseigne est associée à un sentiment de délivrance pour les fumeurs en manque de cigarettes, qui pourront enfin acheter leur prochain paquet.",
+      "Le commerce des cigarettes est sévèrement réglementé en France, il n'existe pas de distributeurs automatiques et vendre du tabac nécessite une autorisation officielle."
+    ],
+    [
+      "Les bureaux de tabac ne vendent pas que des cigarettes.",
+      "On y trouve aussi des bonbons, des timbres-poste, des cartes postales, des journaux et des magazines.",
+      "Tout en buvant un café, on peut également tenter sa chance en jouant au Loto, ou parier sur des chevaux au Tiercé."
+    ],
+    [
+      "Avec les lois qui interdisent de fumer dans tous les endroits publics, avec la prohibition systématique de la publicité pour les cigarettes et les multiples campagnes de sensibilisation aux dangers du tabac, cette fameuse icône pourrait un jour disparaître des rues de France."
+    ]
+  ],
+  "sentenceTranslations": [
+    "这个红色菱形标志是法国城市中**最常见的招牌之一**。",
+    "“胡萝卜”标志代表烟草店，而这种店铺实际上通常也是咖啡馆，有时还兼卖报纸。",
+    "为什么用胡萝卜？一种简单的解释是，把一块胡萝卜放进烟草包中**有助于保持烟草的新鲜**。",
+    "无论白天还是夜晚，这个招牌都会让缺烟的吸烟者**感到一种解脱**，因为他们终于可以购买下一包烟。",
+    "法国对香烟贸易**实行严格监管**，不设自动售烟机，销售烟草需要官方许可。",
+    "烟草店**卖的不只是香烟**。",
+    "那里还可以买到糖果、邮票、明信片、报纸和杂志。",
+    "人们一边喝咖啡，一边也可以**试试运气**买彩票，或者下注赛马。",
+    "随着法律禁止在所有公共场所吸烟、香烟广告受到系统性禁止，以及多项宣传烟草危害的活动不断开展，这个著名标志有一天可能会**从法国街道上消失**。"
+  ],
+  "highlights": [
+    "l’une des enseignes les plus familières",
+    "aide à conserver sa fraîcheur",
+    "est associée à un sentiment de délivrance",
+    "est sévèrement réglementé",
+    "ne vendent pas que des cigarettes",
+    "tenter sa chance",
+    "disparaître des rues de France"
+  ],
+  "vocabulary": [
+    {
+      "fr": "losange",
+      "pos": "n.m.",
+      "definition": "une figure géométrique à quatre côtés égaux",
+      "zh": "菱形"
+    },
+    {
+      "fr": "enseigne",
+      "pos": "n.f.",
+      "definition": "un panneau qui indique un commerce",
+      "zh": "招牌"
+    },
+    {
+      "fr": "conserver",
+      "pos": "v.t.",
+      "definition": "maintenir, garder",
+      "zh": "保存；保持"
+    },
+    {
+      "fr": "délivrance",
+      "pos": "n.f.",
+      "definition": "une libération, un soulagement",
+      "zh": "解脱；解救"
+    },
+    {
+      "fr": "en manque de",
+      "pos": "loc.",
+      "definition": "avoir besoin de quelque chose",
+      "zh": "缺乏；急需"
+    },
+    {
+      "fr": "tenter",
+      "pos": "v.t.",
+      "definition": "essayer",
+      "zh": "尝试"
+    },
+    {
+      "fr": "parier",
+      "pos": "v.t.",
+      "definition": "engager de l’argent dans un jeu",
+      "zh": "下注；打赌"
+    },
+    {
+      "fr": "autorisation",
+      "pos": "n.f.",
+      "definition": "une permission officielle",
+      "zh": "官方许可"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être associé à",
+      "zh": "与……联系在一起",
+      "example": "Cette enseigne est associée aux bureaux de tabac."
+    },
+    {
+      "fr": "être en manque de",
+      "zh": "缺少；急需",
+      "example": "Il est en manque de cigarettes."
+    },
+    {
+      "fr": "nécessiter une autorisation",
+      "zh": "需要许可",
+      "example": "Vendre du tabac nécessite une autorisation."
+    },
+    {
+      "fr": "ne… pas que",
+      "zh": "不只是……",
+      "example": "Le bureau ne vend pas que des cigarettes."
+    },
+    {
+      "fr": "tenter sa chance",
+      "zh": "试试运气",
+      "example": "Elle tente sa chance au Loto."
+    },
+    {
+      "fr": "parier sur",
+      "zh": "在……上下注",
+      "example": "Il parie sur un cheval."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "les fumeurs… qui pourront… 中，qui 指代 fumeurs，补充说明吸烟者的处境。",
+      "examples": [
+        {
+          "fr": "Les fumeurs qui pourront acheter leur paquet.",
+          "zh": "能够购买香烟的吸烟者。"
+        }
+      ]
+    },
+    {
+      "title": "y：地点代词",
+      "detail": "On y trouve… 中的 y 代替前文提到的烟草店，表示“在那里”。",
+      "examples": [
+        {
+          "fr": "Dans ce commerce, on y trouve des journaux.",
+          "zh": "在这家店里可以买到报纸。"
+        }
+      ]
+    },
+    {
+      "title": "tout en + participe présent",
+      "detail": "Tout en buvant un café 表示两个动作同时发生，即“一边喝咖啡，一边……”。",
+      "examples": [
+        {
+          "fr": "Tout en buvant un café, il lit le journal.",
+          "zh": "他一边喝咖啡，一边看报纸。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le bureau de tabac en France",
+      "fr": "Le bureau de tabac est un commerce réglementé qui vend des produits du tabac et plusieurs articles de proximité. On y achète parfois des timbres, des journaux, des jeux ou des cartes. Dans certains quartiers, il fonctionne aussi comme café. Il occupe donc une place particulière dans la vie quotidienne et dans les commerces de proximité.",
+      "zh": "法国烟草店是一种受到监管的商店，出售烟草制品和多种日常用品。人们有时也在那里购买邮票、报纸、彩票或卡片。在一些街区，它同时经营咖啡馆。因此，它在日常生活和社区商业中占据特殊位置。",
+      "zhSentences": [
+        "法国烟草店是一种受到监管的商店，出售烟草制品和多种日常用品。",
+        "人们有时也在那里购买邮票、报纸、彩票或卡片。",
+        "在一些街区，它同时经营咖啡馆。",
+        "因此，它在日常生活和社区商业中占据特殊位置。"
+      ]
+    },
+    {
+      "title": "L’origine possible de la carotte",
+      "fr": "Plusieurs explications circulent sur l’origine de l’enseigne en forme de carotte. L’une évoque l’usage de morceaux de carotte pour conserver le tabac. Une autre rapproche sa forme de certains paquets de tabac roulés et attachés. L’histoire exacte reste discutée, ce qui montre qu’un symbole familier peut avoir plusieurs récits d’origine.",
+      "zh": "关于胡萝卜形状招牌的来源，存在多种解释。一种说法认为，人们曾用胡萝卜片保存烟草；另一种说法则将其形状与卷起并捆扎的烟草包联系起来。确切起源仍有争议，这说明一个熟悉的符号可能拥有多个起源故事。",
+      "zhSentences": [
+        "关于胡萝卜形状招牌的来源，存在多种解释。",
+        "一种说法认为，人们曾用胡萝卜片保存烟草；另一种说法则将其形状与卷起并捆扎的烟草包联系起来。",
+        "确切起源仍有争议，这说明一个熟悉的符号可能拥有多个起源故事。"
+      ]
+    },
+    {
+      "title": "Le tabac et la réglementation",
+      "fr": "La vente du tabac est encadrée par des règles de santé publique et de fiscalité. Les campagnes de prévention rappellent les risques liés au tabagisme. Les lois limitent aussi la publicité et les lieux où il est possible de fumer. Ces changements transforment progressivement la place du tabac dans les espaces publics.",
+      "zh": "烟草销售受到公共卫生和税收规则的管理。预防宣传不断提醒人们吸烟带来的风险。法律也限制烟草广告，并规定可以吸烟的场所。这些变化逐渐改变烟草在公共空间中的位置。",
+      "zhSentences": [
+        "烟草销售受到公共卫生和税收规则的管理。",
+        "预防宣传不断提醒人们吸烟带来的风险。",
+        "法律也限制烟草广告，并规定可以吸烟的场所。",
+        "这些变化逐渐改变烟草在公共空间中的位置。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Que représente la « carotte » ?",
+    "Quel type de commerce annonce-t-elle ?",
+    "Quelle explication le texte donne-t-il à l’origine de cette enseigne ?",
+    "Pourquoi le commerce du tabac est-il réglementé ?",
+    "Quels produits trouve-t-on dans un bureau de tabac ?",
+    "Pourquoi cette enseigne pourrait-elle disparaître ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了1906年烟草销售点悬挂招牌的规定、胡萝卜招牌来源的不同解释，以及法国烟草贸易监管。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "244–246",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/carotte/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 5.0528
+      },
+      {
+        "start": 5.2228,
+        "end": 11.2091
+      },
+      {
+        "start": 11.3791,
+        "end": 17.9865
+      },
+      {
+        "start": 18.3465,
+        "end": 26.9799
+      },
+      {
+        "start": 27.1499,
+        "end": 36.503
+      },
+      {
+        "start": 36.863,
+        "end": 39.8307
+      },
+      {
+        "start": 40.0007,
+        "end": 45.9986
+      },
+      {
+        "start": 46.1686,
+        "end": 52.6309
+      },
+      {
+        "start": 52.9909,
+        "end": 67.3595
+      }
+    ]
+  }
+}

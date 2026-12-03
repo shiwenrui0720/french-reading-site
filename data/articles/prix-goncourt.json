@@ -1,0 +1,258 @@
+{
+  "id": "prix-goncourt",
+  "title": "Prix Goncourt",
+  "chineseTitle": "龚古尔文学奖",
+  "level": "A2",
+  "topic": "culture",
+  "summary": "龚古尔文学奖如何通过评审制度、媒体关注与出版市场影响法国文学？",
+  "groups": [
+    [
+      "Le prix Goncourt est le plus prestigieux des prix littéraires attribués en France.",
+      "Il a été établi à la suite d’un don testamentaire de l'écrivain Edmond de Goncourt.",
+      "Le premier prix Goncourt a été décerné en 1903."
+    ],
+    [
+      "Ce prix récompense chaque année « le meilleur volume d’imagination en prose », autrement dit un roman.",
+      "L'ouvrage doit être publié dans l’année et le prix ne peut pas être attribué plus d’une fois au même auteur.",
+      "Les auteurs récompensés ne reçoivent qu’une somme minime (un chèque de 10 euros), mais grâce à l’intense publicité que produisent les médias autour de l'évènement, certains « Goncourt » se vendent à des centaines de milliers d'exemplaires."
+    ],
+    [
+      "Le jury Goncourt comprend dix membres choisis par cooptation et nommés à vie, ils se réunissent une fois par mois dans un salon du restaurant Drouant à Paris pour discuter des nouveautés en librairie et préparer leur sélection.",
+      "Le lauréat du prix est annoncé au début du mois de novembre."
+    ],
+    [
+      "Des écrivains illustres figurent parmi les lauréats du Goncourt : Marcel Proust en 1919 ; André Malraux en 1933 ; Simone de Beauvoir en 1954 ; Marguerite Duras en 1984.",
+      "En 1951, Julien Gracq a refusé le prix, qu’il jugeait indigne de l'éthique littéraire."
+    ]
+  ],
+  "sentenceTranslations": [
+    "龚古尔文学奖是法国**最有声望的文学奖项**。",
+    "它是**在作家埃德蒙·德·龚古尔遗嘱捐赠的基础上**设立的。",
+    "首届龚古尔文学奖于1903年颁发。",
+    "该奖**每年奖励**“最优秀的散文虚构作品”，换句话说，就是小说。",
+    "作品必须在当年出版，同一位作者**不能多次获得该奖**。",
+    "获奖作家得到的奖金非常少（只有一张10欧元支票），但**由于媒体围绕颁奖活动进行大量宣传**，一些“龚古尔获奖作品”的销量可以达到数十万册。",
+    "龚古尔评审团由十名成员组成，他们**通过成员互选产生**，并终身任职。评审团**每月**在巴黎Drouant餐厅的一间包厢中聚会，讨论新书并准备候选名单。",
+    "获奖者通常在11月初公布。",
+    "许多著名作家都曾获得龚古尔奖，例如1919年的马塞尔·普鲁斯特、1933年的安德烈·马尔罗、1954年的西蒙娜·德·波伏瓦和1984年的玛格丽特·杜拉斯。",
+    "1951年，朱利安·格拉克**拒绝接受这一奖项**，因为他认为它不符合文学伦理。"
+  ],
+  "highlights": [
+    "le plus prestigieux des prix littéraires",
+    "à la suite d’un don testamentaire",
+    "récompense chaque année",
+    "ne peut pas être attribué plus d’une fois",
+    "grâce à l’intense publicité",
+    "choisis par cooptation",
+    "se réunissent une fois par mois",
+    "a refusé le prix"
+  ],
+  "vocabulary": [
+    {
+      "fr": "prestigieux, se",
+      "pos": "adj.",
+      "definition": "qui possède une grande réputation",
+      "zh": "有声望的"
+    },
+    {
+      "fr": "don",
+      "pos": "n.m.",
+      "definition": "une donation, une somme donnée",
+      "zh": "捐赠"
+    },
+    {
+      "fr": "décerner",
+      "pos": "v.t.",
+      "definition": "attribuer un prix",
+      "zh": "颁发"
+    },
+    {
+      "fr": "ouvrage",
+      "pos": "n.m.",
+      "definition": "une œuvre, un livre",
+      "zh": "著作；作品"
+    },
+    {
+      "fr": "cooptation",
+      "pos": "n.f.",
+      "definition": "une sélection par les membres déjà présents",
+      "zh": "成员互选"
+    },
+    {
+      "fr": "lauréat",
+      "pos": "n.m.",
+      "definition": "une personne qui reçoit un prix",
+      "zh": "获奖者"
+    },
+    {
+      "fr": "indigne",
+      "pos": "adj.",
+      "definition": "qui ne mérite pas ou ne respecte pas une valeur",
+      "zh": "不相称的；不配的"
+    },
+    {
+      "fr": "éthique",
+      "pos": "n.f.",
+      "definition": "un ensemble de principes moraux",
+      "zh": "伦理"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "à la suite de",
+      "zh": "由于；继……之后",
+      "example": "Le prix a été créé à la suite d’un don."
+    },
+    {
+      "fr": "être décerné à",
+      "zh": "颁发给……",
+      "example": "Le prix est décerné à un écrivain."
+    },
+    {
+      "fr": "ne… pas plus d’une fois",
+      "zh": "不超过一次",
+      "example": "Le prix ne peut être attribué qu’une fois."
+    },
+    {
+      "fr": "grâce à",
+      "zh": "得益于",
+      "example": "Le livre se vend grâce à la publicité."
+    },
+    {
+      "fr": "se vendre à + nombre",
+      "zh": "销量达到……",
+      "example": "Le roman se vend à cent mille exemplaires."
+    },
+    {
+      "fr": "figurer parmi",
+      "zh": "列入……之中",
+      "example": "Plusieurs auteurs célèbres figurent parmi les lauréats."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动语态：être décerné",
+      "detail": "a été décerné en 1903 表示奖项在1903年被颁发。",
+      "examples": [
+        {
+          "fr": "Le premier prix a été décerné en 1903.",
+          "zh": "首届奖项于1903年颁发。"
+        }
+      ]
+    },
+    {
+      "title": "ne… pas plus de：数量限制",
+      "detail": "ne peut pas être attribué plus d’une fois 表示同一作者获得该奖的次数不得超过一次。",
+      "examples": [
+        {
+          "fr": "Le prix ne peut pas être attribué plus d’une fois.",
+          "zh": "该奖不能颁给同一作者超过一次。"
+        }
+      ]
+    },
+    {
+      "title": "grâce à：积极原因",
+      "detail": "grâce à l’intense publicité 表示作品销量增长得益于媒体宣传。",
+      "examples": [
+        {
+          "fr": "Le livre se vend grâce à la publicité.",
+          "zh": "这本书得益于宣传而畅销。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "L’Académie Goncourt",
+      "fr": "L’Académie Goncourt est l’organisme qui attribue le prix. Ses membres sont des écrivains et des personnalités du monde littéraire. Le jury se réunit régulièrement pour lire, discuter et choisir les livres. La sélection est donc le résultat de débats entre lecteurs expérimentés, mais elle reste aussi un jugement collectif qui peut être contesté.",
+      "zh": "龚古尔学院是负责颁发该奖项的机构。成员包括作家和文学界人士。评审团定期聚会，阅读、讨论并选择作品。因此，获奖名单是有经验的读者讨论的结果，但它仍然是一种可能受到质疑的集体判断。",
+      "zhSentences": [
+        "龚古尔学院是负责颁发该奖项的机构。",
+        "成员包括作家和文学界人士。",
+        "评审团定期聚会，阅读、讨论并选择作品。",
+        "因此，获奖名单是有经验的读者讨论的结果，但它仍然是一种可能受到质疑的集体判断。"
+      ]
+    },
+    {
+      "title": "Un prix littéraire et le marché du livre",
+      "fr": "Un prix littéraire peut transformer la visibilité d’un roman. Après l’annonce du résultat, les librairies mettent le livre en avant et les médias organisent des entretiens avec l’auteur. Les ventes peuvent augmenter fortement. Le prix agit donc à la fois comme une reconnaissance symbolique et comme un événement économique dans le monde de l’édition.",
+      "zh": "文学奖可以改变一部小说的可见度。获奖结果公布后，书店会重点展示作品，媒体也会安排作者访谈，销量可能大幅增加。因此，文学奖既是一种象征性认可，也是出版行业中的经济事件。",
+      "zhSentences": [
+        "文学奖可以改变一部小说的可见度。",
+        "获奖结果公布后，书店会重点展示作品，媒体也会安排作者访谈，销量可能大幅增加。",
+        "因此，文学奖既是一种象征性认可，也是出版行业中的经济事件。"
+      ]
+    },
+    {
+      "title": "Refuser un prix : une position littéraire",
+      "fr": "Un écrivain peut refuser une récompense pour des raisons personnelles, politiques ou littéraires. Le refus de Julien Gracq est souvent cité comme un exemple de distance à l’égard des institutions de consécration. Il rappelle qu’un prix ne représente pas nécessairement la seule manière de mesurer la valeur d’un livre ou d’un auteur.",
+      "zh": "作家可能出于个人、政治或文学方面的原因拒绝奖项。朱利安·格拉克的拒奖经常被视为与文学认可机构保持距离的例子。它提醒我们，奖项并不一定是衡量一本书或一位作家价值的唯一方式。",
+      "zhSentences": [
+        "作家可能出于个人、政治或文学方面的原因拒绝奖项。",
+        "朱利安·格拉克的拒奖经常被视为与文学认可机构保持距离的例子。",
+        "它提醒我们，奖项并不一定是衡量一本书或一位作家价值的唯一方式。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Pourquoi le prix Goncourt a-t-il été créé ?",
+    "En quelle année le premier prix a-t-il été décerné ?",
+    "Quel type de livre peut recevoir le prix ?",
+    "Combien de fois un même auteur peut-il recevoir le prix ?",
+    "Comment le jury est-il constitué ?",
+    "Pourquoi certains auteurs refusent-ils un prix littéraire ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了Edmond和Jules de Goncourt、龚古尔学院、奖金的象征意义、Drouant餐厅，以及普鲁斯特、马尔罗、波伏瓦、杜拉斯和格拉克。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "220–223",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/prix-goncourt/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 4.9367
+      },
+      {
+        "start": 5.1067,
+        "end": 9.7694
+      },
+      {
+        "start": 9.9395,
+        "end": 13.9172
+      },
+      {
+        "start": 14.2772,
+        "end": 20.0545
+      },
+      {
+        "start": 20.2245,
+        "end": 26.6055
+      },
+      {
+        "start": 26.7755,
+        "end": 38.9267
+      },
+      {
+        "start": 39.2867,
+        "end": 50.7993
+      },
+      {
+        "start": 50.9693,
+        "end": 54.9238
+      },
+      {
+        "start": 55.2838,
+        "end": 69.0836
+      },
+      {
+        "start": 69.2536,
+        "end": 75.414
+      }
+    ]
+  }
+}

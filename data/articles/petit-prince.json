@@ -1,0 +1,230 @@
+{
+  "id": "petit-prince",
+  "title": "Petit Prince",
+  "chineseTitle": "小王子",
+  "level": "A2",
+  "topic": "culture",
+  "summary": "《小王子》为何表面上是儿童读物，却不断向成年人提出关于关系、责任与战争的问题？",
+  "groups": [
+    [
+      "Chaque adulte a été un enfant, remarque Antoine de Saint-Exupéry.",
+      "Mais alors, où est cet enfant ? A-t-il disparu définitivement ? Ou au contraire est-il toujours là, en soi, prêt à se manifester, à poser des questions essentielles, à s'interroger sur les comportements, les habitudes des « grandes personnes » ?"
+    ],
+    [
+      "La parole de l'enfant fascine, car elle s'exprime en dehors des convenances, des conventions.",
+      "Lorsque le pilote d'avion Saint-Exupéry rencontre ses personnages dans le désert, c'est peut-être avec lui-même qu’il parle, c'est peut-être sa voix intérieure qu'il écoute : « On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux », dit le renard."
+    ],
+    [
+      "Le Petit Prince, publié au milieu de la Seconde Guerre mondiale, traduit en 180 langues, reproduit à une centaine de millions d'exemplaires depuis 1943, est une parabole contre toutes les guerres, contre tous les conflits, contre tous les égoïsmes.",
+      "Sous l’apparence d’un livre écrit pour les enfants, Saint-Exupéry s'adresse aux adultes, car les enfants ne causent pas les guerres, ils apprennent seulement à devenir de grandes personnes."
+    ]
+  ],
+  "sentenceTranslations": [
+    "安托万·德·圣埃克苏佩里指出，**每个成年人都曾经是一个孩子**。",
+    "那么，那个孩子如今在哪里？他已经永远消失了吗？还是仍然存在于每个人内心，**随时准备显现出来**，提出重要问题，并追问“大人们”的行为和习惯？",
+    "儿童的话语令人着迷，因为它**不受社会礼节和惯例的束缚**。",
+    "当飞行员圣埃克苏佩里在沙漠中遇见书中的人物时，他或许是在与自己交谈，也可能是在倾听内心的声音。狐狸说：“只有用心才能看得清楚。**真正重要的东西，用眼睛是看不见的**。”",
+    "《小王子》出版于第二次世界大战期间，自1943年以来已被翻译成180种语言，印行约一亿册。它是**一则反对战争、冲突和自私的寓言**。",
+    "这本书表面上是写给儿童的，但圣埃克苏佩里实际上是在**对成年人说话**，因为孩子不会发动战争，他们只是在学习如何成为大人。"
+  ],
+  "highlights": [
+    "Chaque adulte a été un enfant",
+    "prêt à se manifester",
+    "en dehors des convenances",
+    "L'essentiel est invisible pour les yeux",
+    "une parabole contre",
+    "s'adresse aux adultes"
+  ],
+  "vocabulary": [
+    {
+      "fr": "se manifester",
+      "pos": "v.pr.",
+      "definition": "apparaître, devenir visible",
+      "zh": "显现；表现出来"
+    },
+    {
+      "fr": "essentiel, elle",
+      "pos": "adj.",
+      "definition": "très important, fondamental",
+      "zh": "重要的；本质的"
+    },
+    {
+      "fr": "comportement",
+      "pos": "n.m.",
+      "definition": "une manière d’agir",
+      "zh": "行为"
+    },
+    {
+      "fr": "convenance",
+      "pos": "n.f.",
+      "definition": "une règle sociale de politesse",
+      "zh": "礼节"
+    },
+    {
+      "fr": "convention",
+      "pos": "n.f.",
+      "definition": "une règle ou une habitude acceptée",
+      "zh": "惯例"
+    },
+    {
+      "fr": "renard",
+      "pos": "n.m.",
+      "definition": "un animal connu pour son intelligence",
+      "zh": "狐狸"
+    },
+    {
+      "fr": "parabole",
+      "pos": "n.f.",
+      "definition": "un récit symbolique qui transmet une idée",
+      "zh": "寓言"
+    },
+    {
+      "fr": "égoïsme",
+      "pos": "n.m.",
+      "definition": "l’attitude d’une personne qui ne pense qu’à elle-même",
+      "zh": "自私"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être prêt à + infinitif",
+      "zh": "准备好做……",
+      "example": "L’enfant est prêt à poser des questions."
+    },
+    {
+      "fr": "s’interroger sur",
+      "zh": "思考；追问",
+      "example": "Il s’interroge sur les habitudes des adultes."
+    },
+    {
+      "fr": "en dehors de",
+      "zh": "在……之外",
+      "example": "La parole de l’enfant s’exprime en dehors des conventions."
+    },
+    {
+      "fr": "sous l’apparence de",
+      "zh": "表面上看起来是……",
+      "example": "Sous l’apparence d’un conte, le livre parle aux adultes."
+    },
+    {
+      "fr": "s’adresser à",
+      "zh": "面向；对……说话",
+      "example": "L’auteur s’adresse aux adultes."
+    },
+    {
+      "fr": "disparaître définitivement",
+      "zh": "永远消失",
+      "example": "L’enfant n’a pas disparu définitivement."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "疑问句：où est… ? / a-t-il… ?",
+      "detail": "文本用连续疑问句引导读者思考。A-t-il disparu 使用主谓倒装，是较正式的疑问形式。",
+      "examples": [
+        {
+          "fr": "A-t-il disparu définitivement ?",
+          "zh": "他已经永远消失了吗？"
+        }
+      ]
+    },
+    {
+      "title": "être prêt à + infinitif",
+      "detail": "表示“准备好做某事”，后接动词原形。",
+      "examples": [
+        {
+          "fr": "Il est prêt à poser des questions.",
+          "zh": "他准备好提出问题。"
+        }
+      ]
+    },
+    {
+      "title": "sous l’apparence de",
+      "detail": "固定介词结构，表示“以……的外表／表象”。",
+      "examples": [
+        {
+          "fr": "Sous l’apparence d’un livre pour enfants, le texte parle aux adultes.",
+          "zh": "这篇作品表面上是儿童读物，实际上是在对成年人说话。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Antoine de Saint-Exupéry, écrivain et aviateur",
+      "fr": "Saint-Exupéry est écrivain, mais il est aussi pilote. Ses expériences de vol et ses rencontres dans le désert nourrissent plusieurs de ses livres. Il disparaît en 1944 pendant une mission aérienne. Son parcours associe ainsi littérature, aventure, travail technique et histoire de la Seconde Guerre mondiale.",
+      "zh": "圣埃克苏佩里既是作家，也是飞行员。他的飞行经历和在沙漠中的见闻滋养了多部作品。1944年，他在一次飞行任务中失踪。因此，他的人生经历将文学、冒险、技术工作和第二次世界大战的历史联系在一起。",
+      "zhSentences": [
+        "圣埃克苏佩里既是作家，也是飞行员。",
+        "他的飞行经历和在沙漠中的见闻滋养了多部作品。",
+        "1944年，他在一次飞行任务中失踪。",
+        "因此，他的人生经历将文学、冒险、技术工作和第二次世界大战的历史联系在一起。"
+      ]
+    },
+    {
+      "title": "Un livre traduit dans le monde entier",
+      "fr": "Le Petit Prince est publié en français en 1943 à New York, puis en France après la guerre. Le livre est traduit dans de nombreuses langues et lu par des enfants comme par des adultes. Ses personnages simples et ses dialogues courts permettent plusieurs niveaux de lecture : une histoire d’aventure, mais aussi une réflexion sur l’amitié, la responsabilité et la perte.",
+      "zh": "《小王子》于1943年在纽约以法语出版，战后才在法国发行。它被翻译成许多语言，儿童和成年人都会阅读。书中人物简单、对话简短，因此可以有多层理解：它既是冒险故事，也是在思考友谊、责任和失去。",
+      "zhSentences": [
+        "《小王子》于1943年在纽约以法语出版，战后才在法国发行。",
+        "它被翻译成许多语言，儿童和成年人都会阅读。",
+        "书中人物简单、对话简短，因此可以有多层理解：它既是冒险故事，也是在思考友谊、责任和失去。"
+      ]
+    },
+    {
+      "title": "Le renard et la responsabilité",
+      "fr": "Dans le livre, le renard explique au Petit Prince que les liens demandent du temps et de l’attention. Apprivoiser signifie créer une relation particulière avec quelqu’un. Une relation rend l’autre unique, mais elle crée aussi une responsabilité. Le récit invite ainsi à réfléchir à la manière dont les personnes prennent soin les unes des autres.",
+      "zh": "在书中，狐狸向小王子解释，关系需要时间和关注。“驯养”意味着与某个人建立特殊关系。关系使对方变得独一无二，同时也带来责任。因此，这个故事邀请读者思考，人们应当如何彼此照料。",
+      "zhSentences": [
+        "在书中，狐狸向小王子解释，关系需要时间和关注。",
+        "“驯养”意味着与某个人建立特殊关系。",
+        "关系使对方变得独一无二，同时也带来责任。",
+        "因此，这个故事邀请读者思考，人们应当如何彼此照料。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quelle remarque Antoine de Saint-Exupéry fait-il sur les adultes ?",
+    "Où l’enfant intérieur peut-il encore exister ?",
+    "Pourquoi la parole de l’enfant fascine-t-elle ?",
+    "Que dit le renard sur la manière de voir ?",
+    "Pourquoi le texte présente-t-il Le Petit Prince comme une parabole ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了圣埃克苏佩里的生平、飞机失踪事件，以及狐狸在《小王子》中的象征意义。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "217–219",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/petit-prince/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 4.0079
+      },
+      {
+        "start": 4.1779,
+        "end": 18.1635
+      },
+      {
+        "start": 18.5235,
+        "end": 23.7203
+      },
+      {
+        "start": 23.8903,
+        "end": 37.6611
+      },
+      {
+        "start": 38.0211,
+        "end": 52.7961
+      },
+      {
+        "start": 52.9662,
+        "end": 62.1568
+      }
+    ]
+  }
+}

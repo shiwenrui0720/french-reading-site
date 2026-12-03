@@ -1,0 +1,213 @@
+{
+  "id": "tintin",
+  "title": "Tintin",
+  "chineseTitle": "丁丁",
+  "level": "A2",
+  "topic": "culture",
+  "summary": "丁丁为什么能跨越语言和世代，成为世界范围内广受欢迎的漫画角色？",
+  "groups": [
+    [
+      "Hergé, le créateur de Tintin, est belge et francophone ; les histoires captivantes de son jeune héros, toujours accompagné de son chien Milou, ont passionné des générations d'enfants depuis les années trente."
+    ],
+    [
+      "La clarté et la simplicité des dessins, les lieux mystérieux sur tous les continents où se passent ses aventures, l'humour des personnages — le capitaine Haddock, le professeur Tournesol, les inspecteurs de police Dupont et Dupond —, tous ces ingrédients ont contribué au succès extraordinaire de la série de vingt-quatre albums, traduite dans des dizaines de langues et vendue à des centaines de millions d'exemplaires."
+    ],
+    [
+      "Tintin, héros parfois naïf mais toujours intrépide, a toujours eu la capacité de faire rêver : plus de quinze ans avant que l’américain Neil Armstrong pose son pied sur la lune, le jeune reporter et ses amis y avaient déjà emmené leurs lecteurs dans une fusée conçue par le professeur Tournesol."
+    ]
+  ],
+  "sentenceTranslations": [
+    "丁丁的创作者埃尔热是比利时法语使用者；自20世纪30年代以来，这位年轻主人公与他的狗白雪一起经历的**精彩故事**，**吸引了一代又一代儿童**。",
+    "**清晰简洁**的画风、遍布各大洲的**神秘冒险地点**，以及人物的幽默——哈多克船长、向日葵教授、杜邦和杜庞警探——这些元素**共同促成了这一系列24册漫画的非凡成功**。该系列被翻译成数十种语言，销量达到数亿册。",
+    "丁丁有时天真，却始终勇敢，**拥有让人产生梦想的能力**：在美国人尼尔·阿姆斯特朗登上月球的**十五年多以前**，这位年轻记者和他的朋友们就已经乘坐向日葵教授设计的火箭，带领读者登上了月球。"
+  ],
+  "highlights": [
+    "histoires captivantes",
+    "ont passionné des générations",
+    "lieux mystérieux",
+    "ont contribué au succès",
+    "a toujours eu la capacité de faire rêver",
+    "plus de quinze ans avant",
+    "La clarté et la simplicité"
+  ],
+  "vocabulary": [
+    {
+      "fr": "captivant, e",
+      "pos": "adj.",
+      "definition": "passionnant, qui retient l’attention",
+      "zh": "引人入胜的"
+    },
+    {
+      "fr": "passionner",
+      "pos": "v.t.",
+      "definition": "fasciner, intéresser vivement",
+      "zh": "使着迷"
+    },
+    {
+      "fr": "clarté",
+      "pos": "n.f.",
+      "definition": "la netteté, la précision",
+      "zh": "清晰"
+    },
+    {
+      "fr": "lieu",
+      "pos": "n.m.",
+      "definition": "un endroit, un pays ou une région",
+      "zh": "地点"
+    },
+    {
+      "fr": "intrépide",
+      "pos": "adj.",
+      "definition": "audacieux, qui prend des risques",
+      "zh": "勇敢无畏的"
+    },
+    {
+      "fr": "emmener",
+      "pos": "v.t.",
+      "definition": "prendre avec soi, accompagner",
+      "zh": "带领"
+    },
+    {
+      "fr": "fusée",
+      "pos": "n.f.",
+      "definition": "un véhicule spatial",
+      "zh": "火箭"
+    },
+    {
+      "fr": "album",
+      "pos": "n.m.",
+      "definition": "un livre de bande dessinée",
+      "zh": "漫画册"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être accompagné de",
+      "zh": "由……陪伴",
+      "example": "Tintin est accompagné de son chien."
+    },
+    {
+      "fr": "passionner des générations",
+      "zh": "吸引一代又一代人",
+      "example": "Ces histoires passionnent des générations d’enfants."
+    },
+    {
+      "fr": "contribuer au succès de",
+      "zh": "促成……的成功",
+      "example": "L’humour contribue au succès de la série."
+    },
+    {
+      "fr": "être traduit en",
+      "zh": "被翻译成……",
+      "example": "Le livre est traduit en plusieurs langues."
+    },
+    {
+      "fr": "avoir la capacité de",
+      "zh": "有能力……",
+      "example": "Le héros a la capacité de faire rêver."
+    },
+    {
+      "fr": "faire rêver",
+      "zh": "让人产生梦想",
+      "example": "Les aventures font rêver les lecteurs."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "过去分词作形容词：accompagné de",
+      "detail": "toujours accompagné de son chien 表示丁丁总是由白雪陪伴。",
+      "examples": [
+        {
+          "fr": "Un héros accompagné de son chien.",
+          "zh": "一位由他的狗陪伴的主人公。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 où",
+      "detail": "les lieux… où se passent ses aventures 中，où 指地点，表示冒险故事发生的地方。",
+      "examples": [
+        {
+          "fr": "Les lieux où se passent les aventures.",
+          "zh": "冒险故事发生的地点。"
+        }
+      ]
+    },
+    {
+      "title": "être + participe passé",
+      "detail": "traduit dans des dizaines de langues 是过去分词短语，说明漫画被翻译成多种语言。",
+      "examples": [
+        {
+          "fr": "La série est traduite dans plusieurs langues.",
+          "zh": "这一系列被翻译成多种语言。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Hergé et la ligne claire",
+      "fr": "Hergé est le pseudonyme du dessinateur belge Georges Remi. Il développe un style souvent appelé « ligne claire » : les contours sont nets, les couleurs sont lisibles et les scènes sont faciles à suivre. Cette clarté graphique permet aux lecteurs de comprendre rapidement l’action et les déplacements des personnages.",
+      "zh": "埃尔热是比利时漫画家乔治·雷米的笔名。他发展出一种常被称为“清线画风”的风格：轮廓清晰、色彩明确，场景也容易理解。这种图像上的清晰性使读者能够迅速把握动作和人物的移动。",
+      "zhSentences": [
+        "埃尔热是比利时漫画家乔治·雷米的笔名。",
+        "他发展出一种常被称为“清线画风”的风格：轮廓清晰、色彩明确，场景也容易理解。",
+        "这种图像上的清晰性使读者能够迅速把握动作和人物的移动。"
+      ]
+    },
+    {
+      "title": "Les voyages de Tintin",
+      "fr": "Les albums de Tintin emmènent les lecteurs dans des pays imaginaires et réels. Les histoires utilisent des voyages, des enquêtes et des rencontres pour faire avancer l’intrigue. Elles reflètent aussi les représentations géographiques et culturelles de leur époque. Relire les albums aujourd’hui permet donc d’observer à la fois l’imagination de l’auteur et les idées de son temps.",
+      "zh": "丁丁漫画带领读者前往虚构和真实的国家。故事通过旅行、调查和相遇推动情节发展，同时也反映了创作时代的地理与文化想象。因此，今天重新阅读这些漫画，既能观察作者的想象力，也能看到那个时代的观念。",
+      "zhSentences": [
+        "丁丁漫画带领读者前往虚构和真实的国家。",
+        "故事通过旅行、调查和相遇推动情节发展，同时也反映了创作时代的地理与文化想象。",
+        "因此，今天重新阅读这些漫画，既能观察作者的想象力，也能看到那个时代的观念。"
+      ]
+    },
+    {
+      "title": "Une série traduite dans de nombreuses langues",
+      "fr": "Tintin est lu dans des contextes culturels très différents. Les traductions doivent conserver les jeux de mots, les noms propres et l’humour des personnages. Certains éléments sont adaptés pour être compris par les lecteurs d’une autre langue. Le succès international de la série dépend donc aussi du travail des traducteurs et des éditeurs.",
+      "zh": "丁丁漫画在许多不同文化环境中被阅读。翻译时需要保留文字游戏、人名和人物幽默。有些内容还需要调整，才能让其他语言的读者理解。因此，这一系列的国际成功也离不开译者和出版者的工作。",
+      "zhSentences": [
+        "丁丁漫画在许多不同文化环境中被阅读。",
+        "翻译时需要保留文字游戏、人名和人物幽默。",
+        "有些内容还需要调整，才能让其他语言的读者理解。",
+        "因此，这一系列的国际成功也离不开译者和出版者的工作。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Qui a créé Tintin ?",
+    "De quelle nationalité est Hergé ?",
+    "Quels personnages accompagnent Tintin ?",
+    "Quels éléments ont contribué au succès de la série ?",
+    "Combien d’albums compte la série ?",
+    "Pourquoi le texte présente-t-il Tintin comme un héros qui fait rêver ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了Hergé、白雪、哈多克船长、向日葵教授、杜邦和杜庞，以及漫画《月球探险》的出版时间。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "227–229",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/tintin/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 11.6473
+      },
+      {
+        "start": 12.0073,
+        "end": 34.619
+      },
+      {
+        "start": 34.979,
+        "end": 50.5319
+      }
+    ]
+  }
+}

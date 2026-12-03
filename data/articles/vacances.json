@@ -1,0 +1,258 @@
+{
+  "id": "vacances",
+  "title": "Vacances",
+  "chineseTitle": "假期",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "法国假期不仅是个人休息时间，也是一项通过劳动斗争确立的社会权利。",
+  "groups": [
+    [
+      "En France, les vacances sont une affaire d’État.",
+      "D'abord parce que c'est le gouvernement qui détermine la législation officielle du travail et des congés, et ensuite parce que les vacances constituent un droit inaliénable des employés."
+    ],
+    [
+      "Le cliché qui affirme que les Français n'aiment pas travailler doit donc être corrigé : ce que les Français n’apprécient pas, c’est qu’on les empêche de partir en vacances.",
+      "L’un des grands moments de l’histoire de la lutte des travailleurs a été d'imposer aux employeurs de concéder deux semaines de congés payés par an à leurs salariés.",
+      "Cela s’est passé en 1936, sous le Front populaire, par une législation du gouvernement socialiste dirigé par Léon Blum.",
+      "Aujourd'hui, les salariés en France ont droit à cinq semaines de congés payés annuels, la durée la plus élevée du monde."
+    ],
+    [
+      "Il existe de nombreux qualifiants pour les vacances : les vacances de Pâques, de Noël, les petites vacances, les grandes vacances, les vacances d'hiver, de printemps, d'été, les vacances scolaires.",
+      "La vie du travail est rythmée par des pauses régulières.",
+      "Mais ces vacances signifient beaucoup plus qu’un simple arrêt de la routine, car c’est surtout le voyage, le départ qui comptent.",
+      "Ainsi, la question « vous prenez des vacances ? » est devenue synonyme de : « Où partez-vous ? »"
+    ]
+  ],
+  "sentenceTranslations": [
+    "在法国，假期是**一件国家大事**。",
+    "首先，因为政府决定正式的劳动和休假法律；其次，因为假期是雇员**不可剥夺的权利**。",
+    "因此，认为法国人不喜欢工作这一刻板印象**需要得到纠正**：法国人真正不喜欢的，是别人**阻止他们去度假**。",
+    "**劳动者斗争史**上的重要时刻之一，是迫使雇主每年**给予员工两周带薪假期**。",
+    "这一改革发生在1936年，由莱昂·布鲁姆领导的人民阵线社会主义政府通过立法实现。",
+    "如今，法国雇员每年**有权享受五周带薪假期**，这一时长在世界范围内处于最高水平。",
+    "假期有许多不同名称：复活节假期、圣诞节假期、短假期、长假期、寒假、春假、暑假和学校假期。",
+    "工作生活由定期休息时间构成节奏。",
+    "但假期的意义远不止暂时停止日常惯例，因为真正重要的是旅行和出发。",
+    "因此，当人们问“你休假吗？”时，这句话实际上**已经成为“你要去哪里？”的同义表达**。"
+  ],
+  "highlights": [
+    "une affaire d’État",
+    "droit inaliénable",
+    "doit donc être corrigé",
+    "empêche de partir en vacances",
+    "l’histoire de la lutte des travailleurs",
+    "concéder deux semaines de congés payés",
+    "ont droit à cinq semaines",
+    "est devenue synonyme de"
+  ],
+  "vocabulary": [
+    {
+      "fr": "congé",
+      "pos": "n.m.",
+      "definition": "un jour ou une période de repos autorisé",
+      "zh": "假期；休假"
+    },
+    {
+      "fr": "droit",
+      "pos": "n.m.",
+      "definition": "un privilège reconnu par la loi",
+      "zh": "权利"
+    },
+    {
+      "fr": "inaliénable",
+      "pos": "adj.",
+      "definition": "qu’on ne peut pas supprimer ou retirer",
+      "zh": "不可剥夺的"
+    },
+    {
+      "fr": "empêcher",
+      "pos": "v.t.",
+      "definition": "ne pas permettre, ne pas autoriser",
+      "zh": "阻止"
+    },
+    {
+      "fr": "lutte",
+      "pos": "n.f.",
+      "definition": "un combat pour défendre une cause",
+      "zh": "斗争"
+    },
+    {
+      "fr": "employeur",
+      "pos": "n.m.",
+      "definition": "une personne ou une organisation qui emploie des salariés",
+      "zh": "雇主"
+    },
+    {
+      "fr": "concéder",
+      "pos": "v.t.",
+      "definition": "accorder quelque chose après une demande ou une négociation",
+      "zh": "给予；让步"
+    },
+    {
+      "fr": "rythmer",
+      "pos": "v.t.",
+      "definition": "donner un rythme régulier",
+      "zh": "使有节奏"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être une affaire d’État",
+      "zh": "是一件国家大事",
+      "example": "Les vacances sont une affaire d’État."
+    },
+    {
+      "fr": "avoir droit à",
+      "zh": "有权享有……",
+      "example": "Les salariés ont droit à des congés payés."
+    },
+    {
+      "fr": "empêcher quelqu’un de + infinitif",
+      "zh": "阻止某人做……",
+      "example": "On ne peut pas empêcher les salariés de partir."
+    },
+    {
+      "fr": "imposer à quelqu’un de",
+      "zh": "要求某人……",
+      "example": "Les travailleurs imposent aux employeurs de concéder des congés."
+    },
+    {
+      "fr": "être rythmé par",
+      "zh": "由……形成节奏",
+      "example": "La vie est rythmée par des pauses."
+    },
+    {
+      "fr": "être synonyme de",
+      "zh": "成为……的同义表达",
+      "example": "Cette question est devenue synonyme de départ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "强调结构：c’est… qui",
+      "detail": "c'est le gouvernement qui détermine… 强调政府是决定劳动和休假法律的主体。",
+      "examples": [
+        {
+          "fr": "C’est le gouvernement qui détermine la législation.",
+          "zh": "正是政府决定相关法律。"
+        }
+      ]
+    },
+    {
+      "title": "empêcher quelqu’un de + infinitif",
+      "detail": "表示“阻止某人做某事”，de 后接动词原形。",
+      "examples": [
+        {
+          "fr": "On les empêche de partir en vacances.",
+          "zh": "人们阻止他们去度假。"
+        }
+      ]
+    },
+    {
+      "title": "imposer à quelqu’un de + infinitif",
+      "detail": "表示“要求／迫使某人做某事”，强调通过斗争或压力实现。",
+      "examples": [
+        {
+          "fr": "Les travailleurs imposent aux employeurs de concéder des congés.",
+          "zh": "劳动者迫使雇主给予假期。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Les congés payés de 1936",
+      "fr": "En 1936, le gouvernement du Front populaire adopte une loi qui accorde deux semaines de congés payés aux salariés. Cette réforme marque une étape importante dans l’histoire du droit du travail. Les vacances ne sont plus seulement une possibilité réservée aux personnes qui peuvent se permettre de ne pas travailler : elles deviennent un droit reconnu aux travailleurs.",
+      "zh": "1936年，人民阵线政府通过法律，给予雇员两周带薪假期。这项改革是劳动权利史上的重要一步。假期不再只是有能力暂时不工作的人才能享有的机会，而成为劳动者得到承认的一项权利。",
+      "zhSentences": [
+        "1936年，人民阵线政府通过法律，给予雇员两周带薪假期。",
+        "这项改革是劳动权利史上的重要一步。",
+        "假期不再只是有能力暂时不工作的人才能享有的机会，而成为劳动者得到承认的一项权利。"
+      ]
+    },
+    {
+      "title": "Les vacances et les rythmes sociaux",
+      "fr": "Les périodes de vacances organisent le calendrier des familles, des écoles et des entreprises. Les départs en été entraînent des déplacements importants, des changements d’horaires et une activité touristique intense. Les vacances sont donc une expérience personnelle, mais aussi un phénomène collectif qui transforme les villes et les régions.",
+      "zh": "假期安排着家庭、学校和企业的日历。夏季出行会带来大量交通流动、时间安排变化和旺盛的旅游活动。因此，假期既是个人经验，也是会改变城市和地区的集体性现象。",
+      "zhSentences": [
+        "假期安排着家庭、学校和企业的日历。",
+        "夏季出行会带来大量交通流动、时间安排变化和旺盛的旅游活动。",
+        "因此，假期既是个人经验，也是会改变城市和地区的集体性现象。"
+      ]
+    },
+    {
+      "title": "Le droit au repos",
+      "fr": "Le droit au repos est lié à la durée du travail, aux congés et aux conditions de santé. Il permet aux personnes de récupérer, de passer du temps avec leurs proches et de mener des activités en dehors de l’emploi. Les débats sur les vacances portent donc aussi sur la justice sociale : qui peut réellement partir, à quel moment et avec quelles ressources ?",
+      "zh": "休息权与工作时长、假期和健康条件密切相关。它让人们恢复体力、与亲友共度时光，并开展工作之外的活动。因此，关于假期的讨论也涉及社会公平：谁真正有机会去度假？什么时候能够去？又拥有多少资源？",
+      "zhSentences": [
+        "休息权与工作时长、假期和健康条件密切相关。",
+        "它让人们恢复体力、与亲友共度时光，并开展工作之外的活动。",
+        "因此，关于假期的讨论也涉及社会公平：谁真正有机会去度假？",
+        "什么时候能够去？",
+        "又拥有多少资源？"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Pourquoi les vacances sont-elles une « affaire d’État » en France ?",
+    "Quel cliché sur les Français le texte veut-il corriger ?",
+    "Quand les salariés ont-ils obtenu deux semaines de congés payés ?",
+    "Quel gouvernement a adopté cette mesure ?",
+    "Combien de semaines de congés payés les salariés ont-ils selon le texte ?",
+    "Pourquoi les vacances signifient-elles plus qu’un arrêt de la routine ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了1936年人民阵线政府与带薪假期制度，以及复活节假期的宗教和学校日历背景。原文关于全球假期时长排名的表述属于出版时信息，不宜直接视为当前比较数据。",
+    "数据说明：原文关于“五周带薪假期”与“全球最高”的比较属于出版时的概括。五周法定带薪年假可作为法国劳动制度的基础信息；但跨国排名取决于法定假期、公共假日和实际休假等统计口径，不宜直接照搬。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "271–273",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/vacances/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 3.1604
+      },
+      {
+        "start": 3.3304,
+        "end": 13.5427
+      },
+      {
+        "start": 13.9027,
+        "end": 22.1064
+      },
+      {
+        "start": 22.2765,
+        "end": 30.4222
+      },
+      {
+        "start": 30.5922,
+        "end": 38.2387
+      },
+      {
+        "start": 38.4087,
+        "end": 45.4979
+      },
+      {
+        "start": 45.8579,
+        "end": 57.4982
+      },
+      {
+        "start": 57.6683,
+        "end": 61.0423
+      },
+      {
+        "start": 61.2123,
+        "end": 67.9068
+      },
+      {
+        "start": 68.0768,
+        "end": 73.5813
+      }
+    ]
+  }
+}

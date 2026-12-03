@@ -1,0 +1,237 @@
+{
+  "id": "concierge",
+  "title": "Concierge",
+  "chineseTitle": "看门人",
+  "level": "A2",
+  "topic": "daily",
+  "summary": "传统公寓看门人承担的不只是清洁与管理，也构成邻里信息和互助网络的一部分。",
+  "groups": [
+    [
+      "Derrière le rideau de la porte de sa loge du rez-de-chaussée, elle surveille les entrées et les sorties des locataires.",
+      "Elle distribue le courrier, qu’elle place sous les portes, elle nettoie les couloirs et les escaliers et elle sait tout ce qui se passe dans l'immeuble."
+    ],
+    [
+      "Elle rend des petits services, garde les enfants au retour de l’école, arrose les plantes pendant les vacances.",
+      "On lui emprunte du sel si on n’en a plus.",
+      "Elle reçoit des étrennes au jour de l'an ou des chocolats à Noël ; on s'assure de maintenir de bonnes relations avec elle."
+    ],
+    [
+      "Le métier de concierge disparaît peu à peu, son rôle devient inutile avec les fermetures à code électronique aux entrées des immeubles et les entreprises de service à domicile.",
+      "La concierge reste cependant un personnage important de la vie quotidienne en France, elle apparaît souvent dans les romans, dans les films, comme dans Le Fabuleux destin d'Amélie Poulain."
+    ]
+  ],
+  "sentenceTranslations": [
+    "她在一楼门房的门帘后面**观察住户的进出**。",
+    "她**分发邮件**，把信件放在住户门下；她打扫走廊和楼梯，也**知道公寓楼里发生的一切**。",
+    "她**提供一些小帮助**：孩子放学回来时帮忙照看，住户度假时帮忙浇花。",
+    "如果家里没盐了，人们会**向她借一些盐**。",
+    "元旦时她会收到小费，圣诞节会收到巧克力；住户都会努力与她**保持良好关系**。",
+    "随着公寓入口采用电子密码锁，以及上门服务公司的出现，看门人这一职业**正在逐渐消失**，其作用似乎变得不再必要。",
+    "然而，看门人仍然是法国日常生活中的**重要人物**，经常出现在小说和电影中，例如《天使爱美丽》。"
+  ],
+  "highlights": [
+    "surveille les entrées et les sorties",
+    "distribue le courrier",
+    "sait tout ce qui se passe",
+    "rend des petits services",
+    "maintenir de bonnes relations",
+    "disparaît peu à peu",
+    "un personnage important",
+    "On lui emprunte du sel"
+  ],
+  "vocabulary": [
+    {
+      "fr": "loge",
+      "pos": "n.f.",
+      "definition": "un petit appartement ou local réservé au concierge",
+      "zh": "门房；看门人住处"
+    },
+    {
+      "fr": "rez-de-chaussée",
+      "pos": "n.m.",
+      "definition": "le niveau d’un bâtiment au niveau de la rue",
+      "zh": "底楼；一楼"
+    },
+    {
+      "fr": "locataire",
+      "pos": "n.",
+      "definition": "une personne qui loue un logement",
+      "zh": "租客"
+    },
+    {
+      "fr": "courrier",
+      "pos": "n.m.",
+      "definition": "les lettres et les colis reçus",
+      "zh": "邮件"
+    },
+    {
+      "fr": "arroser",
+      "pos": "v.t.",
+      "definition": "verser de l’eau aux plantes",
+      "zh": "浇水"
+    },
+    {
+      "fr": "emprunter",
+      "pos": "v.t.",
+      "definition": "prendre quelque chose à quelqu’un pour le rendre ensuite",
+      "zh": "借用"
+    },
+    {
+      "fr": "étrennes",
+      "pos": "n.f.pl.",
+      "definition": "une somme ou un cadeau offert au Nouvel An",
+      "zh": "新年礼金"
+    },
+    {
+      "fr": "maintenir",
+      "pos": "v.t.",
+      "definition": "garder dans le même état",
+      "zh": "维持"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "surveiller les entrées et les sorties",
+      "zh": "看管进出",
+      "example": "Elle surveille les entrées et les sorties de l’immeuble."
+    },
+    {
+      "fr": "savoir ce qui se passe",
+      "zh": "知道发生了什么",
+      "example": "Elle sait tout ce qui se passe dans l’immeuble."
+    },
+    {
+      "fr": "rendre un service à",
+      "zh": "为……提供帮助",
+      "example": "Elle rend de petits services aux locataires."
+    },
+    {
+      "fr": "au retour de",
+      "zh": "在……回来时",
+      "example": "Elle garde les enfants au retour de l’école."
+    },
+    {
+      "fr": "emprunter quelque chose à quelqu’un",
+      "zh": "向某人借某物",
+      "example": "On lui emprunte du sel."
+    },
+    {
+      "fr": "maintenir de bonnes relations avec",
+      "zh": "与……保持良好关系",
+      "example": "Les habitants maintiennent de bonnes relations avec elle."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 que",
+      "detail": "le courrier, qu’elle place sous les portes 中，que 指代 courrier，作动词 placer 的宾语。",
+      "examples": [
+        {
+          "fr": "Le courrier qu’elle place sous les portes.",
+          "zh": "她放在门下的邮件。"
+        }
+      ]
+    },
+    {
+      "title": "代词 lui：间接宾语",
+      "detail": "On lui emprunte du sel 中，lui 代替 à la concierge，表示“向她借”。",
+      "examples": [
+        {
+          "fr": "On lui emprunte du sel.",
+          "zh": "人们向她借盐。"
+        }
+      ]
+    },
+    {
+      "title": "peu à peu：渐进变化",
+      "detail": "disparaît peu à peu 表示职业逐渐消失，而不是突然消失。",
+      "examples": [
+        {
+          "fr": "Le métier disparaît peu à peu.",
+          "zh": "这一职业正在逐渐消失。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La loge de concierge dans les immeubles",
+      "fr": "Dans certains immeubles anciens, la loge de concierge se trouve près de l’entrée. La personne qui y travaille peut recevoir les colis, donner des informations et signaler les problèmes de l’immeuble. Cette présence crée un contact régulier entre les habitants et une personne qui connaît les espaces communs.",
+      "zh": "在一些老式公寓楼里，看门人的门房位于入口附近。看门人可以代收包裹、提供信息，并报告楼内的问题。这种安排使居民能够与一位熟悉公共空间的人保持日常联系。",
+      "zhSentences": [
+        "在一些老式公寓楼里，看门人的门房位于入口附近。",
+        "看门人可以代收包裹、提供信息，并报告楼内的问题。",
+        "这种安排使居民能够与一位熟悉公共空间的人保持日常联系。"
+      ]
+    },
+    {
+      "title": "Un métier de proximité",
+      "fr": "Le concierge ou la concierge connaît souvent les habitudes des habitants. Cette connaissance facilite les petits services et la circulation des informations. Mais elle peut aussi créer une relation de surveillance : la personne qui travaille dans l’immeuble voit les entrées, les sorties et parfois les habitudes privées. Le métier combine donc service, confiance et contrôle.",
+      "zh": "看门人通常了解居民的生活习惯。这种了解有助于提供小服务和传递信息，但也可能形成一种监视关系：在楼内工作的人能够看到居民的进出，有时也了解他们的私人习惯。因此，这一职业结合了服务、信任与控制。",
+      "zhSentences": [
+        "看门人通常了解居民的生活习惯。",
+        "这种了解有助于提供小服务和传递信息，但也可能形成一种监视关系：在楼内工作的人能够看到居民的进出，有时也了解他们的私人习惯。",
+        "因此，这一职业结合了服务、信任与控制。"
+      ]
+    },
+    {
+      "title": "La disparition et la transformation du métier",
+      "fr": "Les codes électroniques, les caméras et les entreprises de nettoyage changent l’organisation des immeubles. Certains services autrefois assurés par une concierge sont désormais automatisés ou externalisés. Pourtant, les habitants peuvent encore avoir besoin d’une présence humaine pour recevoir un colis, signaler un problème ou demander de l’aide.",
+      "zh": "电子密码、摄像头和清洁公司正在改变公寓楼的管理方式。过去由看门人承担的一些服务，如今已经自动化或外包。不过，居民仍可能需要一个真实的人来代收包裹、报告问题或寻求帮助。",
+      "zhSentences": [
+        "电子密码、摄像头和清洁公司正在改变公寓楼的管理方式。",
+        "过去由看门人承担的一些服务，如今已经自动化或外包。",
+        "不过，居民仍可能需要一个真实的人来代收包裹、报告问题或寻求帮助。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quel est le rôle de la concierge dans l’immeuble ?",
+    "Pourquoi sait-elle ce qui se passe dans l’immeuble ?",
+    "Quels petits services rend-elle aux habitants ?",
+    "Que reçoit-elle à Noël ou au Nouvel An ?",
+    "Pourquoi le métier disparaît-il peu à peu ?",
+    "Dans quel film la concierge apparaît-elle selon le texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释解释了法语楼层表达rez-de-chaussée与premier étage的区别、元旦礼金，以及《天使爱美丽》中的看门人形象。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "250–252",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/concierge/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 6.2834
+      },
+      {
+        "start": 6.4535,
+        "end": 14.0419
+      },
+      {
+        "start": 14.4019,
+        "end": 20.214
+      },
+      {
+        "start": 20.384,
+        "end": 22.8989
+      },
+      {
+        "start": 23.0689,
+        "end": 28.7185
+      },
+      {
+        "start": 29.0785,
+        "end": 38.6406
+      },
+      {
+        "start": 38.8107,
+        "end": 48.5818
+      }
+    ]
+  }
+}

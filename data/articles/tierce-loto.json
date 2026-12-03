@@ -1,0 +1,259 @@
+{
+  "id": "tierce-loto",
+  "title": "Tiercé et Loto",
+  "chineseTitle": "赛马三重彩与乐透彩票",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "赛马博彩依赖一定的判断与策略，而乐透彩票则强调随机性和一夜致富的想象。",
+  "groups": [
+    [
+      "Le rêve de tout le monde est de devenir riche d’un seul coup et sans effort.",
+      "Ce rêve est parfaitement réalisable, il suffit simplement d’avoir de la chance au jeu."
+    ],
+    [
+      "Le Tiercé demande un certain professionnalisme, il s’agit de parier sur les trois premiers chevaux gagnants à l’arrivée d’une course.",
+      "On peut gagner sur une arrivée dans l’ordre ou dans le désordre, la première combinaison produisant bien sûr un gain plus important.",
+      "Naturellement, les trois chevaux gagnants rapportent moins s'ils sont tous des favoris.",
+      "La science du parieur consiste donc à savoir placer un outsider ou deux dans le trio gagnant.",
+      "On enregistre ses paris dans un bureau de PMU (Pari Mutuel Urbain) ou en ligne."
+    ],
+    [
+      "Le Loto ne nécessite pas d'étude particulière, sauf si on se passionne pour les statistiques.",
+      "Les sept chiffres qui apparaissent sur l'écran de télévision au moment des trois tirages hebdomadaires sont le résultat du pur hasard ; mais si ces chiffres correspondent à ceux qu'on a inscrits sur son ticket, ils tombent du ciel comme des présents divins.",
+      "Le futur proche du gagnant se conjugue alors avec des cocotiers, une plage de sable blanc et l'océan."
+    ]
+  ],
+  "sentenceTranslations": [
+    "每个人都梦想着不费力气、**一夜之间变得富有**。",
+    "这个梦想完全有可能实现，**只需要**在游戏中拥有好运气。",
+    "赛马三重彩需要一定的专业知识：玩家要**押注一场比赛中最先到达终点的三匹马**。",
+    "玩家可以**按照正确顺序或不按顺序**猜中结果；显然，猜中正确顺序的组合**奖金更高**。",
+    "当然，如果三匹获胜马都是热门马匹，奖金就会更少。",
+    "**下注者的“科学”**就在于知道如何把一匹或两匹冷门马放进获胜组合。",
+    "人们可以在PMU投注站或网上登记下注。",
+    "乐透彩票**不需要特别研究**，除非有人对统计学非常着迷。",
+    "每周三次开奖时，电视屏幕上出现的七个数字**完全由随机性决定**；但如果这些数字与彩票上填写的数字一致，它们就像神的礼物一样从天而降。",
+    "中奖者的近期未来于是与棕榈树、白色沙滩和海洋联系在一起。"
+  ],
+  "highlights": [
+    "devenir riche d’un seul coup",
+    "il suffit simplement d’avoir",
+    "parier sur les trois premiers chevaux",
+    "dans l’ordre ou dans le désordre",
+    "produisant bien sûr un gain plus important",
+    "ne nécessite pas d'étude particulière",
+    "résultat du pur hasard",
+    "La science du parieur"
+  ],
+  "vocabulary": [
+    {
+      "fr": "d’un seul coup",
+      "pos": "loc.",
+      "definition": "immédiatement, tout de suite",
+      "zh": "一下子；立刻"
+    },
+    {
+      "fr": "parier",
+      "pos": "v.t.",
+      "definition": "engager de l’argent dans un jeu",
+      "zh": "下注"
+    },
+    {
+      "fr": "rapporter",
+      "pos": "v.t.",
+      "definition": "produire un gain ou un bénéfice",
+      "zh": "带来收益"
+    },
+    {
+      "fr": "sauf",
+      "pos": "prép.",
+      "definition": "excepté, à part",
+      "zh": "除非；除了"
+    },
+    {
+      "fr": "hasard",
+      "pos": "n.m.",
+      "definition": "ce qu’on ne peut pas prévoir",
+      "zh": "偶然；随机"
+    },
+    {
+      "fr": "divin, e",
+      "pos": "adj.",
+      "definition": "qui concerne Dieu ou une divinité",
+      "zh": "神圣的"
+    },
+    {
+      "fr": "cocotier",
+      "pos": "n.m.",
+      "definition": "un arbre qui produit des noix de coco",
+      "zh": "椰子树"
+    },
+    {
+      "fr": "favori, ite",
+      "pos": "n.",
+      "definition": "un concurrent considéré comme ayant de bonnes chances",
+      "zh": "热门选手"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "d’un seul coup",
+      "zh": "一下子；一夜之间",
+      "example": "Il rêve de devenir riche d’un seul coup."
+    },
+    {
+      "fr": "il suffit de + infinitif",
+      "zh": "只需要……",
+      "example": "Il suffit d’avoir de la chance."
+    },
+    {
+      "fr": "parier sur",
+      "zh": "在……上下注",
+      "example": "Il parie sur trois chevaux."
+    },
+    {
+      "fr": "dans l’ordre / dans le désordre",
+      "zh": "按顺序／不按顺序",
+      "example": "Les chevaux arrivent dans l’ordre."
+    },
+    {
+      "fr": "rapporter un gain",
+      "zh": "带来收益",
+      "example": "Cette combinaison rapporte un gain important."
+    },
+    {
+      "fr": "correspondre à",
+      "zh": "与……相符",
+      "example": "Les chiffres correspondent à ceux du ticket."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "il suffit de + infinitif",
+      "detail": "表示“只需要做某事”，用于说明达成目标所需的最低条件。",
+      "examples": [
+        {
+          "fr": "Il suffit d’avoir de la chance.",
+          "zh": "只需要有好运气。"
+        }
+      ]
+    },
+    {
+      "title": "s’il + présent：条件",
+      "detail": "sauf si on se passionne… 表示“除非……”，引出一种例外条件。",
+      "examples": [
+        {
+          "fr": "Le jeu ne demande pas d’étude, sauf si l’on aime les statistiques.",
+          "zh": "这种游戏不需要研究，除非你喜欢统计学。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "les chiffres qui apparaissent… 中，qui 指代 chiffres，说明这些数字出现的情境。",
+      "examples": [
+        {
+          "fr": "Les chiffres qui apparaissent à l’écran.",
+          "zh": "出现在屏幕上的数字。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le PMU et les courses hippiques",
+      "fr": "Le Pari Mutuel Urbain, souvent appelé PMU, est associé aux paris sur les courses de chevaux. Les joueurs peuvent étudier les performances des chevaux, les jockeys et les conditions de course. Mais le résultat reste incertain : une analyse ne permet jamais de connaître l’arrivée avec certitude. Le pari combine donc information, calcul et hasard.",
+      "zh": "城市互助博彩机构PMU通常与赛马下注联系在一起。玩家可以研究马匹表现、骑师和比赛条件。但结果仍然不确定：分析永远无法保证准确预测名次。因此，下注结合了信息、计算和偶然性。",
+      "zhSentences": [
+        "城市互助博彩机构PMU通常与赛马下注联系在一起。",
+        "玩家可以研究马匹表现、骑师和比赛条件。",
+        "但结果仍然不确定：分析永远无法保证准确预测名次。",
+        "因此，下注结合了信息、计算和偶然性。"
+      ]
+    },
+    {
+      "title": "Le Loto et le hasard",
+      "fr": "Le Loto repose sur un tirage aléatoire. Chaque combinaison a une probabilité très faible de gagner, même si les joueurs peuvent choisir leurs propres chiffres ou utiliser une sélection automatique. Les statistiques permettent de décrire les probabilités, mais elles ne prédisent pas le prochain tirage. Le hasard ne se souvient pas des résultats précédents.",
+      "zh": "乐透彩票依靠随机抽取。每一种号码组合中奖的概率都很低，即使玩家可以自己选择数字，或使用自动选号。统计学可以描述概率，却无法预测下一次开奖。随机过程并不会记住此前的结果。",
+      "zhSentences": [
+        "乐透彩票依靠随机抽取。",
+        "每一种号码组合中奖的概率都很低，即使玩家可以自己选择数字，或使用自动选号。",
+        "统计学可以描述概率，却无法预测下一次开奖。",
+        "随机过程并不会记住此前的结果。"
+      ]
+    },
+    {
+      "title": "Le rêve de devenir riche",
+      "fr": "Les jeux d’argent s’appuient souvent sur un rêve : changer de vie rapidement grâce à un gain exceptionnel. Les publicités montrent parfois des vacances, des maisons ou une liberté financière. Mais la plupart des joueurs ne gagnent pas de somme importante. Il est donc utile de distinguer le rêve mis en scène et les probabilités réelles.",
+      "zh": "博彩活动往往依托一种梦想：通过一笔巨额奖金迅速改变生活。广告有时展示假期、房屋或财务自由。但大多数玩家并不会赢得大额奖金。因此，有必要区分广告呈现的梦想与真实概率。",
+      "zhSentences": [
+        "博彩活动往往依托一种梦想：通过一笔巨额奖金迅速改变生活。",
+        "广告有时展示假期、房屋或财务自由。",
+        "但大多数玩家并不会赢得大额奖金。",
+        "因此，有必要区分广告呈现的梦想与真实概率。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quel est le rêve présenté au début du texte ?",
+    "Sur quoi parie-t-on au Tiercé ?",
+    "Quelle différence existe entre une arrivée dans l’ordre et dans le désordre ?",
+    "Pourquoi le parieur cherche-t-il un outsider ?",
+    "Combien de fois les tirages du Loto ont-ils lieu chaque semaine selon le texte ?",
+    "Quel rôle joue le hasard dans le Loto ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了Tiercé规则、outsider一词的赛马博彩含义、PMU机构和法国Loto彩票。涉及博彩的内容仅作法语阅读与文化解释，不构成参与建议。",
+    "数据说明：原文介绍的是出版时的乐透抽奖规则和赛马博彩术语。彩票规则可能调整，本文只用于法语阅读和文化理解。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "265–267",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/tierce-loto/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 4.5536
+      },
+      {
+        "start": 4.7236,
+        "end": 9.514
+      },
+      {
+        "start": 9.874,
+        "end": 16.7542
+      },
+      {
+        "start": 16.9243,
+        "end": 23.642
+      },
+      {
+        "start": 23.812,
+        "end": 28.138
+      },
+      {
+        "start": 28.308,
+        "end": 33.5048
+      },
+      {
+        "start": 33.6748,
+        "end": 38.3376
+      },
+      {
+        "start": 38.6976,
+        "end": 44.2659
+      },
+      {
+        "start": 44.4359,
+        "end": 56.9702
+      },
+      {
+        "start": 57.1402,
+        "end": 62.5343
+      }
+    ]
+  }
+}

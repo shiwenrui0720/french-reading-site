@@ -1,0 +1,281 @@
+{
+  "id": "2cv",
+  "title": "2CV",
+  "chineseTitle": "雪铁龙2CV车系",
+  "level": "A2",
+  "topic": "work",
+  "summary": "一辆经济、耐用又带着幽默感的法国汽车，如何成为一种生活方式？",
+  "groups": [
+    [
+      "Les premiers modèles de la « deux-chevaux » Citroën ont été commercialisés en 1948 et, dès les années cinquante, cette extraordinaire automobile circulait partout sur les routes de France."
+    ],
+    [
+      "Bon marché, ultra économique, infatigable, équipée d’un moteur très simple qui nécessite peu d'entretien, capable de rouler sur tous les terrains avec sa suspension exceptionnelle, la 2CV a connu un succès unique dans l’histoire de l’automobile et sa production n’a cessé qu’au début des années 90."
+    ],
+    [
+      "Conduire une 2CV est une expérience : la toile qui la recouvre peut être enroulée en quelques secondes, elle tangue comme un navire, penche dans les virages, se cabre comme un cheval, rugit quand on rétrograde...",
+      "Jamais voiture n’a été plus organique, plus humaine.",
+      "La 2CV est ainsi devenue un style de vie, une automobile pour ceux qui veulent rouler au meilleur prix et avec humour."
+    ],
+    [
+      "On voit rarement des 2CV sur les routes aujourd’hui, mais la légende continue : il existe un musée de la 2CV près de Strasbourg et des dizaines d'associations organisent régulièrement des évènements autour de ce véhicule mythique."
+    ]
+  ],
+  "sentenceTranslations": [
+    "雪铁龙“2CV”（法语俗称 « deux-chevaux »）的最初车型**于1948年上市**；**从20世纪50年代起**，这款非凡的汽车便行驶在法国各地的道路上。",
+    "它**价格低廉**、**非常经济**、经久耐用，配备的发动机结构简单、**维护需求很少**；凭借出色的悬挂系统，它**能够在各种路况下行驶**。2CV在汽车史上**取得了独特的成功**，**直到20世纪90年代初才停止生产**。",
+    "驾驶一辆2CV是一种体验：覆盖车身的帆布车篷可以**在几秒钟内**卷起来；它**像船一样摇晃**，**在转弯时倾斜**，**像马一样昂起车头**，**降挡时**还会发出轰鸣……",
+    "从未有哪辆汽车**如此富有生命感，如此具有人情味**。",
+    "因此，2CV逐渐**成为一种生活方式**：它属于那些希望**以最实惠的价格**出行、同时又不失幽默感的人。",
+    "如今，人们已很少在路上看到2CV，但它的**传奇仍在延续**：**斯特拉斯堡附近**有一座2CV博物馆，还有**几十个协会**，**定期举办**活动，主题都**围绕这款传奇车型**。"
+  ],
+  "highlights": [
+    "ont été commercialisés en 1948",
+    "dès les années cinquante",
+    "Bon marché",
+    "ultra économique",
+    "nécessite peu d'entretien",
+    "capable de rouler sur tous les terrains",
+    "a connu un succès unique",
+    "n’a cessé qu’au début des années 90",
+    "en quelques secondes",
+    "tangue comme un navire",
+    "penche dans les virages",
+    "se cabre comme un cheval",
+    "quand on rétrograde",
+    "plus organique, plus humaine",
+    "devenue un style de vie",
+    "au meilleur prix",
+    "la légende continue",
+    "près de Strasbourg",
+    "des dizaines d'associations",
+    "organisent régulièrement",
+    "autour de ce véhicule mythique"
+  ],
+  "vocabulary": [
+    {
+      "fr": "entretien",
+      "pos": "n.m.",
+      "definition": "le soin, la maintenance",
+      "zh": "维护；保养"
+    },
+    {
+      "fr": "tanguer",
+      "pos": "v.i.",
+      "definition": "balancer (comme un bateau)",
+      "zh": "摇晃；（船）前后颠簸"
+    },
+    {
+      "fr": "navire",
+      "pos": "n.m.",
+      "definition": "un bateau",
+      "zh": "船；舰船"
+    },
+    {
+      "fr": "pencher",
+      "pos": "v.i.",
+      "definition": "incliner",
+      "zh": "倾斜"
+    },
+    {
+      "fr": "se cabrer",
+      "pos": "v.pr.",
+      "definition": "se dresser, se mettre debout",
+      "zh": "（马）后腿直立；（车头）上扬"
+    },
+    {
+      "fr": "rugir",
+      "pos": "v.i.",
+      "definition": "crier, hurler",
+      "zh": "咆哮；轰鸣"
+    },
+    {
+      "fr": "rétrograder",
+      "pos": "v.i.",
+      "definition": "passer d’une vitesse supérieure à une vitesse inférieure",
+      "zh": "（汽车）换低挡；降挡"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être commercialisé(e)",
+      "zh": "上市；投放市场",
+      "example": "La voiture a été commercialisée en 1948."
+    },
+    {
+      "fr": "dès les années cinquante",
+      "zh": "从20世纪50年代起",
+      "example": "Dès les années cinquante, elle circulait partout."
+    },
+    {
+      "fr": "nécessiter peu d’entretien",
+      "zh": "不需要太多维护",
+      "example": "Ce moteur nécessite peu d’entretien."
+    },
+    {
+      "fr": "rouler sur tous les terrains",
+      "zh": "能在各种地形／路况下行驶",
+      "example": "Ce véhicule peut rouler sur tous les terrains."
+    },
+    {
+      "fr": "connaître un succès",
+      "zh": "获得成功",
+      "example": "Ce modèle a connu un grand succès."
+    },
+    {
+      "fr": "ne cesser qu’au début de…",
+      "zh": "直到……初期才停止",
+      "example": "La production n’a cessé qu’au début des années 90."
+    },
+    {
+      "fr": "en quelques secondes",
+      "zh": "在几秒钟内",
+      "example": "La toile peut être enroulée en quelques secondes."
+    },
+    {
+      "fr": "devenir un style de vie",
+      "zh": "成为一种生活方式",
+      "example": "La 2CV est devenue un style de vie."
+    },
+    {
+      "fr": "au meilleur prix",
+      "zh": "以最优惠的价格；以最划算的成本",
+      "example": "Ils veulent voyager au meilleur prix."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "passé composé 与 imparfait：事件与背景",
+      "detail": "ont été commercialisés 是被动语态的 passé composé，交代车型上市这一历史事件；circulait 是 imparfait，描写20世纪50年代汽车在法国道路上普遍行驶的背景。两种过去时在同一句中承担不同功能。",
+      "examples": [
+        {
+          "fr": "Les premiers modèles ont été commercialisés en 1948.",
+          "zh": "最初车型于1948年上市。（历史事件）"
+        },
+        {
+          "fr": "Cette automobile circulait partout sur les routes de France.",
+          "zh": "这款汽车当时行驶在法国各地的道路上。（过去的背景／持续状态）"
+        }
+      ]
+    },
+    {
+      "title": "ne… que：限定范围",
+      "detail": "n’a cessé qu’au début des années 90 中的 ne… que 表示“仅仅／直到……才”，不是普通的否定。这里强调生产停止的时间很晚。",
+      "examples": [
+        {
+          "fr": "La production n’a cessé qu’au début des années 90.",
+          "zh": "生产直到20世纪90年代初才停止。"
+        }
+      ]
+    },
+    {
+      "title": "形容词与过去分词前置",
+      "detail": "Bon marché, ultra économique, infatigable, équipée…, capable… 这些成分都在句首，用来集中描述 la 2CV。主句的主语直到后面才出现。这种写法信息密集，阅读时可以先把这些描述暂时放在一起，再寻找主语和谓语。",
+      "examples": [
+        {
+          "fr": "Bon marché, ultra économique, infatigable, équipée d’un moteur très simple…, la 2CV a connu un succès unique.",
+          "zh": "价格低廉、非常经济、经久耐用、配备简单发动机的2CV，取得了独特的成功。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Une voiture pensée pour la vie quotidienne",
+      "fr": "Le projet de la 2CV commence en 1936 sous le nom de TPV, l’abréviation de « Toute Petite Voiture ». Citroën veut créer une voiture simple et économique, accessible aux personnes qui ne peuvent pas acheter un modèle coûteux. Elle doit aussi être pratique pour les déplacements à la campagne et sur des routes difficiles. La guerre retarde le projet. La 2CV est finalement présentée au public au Salon de l’automobile de Paris, le 7 octobre 1948. Sa production en série commence en 1949. Elle répond à un changement important de la société française : après la guerre, l’automobile devient peu à peu accessible à davantage de familles.",
+      "zh": "2CV项目始于1936年，最初名为TPV，是“ Toute Petite Voiture”（小型汽车）的缩写。雪铁龙希望制造一款结构简单、价格经济的汽车，让买不起昂贵车型的人也能使用。它还需要适合乡村出行，并能应对路况较差的道路。战争使项目延期。1948年10月7日，2CV终于在巴黎汽车展上正式亮相；批量生产则于1949年开始。它回应了法国社会的一项重要变化：二战结束后，汽车逐渐成为更多家庭能够拥有的交通工具。",
+      "zhSentences": [
+        "2CV项目始于1936年，最初名为TPV，是“ Toute Petite Voiture”（小型汽车）的缩写。",
+        "雪铁龙希望制造一款结构简单、价格经济的汽车，让买不起昂贵车型的人也能使用。",
+        "它还需要适合乡村出行，并能应对路况较差的道路。",
+        "战争使项目延期。",
+        "1948年10月7日，2CV终于在巴黎汽车展上正式亮相；批量生产则于1949年开始。",
+        "它回应了法国社会的一项重要变化：二战结束后，汽车逐渐成为更多家庭能够拥有的交通工具。"
+      ]
+    },
+    {
+      "title": "Pourquoi « deux chevaux » ?",
+      "fr": "Le nom « 2CV » se lit « deux chevaux ». Il ne signifie pas que le moteur possède seulement la puissance de deux chevaux. Le sigle CV renvoie à la puissance fiscale, une catégorie utilisée par l’administration française pour classer les voitures et calculer certaines taxes. Cette puissance administrative n’est pas la même chose que la puissance réelle du moteur. Les premiers modèles de 2CV avaient en réalité un moteur d’environ neuf chevaux-vapeur. Le nom est donc lié à une règle administrative de l’époque, et non à la force réelle du moteur. C’est un bon exemple de la manière dont une institution peut laisser sa marque dans le vocabulaire de la vie quotidienne.",
+      "zh": "“2CV”读作“deux chevaux”（两个马力）。但它并不意味着发动机只有两个实际马力。缩写CV指的是“财政马力”（puissance fiscale），这是法国行政部门曾用来对汽车分类、计算部分税费的一种指标。行政意义上的马力与发动机的实际功率并不是一回事。事实上，早期2CV车型的发动机功率约为9马力。因此，这个名称源于当时的行政分类规则，而不是发动机的真实动力。这是一个很好的例子，说明制度如何在日常语言中留下痕迹。",
+      "zhSentences": [
+        "“2CV”读作“deux chevaux”（两个马力）。",
+        "但它并不意味着发动机只有两个实际马力。",
+        "缩写CV指的是“财政马力”（puissance fiscale），这是法国行政部门曾用来对汽车分类、计算部分税费的一种指标。",
+        "行政意义上的马力与发动机的实际功率并不是一回事。",
+        "事实上，早期2CV车型的发动机功率约为9马力。",
+        "因此，这个名称源于当时的行政分类规则，而不是发动机的真实动力。",
+        "这是一个很好的例子，说明制度如何在日常语言中留下痕迹。"
+      ]
+    },
+    {
+      "title": "Une voiture devenue une icône populaire",
+      "fr": "La dernière 2CV sort de l’usine de Mangualde, au Portugal, le 27 juillet 1990. Au total, plus de cinq millions d’exemplaires ont été produits entre 1949 et 1990. Pourtant, la fin de la production ne fait pas disparaître le modèle. Des collectionneurs entretiennent leurs voitures, des clubs organisent des rencontres et des musées racontent son histoire. En français familier, on l’appelle parfois « la Deuche ». Son succès ne vient donc pas seulement de ses caractéristiques techniques. La 2CV est aussi devenue un souvenir partagé, associé à une certaine idée de la simplicité, de la liberté et de la mobilité populaire.",
+      "zh": "1990年7月27日，最后一辆2CV驶出位于葡萄牙曼瓜尔德的工厂。1949年至1990年间，这一车型总共生产了500多万辆。然而，停产并没有让它从人们的生活中消失。收藏者继续维护自己的汽车，俱乐部组织聚会，博物馆则讲述它的历史。在法语口语中，人们有时亲切地称它为“La Deuche”。因此，它的成功并不只来自技术特点。2CV也成为一种共同记忆，与简朴、自由和大众出行的观念联系在一起。",
+      "zhSentences": [
+        "1990年7月27日，最后一辆2CV驶出位于葡萄牙曼瓜尔德的工厂。",
+        "1949年至1990年间，这一车型总共生产了500多万辆。",
+        "然而，停产并没有让它从人们的生活中消失。",
+        "收藏者继续维护自己的汽车，俱乐部组织聚会，博物馆则讲述它的历史。",
+        "在法语口语中，人们有时亲切地称它为“La Deuche”。",
+        "因此，它的成功并不只来自技术特点。",
+        "2CV也成为一种共同记忆，与简朴、自由和大众出行的观念联系在一起。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "La 2CV a été produite par quelle marque automobile française ?",
+    "À quelle époque a-t-elle été introduite sur le marché ?",
+    "Quelles sont les caractéristiques principales de la 2CV ? Quelles sont ses qualités, quels sont ses avantages ?",
+    "Pourquoi peut-on dire que la 2CV est une automobile vivante ?",
+    "La 2CV est-elle toujours fabriquée ?",
+    "De quelle manière la 2CV est-elle célébrée aujourd’hui ?"
+  ],
+  "sourceNotes": [
+    "Citroën：法国汽车制造商。该品牌由工程师、发明家和工业家安德烈·雪铁龙于1915年创立。书中注释称，雪铁龙公司于1976年与标致合并，成立PSA集团。",
+    "suspension：汽车悬挂系统，通常由弹簧和减震器等组成，影响车辆的稳定性、安全性和舒适度。",
+    "根据书中注释，1948年至1990年间，雪铁龙2CV轿车总共生产近500万辆。"
+  ],
+  "sources": [
+    {
+      "label": "Citroën / Stellantis Media — 2CV 75th anniversary (2023)",
+      "url": "https://www.media.stellantis.com/em-en/citroen/press/historic-iconic-and-popular-the-2-cv-celebrates-its-75th-birthday"
+    },
+    {
+      "label": "German Patent and Trade Mark Office — The 2CV",
+      "url": "https://www.dpma.eu/english/our_office/publications/milestones/automobiles/the2cvturns75/index.html"
+    }
+  ],
+  "hasAudio": true,
+  "sourcePages": "141–143",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/2cv/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 10.939
+      },
+      {
+        "start": 11.299,
+        "end": 29.4177
+      },
+      {
+        "start": 29.7777,
+        "end": 41.7663
+      },
+      {
+        "start": 41.9364,
+        "end": 45.2175
+      },
+      {
+        "start": 45.3875,
+        "end": 52.0356
+      },
+      {
+        "start": 52.3956,
+        "end": 64.1288
+      }
+    ]
+  }
+}

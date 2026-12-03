@@ -3,7 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { promisify } from 'node:util';
 import path from 'node:path';
 import { loadSiteData, ROOT } from './site-data.mjs';
-import { readerScript } from './reader.mjs';
+import { readerScript, renderStudyMaterials } from './reader.mjs';
 import { validateGeneratedSite, validateSiteData } from './validate-site.mjs';
 
 const run = promisify(execFile);
@@ -18,7 +18,7 @@ if ((template.match(/__SITE_DATA__/g) || []).length !== 1) {
 
 const clientData = JSON.stringify({ articles: data.articles, topics: data.topics })
   .replaceAll('<', '\\u003c');
-const homepage = template.replace('__READER_SCRIPT__', () => readerScript)
+const homepage = template.replace('__READER_SCRIPT__', () => [readerScript, renderStudyMaterials.toString()].join('\n'))
   .replace('__SITE_DATA__', () => clientData);
 await writeFile(path.join(ROOT, 'index.html'), homepage, 'utf8');
 await writeFile(path.join(ROOT, '404.html'), homepage, 'utf8');

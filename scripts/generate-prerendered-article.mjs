@@ -1,6 +1,6 @@
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { escapeHtml, readerScript, renderSentence, translationButton } from './reader.mjs';
+import { escapeHtml, readerScript, renderSentence, renderStudyMaterials, translationButton } from './reader.mjs';
 import { loadSiteData, ROOT } from './site-data.mjs';
 
 const BASE = '/french-reading-site';
@@ -61,6 +61,7 @@ const readingBlocks = article.groups.map((group) => {
 }).join('');
 
 const cultureBlocks = article.culture.map((item, index) => `<article class="culture-item"><h3 lang="fr">${escapeHtml(item.title)}</h3><p class="culture-fr" lang="fr">${escapeHtml(item.fr)}</p>${translationButton('culture-translation-' + index, '第 ' + (index + 1) + ' 段文化拓展')}<p class="culture-zh" id="culture-translation-${index}" hidden>${escapeHtml(item.zh)}</p></article>`).join('');
+const studyMaterials = renderStudyMaterials(article);
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -95,8 +96,7 @@ const html = `<!doctype html>
   <meta property="og:type" content="article">
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
-  <meta property="og:url" content="${canonicalUrl}">
-  ${hasImage ? `<meta property="og:image" content="${imageUrl}">` : ''}
+  <meta property="og:url" content="${canonicalUrl}">${hasImage ? `\n  <meta property="og:image" content="${imageUrl}">` : ''}
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">${JSON.stringify(structuredData).replaceAll('<', '\\u003c')}</script>
   <script data-goatcounter="https://shiwenrui-french.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -125,7 +125,7 @@ const html = `<!doctype html>
         <h2>从 « ${escapeHtml(article.title)} » 读懂法国文化</h2>
         <p class="culture-intro">每段法语约 100–200 词；先读原文，再按句序对照中文，理解词语背后的生活方式。</p>
         ${cultureBlocks}
-      </section>
+      </section>${studyMaterials ? '\n      ' + studyMaterials : ''}
       ${articleNavigation}
     </article>
     <footer>Cliquer · Écouter · Répéter</footer>

@@ -1,0 +1,249 @@
+{
+  "id": "guignols",
+  "title": "Guignols",
+  "chineseTitle": "吉尼奥尔",
+  "level": "B1",
+  "topic": "culture",
+  "summary": "从里昂街头木偶到电视政治讽刺节目，Guignol如何成为法国大众文化的一部分？",
+  "groups": [
+    [
+      "Guignol est un personnage inventé vers 1810 par Laurent Mourguet, dentiste amateur à Lyon.",
+      "Selon la légende, Mourguet avait imaginé Guignol pour attirer et amuser les gens pendant qu'il opérait ses clients.",
+      "Depuis, les aventures de cette marionnette et de ses compagnons (son ami Gnafon, son ennemi le Gendarme Flageolet et la mère Michel) ont fasciné des générations d'enfants, qui adorent ce théâtre participatif où on leur demande d'exprimer leurs sentiments, leurs émotions, leurs opinions."
+    ],
+    [
+      "En 1988, une nouvelle tradition de marionnettes s’est imposée, visant les adultes cette fois : « les Guignols de l'info ».",
+      "Cette émission est la plus populaire de l’histoire de la télévision française.",
+      "Satire de la société, de la scène internationale, de la politique, les marionnettes des Guignols interviennent dans un journal télévisé en direct animé par PPD, initiales de Patrick Poivre d'Arvor, ex-présentateur vedette d’une chaîne de télévision nationale."
+    ],
+    [
+      "Chaque soir, l'actualité est revue et rejouée pendant une dizaine de minutes par ces marionnettes grotesques, à l'humour féroce, qui parodient des personnalités de la politique, du spectacle, caricaturent des célébrités du sport, des affaires, des médias.",
+      "Les marionnettes paraissent aussi vraies que les personnages réels, créant ainsi une certaine confusion dans l'opinion publique."
+    ]
+  ],
+  "sentenceTranslations": [
+    "Guignol是一个木偶角色，大约于1810年由里昂的业余牙医劳朗·穆尔盖创作。",
+    "传说穆尔盖发明Guignol，是**为了在给病人治疗时吸引并逗乐他们**。",
+    "从那以后，这个木偶及其伙伴——朋友Gnafon、敌人Flageolet警察和Michel夫人——的冒险故事**吸引了一代又一代儿童**。孩子们喜欢这种参与式剧场，因为他们可以在其中表达感受、情绪和观点。",
+    "1988年，**一种面向成年人的新木偶传统兴起**，这就是《新闻木偶》节目。",
+    "该节目成为法国电视史上最受欢迎的节目之一。",
+    "这些木偶**讽刺社会**、国际事务和政治，并**出现在由PPD主持的现场直播新闻节目中**；PPD是前国家电视台明星主持人帕特里克·普瓦夫尔·达沃尔姓名的首字母。",
+    "每天晚上，这些造型滑稽、幽默尖锐的木偶都会**用大约十分钟重新演绎时事**，模仿政治界和演艺界人物，并讽刺体育、商业和媒体名人。",
+    "这些木偶**看起来与真实人物十分相似**，因此在公众舆论中造成了某种混淆。"
+  ],
+  "highlights": [
+    "pour attirer et amuser",
+    "ont fasciné des générations",
+    "une nouvelle tradition de marionnettes s’est imposée",
+    "interviennent dans un journal télévisé en direct",
+    "rejouée pendant une dizaine de minutes",
+    "paraissent aussi vraies que",
+    "Satire de la société"
+  ],
+  "vocabulary": [
+    {
+      "fr": "marionnette",
+      "pos": "n.f.",
+      "definition": "une figurine animée par une personne cachée",
+      "zh": "木偶"
+    },
+    {
+      "fr": "viser",
+      "pos": "v.t.",
+      "definition": "fixer comme objectif, cibler",
+      "zh": "针对；以……为目标"
+    },
+    {
+      "fr": "satire",
+      "pos": "n.f.",
+      "definition": "une critique par l’humour",
+      "zh": "讽刺"
+    },
+    {
+      "fr": "en direct",
+      "pos": "loc.",
+      "definition": "diffusé au moment où l’événement se produit",
+      "zh": "现场直播"
+    },
+    {
+      "fr": "animer",
+      "pos": "v.t.",
+      "definition": "présenter une émission",
+      "zh": "主持"
+    },
+    {
+      "fr": "vedette",
+      "pos": "n.f.",
+      "definition": "une personne célèbre",
+      "zh": "明星"
+    },
+    {
+      "fr": "parodier",
+      "pos": "v.t.",
+      "definition": "imiter une personne ou une œuvre avec humour",
+      "zh": "戏仿；模仿"
+    },
+    {
+      "fr": "grotesque",
+      "pos": "adj.",
+      "definition": "qui provoque le rire par son caractère exagéré",
+      "zh": "滑稽的；怪诞的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "selon la légende",
+      "zh": "根据传说",
+      "example": "Selon la légende, le personnage est né à Lyon."
+    },
+    {
+      "fr": "imaginer quelque chose pour",
+      "zh": "为了……而构想某物",
+      "example": "Il imagine un spectacle pour amuser les enfants."
+    },
+    {
+      "fr": "s’imposer",
+      "zh": "逐渐确立；成为主流",
+      "example": "Une nouvelle tradition s’est imposée."
+    },
+    {
+      "fr": "viser les adultes",
+      "zh": "面向成年人",
+      "example": "Cette émission vise les adultes."
+    },
+    {
+      "fr": "intervenir dans",
+      "zh": "参与；出现在",
+      "example": "Les marionnettes interviennent dans un journal télévisé."
+    },
+    {
+      "fr": "rejouer l’actualité",
+      "zh": "重新演绎时事",
+      "example": "Les acteurs rejouent l’actualité chaque soir."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "pour + infinitif：目的",
+      "detail": "pour attirer et amuser les gens 表示创作木偶的目的。",
+      "examples": [
+        {
+          "fr": "Il crée un personnage pour attirer le public.",
+          "zh": "他创造一个角色来吸引观众。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作形容词",
+      "detail": "un journal télévisé en direct animé par PPD 中，animé 修饰 journal télévisé，表示由PPD主持。",
+      "examples": [
+        {
+          "fr": "Une émission animée par un présentateur célèbre.",
+          "zh": "由著名主持人主持的节目。"
+        }
+      ]
+    },
+    {
+      "title": "现在分词：créant",
+      "detail": "créant ainsi une certaine confusion 表示前面行为带来的结果，可理解为“从而造成……”。",
+      "examples": [
+        {
+          "fr": "Les marionnettes ressemblent aux personnes réelles, créant une confusion.",
+          "zh": "木偶与真人相似，从而造成混淆。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Guignol, un personnage lyonnais",
+      "fr": "Guignol est associé à Lyon et à la tradition du théâtre de marionnettes. Les spectacles étaient souvent présentés dans des lieux populaires et parlaient de la vie quotidienne. Le personnage pouvait se moquer des puissants et défendre les gens ordinaires. Cette dimension comique et critique explique sa longévité dans la culture locale.",
+      "zh": "Guignol与里昂以及木偶剧传统联系在一起。木偶戏通常在大众场所演出，内容涉及日常生活。这个角色可以嘲笑有权势的人，也可以为普通人发声。正是这种幽默和批判性，使它长期存在于地方文化中。",
+      "zhSentences": [
+        "Guignol与里昂以及木偶剧传统联系在一起。",
+        "木偶戏通常在大众场所演出，内容涉及日常生活。",
+        "这个角色可以嘲笑有权势的人，也可以为普通人发声。",
+        "正是这种幽默和批判性，使它长期存在于地方文化中。"
+      ]
+    },
+    {
+      "title": "La satire politique à la télévision",
+      "fr": "Les Guignols de l’info utilisent des marionnettes pour imiter les responsables politiques et les personnalités médiatiques. Leurs sketches reprennent des événements récents et les transforment en scènes comiques. La satire peut rendre certains discours plus visibles, mais elle simplifie parfois les situations et influence la manière dont le public perçoit les personnes représentées.",
+      "zh": "《新闻木偶》节目用木偶模仿政治人物和媒体名人。节目把近期事件重新编排成喜剧场景。讽刺可以让某些话语更容易被公众看到，但有时也会简化复杂局面，并影响观众对被模仿人物的看法。",
+      "zhSentences": [
+        "《新闻木偶》节目用木偶模仿政治人物和媒体名人。",
+        "节目把近期事件重新编排成喜剧场景。",
+        "讽刺可以让某些话语更容易被公众看到，但有时也会简化复杂局面，并影响观众对被模仿人物的看法。"
+      ]
+    },
+    {
+      "title": "L’imitation et la représentation publique",
+      "fr": "Une caricature ne reproduit pas exactement une personne : elle accentue certains traits pour produire un effet. Le public reconnaît souvent le personnage grâce à la voix, au costume, aux gestes ou à quelques expressions. Cette ressemblance sélective peut devenir très puissante. Elle pose aussi une question : jusqu’où peut-on transformer l’image publique d’une personne au nom de l’humour ?",
+      "zh": "漫画式模仿并不会精确复制一个人，而是放大某些特征以产生效果。观众通常通过声音、服装、动作或几句口头禅认出人物。这种选择性的相似性可能非常有影响力，同时也引出一个问题：以幽默为名，我们可以在多大程度上改变一个人的公共形象？",
+      "zhSentences": [
+        "漫画式模仿并不会精确复制一个人，而是放大某些特征以产生效果。",
+        "观众通常通过声音、服装、动作或几句口头禅认出人物。",
+        "这种选择性的相似性可能非常有影响力，同时也引出一个问题：以幽默为名，我们可以在多大程度上改变一个人的公共形象？"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Qui a créé le personnage de Guignol ?",
+    "Pourquoi Laurent Mourguet aurait-il imaginé ce personnage ?",
+    "À qui s’adressait le théâtre traditionnel de Guignol ?",
+    "Quand les Guignols de l’info sont-ils apparus ?",
+    "Quels sujets sont traités par l’émission ?",
+    "Pourquoi les marionnettes peuvent-elles créer une confusion dans l’opinion publique ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了Guignol一词的来源、Laurent Mourguet的木偶表演经历，以及Canal+《新闻木偶》节目的历史。",
+    "时代更新：原文介绍节目时仍在播出；《新闻木偶》于2018年6月22日播出最后一期，不能再把它描述为当前电视节目。"
+  ],
+  "sources": [
+    {
+      "label": "Le Monde — Écran noir pour « Les Guignols »",
+      "url": "https://www.lemonde.fr/televisions-radio/article/2018/06/22/ecran-noir-pour-les-guignols_5319702_1655027.html"
+    }
+  ],
+  "hasAudio": true,
+  "sourcePages": "204–206",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/guignols/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 6.0629
+      },
+      {
+        "start": 6.2329,
+        "end": 12.8577
+      },
+      {
+        "start": 13.0277,
+        "end": 28.8824
+      },
+      {
+        "start": 29.2424,
+        "end": 36.7844
+      },
+      {
+        "start": 36.9545,
+        "end": 40.6187
+      },
+      {
+        "start": 40.7888,
+        "end": 56.4461
+      },
+      {
+        "start": 56.8061,
+        "end": 72.2197
+      },
+      {
+        "start": 72.3897,
+        "end": 78.9913
+      }
+    ]
+  }
+}

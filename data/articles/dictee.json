@@ -1,0 +1,235 @@
+{
+  "id": "dictee",
+  "title": "Dictée",
+  "chineseTitle": "听写",
+  "level": "B1",
+  "topic": "culture",
+  "summary": "法语听写为何既是学校传统，也是关于语言规范、改革与变化的争论场？",
+  "groups": [
+    [
+      "La dictée, cauchemar des écoliers depuis la Troisième République, revient aujourd’hui en force dans les pratiques quotidiennes.",
+      "Face au déclin de la maîtrise des règles de la langue, les universités intègrent des cours d'orthographe dans les programmes, les grandes écoles imposent une dictée à leur concours d'entrée et les entreprises font de plus en plus attention aux qualités orthographiques des candidats à un emploi."
+    ],
+    [
+      "Les raisons de ce déclin sont multiples et anciennes, on peut citer comme exemples la plus grande tolérance envers les « fautes » de langue, la prééminence du visuel sur le textuel, le langage « texto » et, bien sûr, l'extrême complexité des règles parfois."
+    ],
+    [
+      "Une tentative pour simplifier l'orthographe a eu lieu dans les années 90 mais des spécialistes la jugent trop timide et envisagent des réformes plus radicales, comme par exemple ignorer les doubles consonnes non prononcées : « Au colège, il est dificile d’apeler un inocent une persone inofensive » ; les lettres « y » et « h » seraient aussi éliminées : « biciclete », « ipotèse », « bibliotèque », « téorie », « rume » et « ortografe »... Plus encore, les bizarreries du pluriel en « x » seraient supprimées : des animaus, des chevaus, les cheveus, etc."
+    ],
+    [
+      "Ces propositions provoquent des controverses et irritent tous les passionnés de la dictée qui participent chaque année à des concours nationaux.",
+      "Mais les avocats du changement ont leur argument : la langue est un organisme naturel qui évolue et les institutions doivent suivre."
+    ]
+  ],
+  "sentenceTranslations": [
+    "自法兰西第三共和国以来，听写一直是学生的噩梦，如今它**又重新广泛出现**在日常实践中。",
+    "**面对语言规则掌握能力的下降**，大学将拼写课程纳入教学计划，大学校在入学考试中设置听写，企业也**越来越重视**求职者的拼写能力。",
+    "**这种下降有多种原因**，而且由来已久，例如人们对语言错误更加宽容、视觉相对于文本的优势、“短信语言”的出现，以及某些规则本身极其复杂。",
+    "20世纪90年代**曾尝试简化**拼写，但一些专家**认为改革力度太小**，并提出更激进的方案，例如忽略不发音的双辅音：把“Au collège, il est difficile d’appeler un innocent une personne inoffensive”写成“Au colège, il est dificile d’apeler un inocent une persone inofensive”；字母y和h也可能被删除，写成“biciclete”“ipotèse”“bibliotèque”“téorie”“rume”和“ortografe”……此外，复数形式中不规则的x也可能被取消，例如“animaus”“chevaus”“cheveus”等。",
+    "这些提议**引发争议**，也激怒了每年参加全国听写比赛的听写爱好者。",
+    "但改革支持者也有自己的理由：语言是一种**不断演变的自然有机体**，制度必须跟上这种变化。"
+  ],
+  "highlights": [
+    "revient aujourd’hui en force",
+    "Face au déclin de",
+    "font de plus en plus attention",
+    "raisons de ce déclin sont multiples",
+    "Une tentative pour simplifier",
+    "la jugent trop timide",
+    "provoquent des controverses",
+    "un organisme naturel qui évolue"
+  ],
+  "vocabulary": [
+    {
+      "fr": "cauchemar",
+      "pos": "n.m.",
+      "definition": "un mauvais rêve ou une situation très pénible",
+      "zh": "噩梦"
+    },
+    {
+      "fr": "quotidien, ne",
+      "pos": "adj.",
+      "definition": "de tous les jours, courant",
+      "zh": "日常的"
+    },
+    {
+      "fr": "concours",
+      "pos": "n.m.",
+      "definition": "un examen compétitif et sélectif",
+      "zh": "选拔考试"
+    },
+    {
+      "fr": "prééminence",
+      "pos": "n.f.",
+      "definition": "la prédominance, la supériorité",
+      "zh": "优势；主导地位"
+    },
+    {
+      "fr": "orthographe",
+      "pos": "n.f.",
+      "definition": "l’ensemble des règles des mots écrits",
+      "zh": "拼写规则"
+    },
+    {
+      "fr": "règle",
+      "pos": "n.f.",
+      "definition": "une norme, un usage",
+      "zh": "规则"
+    },
+    {
+      "fr": "controverse",
+      "pos": "n.f.",
+      "definition": "un débat marqué par des désaccords",
+      "zh": "争议"
+    },
+    {
+      "fr": "organisme",
+      "pos": "n.m.",
+      "definition": "un être vivant ou un système organisé",
+      "zh": "有机体；组织"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "revenir en force",
+      "zh": "强势回归",
+      "example": "La dictée revient en force dans les écoles."
+    },
+    {
+      "fr": "faire attention à",
+      "zh": "注意；重视",
+      "example": "Les entreprises font attention à l’orthographe."
+    },
+    {
+      "fr": "avoir lieu",
+      "zh": "发生；举行",
+      "example": "Une réforme a eu lieu dans les années 90."
+    },
+    {
+      "fr": "juger quelque chose trop…",
+      "zh": "认为某事过于……",
+      "example": "Les spécialistes jugent la réforme trop timide."
+    },
+    {
+      "fr": "envisager une réforme",
+      "zh": "考虑一项改革",
+      "example": "Le gouvernement envisage une réforme."
+    },
+    {
+      "fr": "provoquer des controverses",
+      "zh": "引发争议",
+      "example": "Cette proposition provoque des controverses."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "faire attention à + 名词",
+      "detail": "表示“注意／重视某事”，后接名词或代词。",
+      "examples": [
+        {
+          "fr": "Les entreprises font attention aux qualités orthographiques.",
+          "zh": "企业重视拼写能力。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态：être éliminé",
+      "detail": "les lettres seraient éliminées 使用条件式被动，表达假设中的改革方案。",
+      "examples": [
+        {
+          "fr": "La lettre h serait éliminée.",
+          "zh": "字母h将会被删除。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "un organisme naturel qui évolue 中，qui 指代 organisme，说明语言具有不断变化的性质。",
+      "examples": [
+        {
+          "fr": "La langue est un organisme qui évolue.",
+          "zh": "语言是一种不断演变的有机体。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La dictée dans l’école républicaine",
+      "fr": "Au XIXe siècle, l’école publique française joue un rôle important dans la diffusion d’une langue commune. La dictée permet d’évaluer l’orthographe, mais aussi de transmettre des normes écrites. Elle devient un exercice régulier dans les classes. Sa place est liée à l’histoire de l’école républicaine et à l’idée que la maîtrise de la langue participe à la formation du citoyen.",
+      "zh": "19世纪，法国公立学校在推广共同语言方面发挥了重要作用。听写既用于评价拼写，也用于传递书写规范。它逐渐成为课堂中的常规练习。听写的地位与共和制学校的发展历史有关，也与一种观念相联系：掌握语言是公民教育的一部分。",
+      "zhSentences": [
+        "19世纪，法国公立学校在推广共同语言方面发挥了重要作用。",
+        "听写既用于评价拼写，也用于传递书写规范。",
+        "它逐渐成为课堂中的常规练习。",
+        "听写的地位与共和制学校的发展历史有关，也与一种观念相联系：掌握语言是公民教育的一部分。"
+      ]
+    },
+    {
+      "title": "L’orthographe et les usages numériques",
+      "fr": "Les messages numériques favorisent souvent les abréviations, les phrases courtes et les formes orales. Ces pratiques ne signifient pas nécessairement que les utilisateurs ignorent les règles : ils adaptent parfois leur écriture à la vitesse et au contexte de la communication. Le débat porte donc sur la différence entre les usages informels et les normes attendues dans les situations scolaires ou professionnelles.",
+      "zh": "数字消息常常使用缩写、短句和口语化形式。这些做法并不一定意味着使用者不了解规则：他们有时只是根据沟通速度和情境调整写法。因此，争论的焦点在于非正式表达与学校或职业场景中所要求的规范之间的区别。",
+      "zhSentences": [
+        "数字消息常常使用缩写、短句和口语化形式。",
+        "这些做法并不一定意味着使用者不了解规则：他们有时只是根据沟通速度和情境调整写法。",
+        "因此，争论的焦点在于非正式表达与学校或职业场景中所要求的规范之间的区别。"
+      ]
+    },
+    {
+      "title": "Une langue peut-elle être réformée ?",
+      "fr": "Les réformes de l’orthographe cherchent à rendre certaines règles plus simples ou plus cohérentes. Mais une langue appartient aussi à ses locuteurs : elle change dans les conversations, les médias, les livres et les pratiques numériques. Les institutions peuvent proposer des normes, mais elles ne contrôlent pas entièrement l’évolution des usages. La question oppose donc la stabilité de la règle et la dynamique de la langue.",
+      "zh": "拼写改革试图让某些规则更加简单或一致。但语言也属于使用它的人：它会在谈话、媒体、书籍和数字实践中不断变化。制度可以提出规范，却无法完全控制语言使用的发展。因此，这一问题涉及规则的稳定性与语言自身的动态变化之间的张力。",
+      "zhSentences": [
+        "拼写改革试图让某些规则更加简单或一致。",
+        "但语言也属于使用它的人：它会在谈话、媒体、书籍和数字实践中不断变化。",
+        "制度可以提出规范，却无法完全控制语言使用的发展。",
+        "因此，这一问题涉及规则的稳定性与语言自身的动态变化之间的张力。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Pourquoi la dictée revient-elle dans les pratiques quotidiennes ?",
+    "Dans quelles institutions la dictée est-elle utilisée ?",
+    "Quelles raisons expliquent le déclin de la maîtrise de l’orthographe ?",
+    "Quelles réformes sont proposées dans le texte ?",
+    "Pourquoi ces propositions provoquent-elles des controverses ?",
+    "Quel argument les défenseurs du changement avancent-ils ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了第三共和国时期初等教育与语言规范化的关系、短信语言的影响，以及Bernard Pivot发起的法语拼写比赛。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "198–200",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/dictee/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 6.655
+      },
+      {
+        "start": 6.825,
+        "end": 22.3779
+      },
+      {
+        "start": 22.7379,
+        "end": 37.3387
+      },
+      {
+        "start": 37.6987,
+        "end": 70.3647
+      },
+      {
+        "start": 70.7247,
+        "end": 78.0229
+      },
+      {
+        "start": 78.1929,
+        "end": 85.9439
+      }
+    ]
+  }
+}

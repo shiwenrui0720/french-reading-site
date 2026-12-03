@@ -1,0 +1,257 @@
+{
+  "id": "boris-vian",
+  "title": "Boris Vian",
+  "chineseTitle": "鲍里斯·维昂",
+  "level": "B2",
+  "topic": "culture",
+  "summary": "鲍里斯·维昂如何在战后巴黎的爵士乐、文学和反战文化中留下独特印记？",
+  "groups": [
+    [
+      "Comme les comètes qui ne laissent qu'une brève lumière dans la nuit, Boris Vian, génie fugace, continue d’intriguer plus de 50 ans après sa disparition, en 1959.",
+      "Ingénieur, romancier, poète, musicien, auteur-compositeur de chansons et de comédies musicales, acteur, journaliste, traducteur, conférencier et chroniqueur, Vian avait de multiples talents.",
+      "Malheureusement, victime d’une crise cardiaque à l’âge de 39 ans, la vie ne lui a pas donné le temps de vieillir."
+    ],
+    [
+      "Le nom de Boris Vian est lié au quartier Saint-Germain-des-Prés, sur la Rive Gauche à Paris.",
+      "Au lendemain de la Libération, la jeunesse célébrait sa liberté retrouvée dans les clubs de jazz, les cafés.",
+      "Boris Vian jouait de la trompette au Tabou, discutait avec Jean-Paul Sartre au Café de Flore, partageait son temps entre musique et littérature, chansons et poésie.",
+      "Au moment où la France est engagée dans une guerre coloniale en Indochine, Vian chante Le Déserteur, une chanson qui deviendra le manifeste des pacifistes du monde entier."
+    ],
+    [
+      "Mais Vian est aussi l’auteur d’étonnants romans : L’Écume des jours (1946), L'Automne à Pékin (1947), L'Arrache-cœur (1953).",
+      "Ignorés par le public lors de leur publication, c'est seulement vers la fin des années soixante qu'ils ont trouvé l'audience et le succès qu’ils connaissent aujourd’hui.",
+      "Des générations de lycéens ont grandi à la lecture du style incomparable de Vian, où les objets parlent et s’animent dans un monde onirique et drôle, fragile toutefois, comme le cœur toujours jeune et rebelle de l’auteur."
+    ]
+  ],
+  "sentenceTranslations": [
+    "**就像夜空中转瞬即逝的彗星**，天才鲍里斯·维昂虽然于1959年去世，却在五十多年后**仍令人着迷**。",
+    "他是一位工程师、小说家、诗人、音乐家、歌曲和音乐剧创作者、演员、记者、翻译家、演讲者和专栏作家，**拥有多种才能**。",
+    "遗憾的是，他在39岁时因心脏病发作去世，生命没有给他变老的时间。",
+    "鲍里斯·维昂的名字与巴黎左岸的圣日耳曼德佩街区联系在一起。",
+    "巴黎解放后，年轻人在爵士乐俱乐部和咖啡馆中**庆祝重新获得的自由**。",
+    "维昂在Tabou俱乐部吹小号，在花神咖啡馆与让-保罗·萨特交谈，**在音乐与文学、歌曲与诗歌之间分配自己的时间**。",
+    "当法国**卷入印度支那殖民战争**时，维昂演唱了《逃兵》。这首歌**后来成为世界和平主义者的宣言**。",
+    "维昂还是一些令人惊叹的小说的作者，例如《岁月的泡沫》（1946）、《北京的秋天》（1947）和《心碎》（1953）。",
+    "这些小说出版时并未受到公众关注，直到20世纪60年代末才逐渐获得今天这样的读者和声誉。",
+    "一代又一代高中生在阅读维昂独特的文风中成长。在他的作品里，物品会说话、会活动，故事发生在**一个梦幻、幽默**却又脆弱的世界中，正如作者那颗永远年轻、充满反叛精神的心。"
+  ],
+  "highlights": [
+    "continue d’intriguer",
+    "avait de multiples talents",
+    "célébrait sa liberté retrouvée",
+    "partageait son temps entre",
+    "est engagée dans une guerre",
+    "deviendra le manifeste",
+    "un monde onirique et drôle",
+    "Comme les comètes"
+  ],
+  "vocabulary": [
+    {
+      "fr": "fugace",
+      "pos": "adj.",
+      "definition": "qui ne dure pas longtemps",
+      "zh": "短暂的；转瞬即逝的"
+    },
+    {
+      "fr": "crise cardiaque",
+      "pos": "n.f.",
+      "definition": "une maladie du cœur",
+      "zh": "心脏病发作"
+    },
+    {
+      "fr": "partager",
+      "pos": "v.t.",
+      "definition": "diviser ou répartir entre plusieurs activités",
+      "zh": "分配；分享"
+    },
+    {
+      "fr": "déserteur",
+      "pos": "n.m.",
+      "definition": "un soldat qui abandonne l’armée",
+      "zh": "逃兵"
+    },
+    {
+      "fr": "lycéen, ne",
+      "pos": "n.",
+      "definition": "un élève du lycée",
+      "zh": "高中生"
+    },
+    {
+      "fr": "onirique",
+      "pos": "adj.",
+      "definition": "qui appartient au rêve ou à l’imaginaire",
+      "zh": "梦幻的"
+    },
+    {
+      "fr": "rebelle",
+      "pos": "adj.",
+      "definition": "qui refuse de se soumettre",
+      "zh": "反叛的"
+    },
+    {
+      "fr": "chroniqueur",
+      "pos": "n.m.",
+      "definition": "une personne qui écrit régulièrement des commentaires",
+      "zh": "专栏作家"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "continuer d’intriguer",
+      "zh": "继续令人着迷",
+      "example": "Son œuvre continue d’intriguer les lecteurs."
+    },
+    {
+      "fr": "être lié à",
+      "zh": "与……联系在一起",
+      "example": "Son nom est lié à Saint-Germain-des-Prés."
+    },
+    {
+      "fr": "au lendemain de",
+      "zh": "……之后",
+      "example": "Au lendemain de la Libération, les cafés se remplissent."
+    },
+    {
+      "fr": "partager son temps entre",
+      "zh": "在……之间分配时间",
+      "example": "Il partage son temps entre la musique et la littérature."
+    },
+    {
+      "fr": "être engagé dans",
+      "zh": "卷入；参与",
+      "example": "La France est engagée dans une guerre."
+    },
+    {
+      "fr": "devenir le manifeste de",
+      "zh": "成为……的宣言",
+      "example": "La chanson devient le manifeste des pacifistes."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "comme：比喻",
+      "detail": "Comme les comètes… 将维昂比作彗星，强调其生命短暂却留下光芒。",
+      "examples": [
+        {
+          "fr": "Comme une comète, il laisse une lumière brève.",
+          "zh": "他像彗星一样留下短暂的光芒。"
+        }
+      ]
+    },
+    {
+      "title": "être lié à",
+      "detail": "表示某人的名字、作品或经历与某地点或事件相关联。",
+      "examples": [
+        {
+          "fr": "Son nom est lié au quartier Saint-Germain-des-Prés.",
+          "zh": "他的名字与圣日耳曼德佩街区联系在一起。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 où",
+      "detail": "un monde… où les objets parlent 中，où 指地点或抽象世界，说明故事发生的空间。",
+      "examples": [
+        {
+          "fr": "Un monde où les objets parlent.",
+          "zh": "一个物品会说话的世界。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Saint-Germain-des-Prés après la guerre",
+      "fr": "Après la Libération, Saint-Germain-des-Prés devient un lieu important de la vie intellectuelle et artistique parisienne. Les cafés accueillent des écrivains, des musiciens, des philosophes et des journalistes. Le jazz, les débats et les rencontres contribuent à l’image d’un quartier libre et créatif. Cette atmosphère attire de nombreux jeunes artistes.",
+      "zh": "巴黎解放后，圣日耳曼德佩成为巴黎思想和艺术生活的重要地点。咖啡馆接待作家、音乐家、哲学家和记者。爵士乐、讨论和相遇共同塑造了一个自由而富有创造力的街区形象，吸引了许多年轻艺术家。",
+      "zhSentences": [
+        "巴黎解放后，圣日耳曼德佩成为巴黎思想和艺术生活的重要地点。",
+        "咖啡馆接待作家、音乐家、哲学家和记者。",
+        "爵士乐、讨论和相遇共同塑造了一个自由而富有创造力的街区形象，吸引了许多年轻艺术家。"
+      ]
+    },
+    {
+      "title": "Le Déserteur et la chanson engagée",
+      "fr": "Le Déserteur est une chanson écrite par Boris Vian en 1954. Elle prend position contre la guerre et le départ des soldats au combat. À sa sortie, la chanson suscite des réactions et des controverses. Elle devient ensuite un symbole de la chanson engagée, qui utilise la musique pour exprimer une position politique ou morale.",
+      "zh": "《逃兵》是鲍里斯·维昂于1954年创作的一首歌曲。它反对战争和士兵出征。歌曲发表时引发了反应与争议，后来成为政治歌曲的象征之一。这类歌曲利用音乐表达政治或道德立场。",
+      "zhSentences": [
+        "《逃兵》是鲍里斯·维昂于1954年创作的一首歌曲。",
+        "它反对战争和士兵出征。",
+        "歌曲发表时引发了反应与争议，后来成为政治歌曲的象征之一。",
+        "这类歌曲利用音乐表达政治或道德立场。"
+      ]
+    },
+    {
+      "title": "Un écrivain redécouvert",
+      "fr": "Les romans de Vian ne rencontrent pas toujours le succès au moment de leur publication. Leur reconnaissance se développe plus tard, notamment auprès des jeunes lecteurs. Son écriture mélange l’humour, l’invention verbale et des situations parfois absurdes. Cette liberté de langage donne à ses livres une place particulière dans la littérature française du XXe siècle.",
+      "zh": "维昂的小说在出版之初并不总能获得成功。它们的认可后来逐渐增加，尤其受到年轻读者的欢迎。他的写作融合幽默、语言创造和有时荒诞的情境。这种语言自由使他的作品在20世纪法国文学中占据独特位置。",
+      "zhSentences": [
+        "维昂的小说在出版之初并不总能获得成功。",
+        "它们的认可后来逐渐增加，尤其受到年轻读者的欢迎。",
+        "他的写作融合幽默、语言创造和有时荒诞的情境。",
+        "这种语言自由使他的作品在20世纪法国文学中占据独特位置。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Pourquoi Boris Vian est-il présenté comme un génie fugace ?",
+    "Quels métiers a-t-il exercés ?",
+    "À quel quartier parisien son nom est-il associé ?",
+    "Dans quels lieux passait-il du temps après la Libération ?",
+    "Quel est le sujet de la chanson Le Déserteur ?",
+    "Pourquoi ses romans ont-ils été redécouverts plus tard ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了鲍里斯·维昂、圣日耳曼德佩、Tabou俱乐部、《逃兵》及其反战背景。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "230–232",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/boris-vian/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 9.9174
+      },
+      {
+        "start": 10.0874,
+        "end": 21.8206
+      },
+      {
+        "start": 21.9906,
+        "end": 28.418
+      },
+      {
+        "start": 28.778,
+        "end": 34.2302
+      },
+      {
+        "start": 34.4003,
+        "end": 40.5259
+      },
+      {
+        "start": 40.6959,
+        "end": 50.6644
+      },
+      {
+        "start": 50.8344,
+        "end": 60.3152
+      },
+      {
+        "start": 60.6752,
+        "end": 69.9239
+      },
+      {
+        "start": 70.0939,
+        "end": 78.0074
+      },
+      {
+        "start": 78.1775,
+        "end": 90.3054
+      }
+    ]
+  }
+}

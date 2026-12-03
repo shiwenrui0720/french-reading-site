@@ -1,0 +1,255 @@
+{
+  "id": "chiens-chats",
+  "title": "Chiens et chats",
+  "chineseTitle": "狗和猫",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "法国宠物数量众多，既与家庭生活和陪伴需求有关，也催生了庞大的宠物产业。",
+  "groups": [
+    [
+      "En France, on aime les animaux de compagnie, on en compte pratiquement un pour chaque habitant, soit 60 millions.",
+      "Ce sont les chats et les chiens qui sont les plus nombreux, avec respectivement 10 et 9 millions de félins et de canins.",
+      "Une famille sur deux en France possède un chat ou un chien."
+    ],
+    [
+      "Ce qui motive les propriétaires ? Échapper à la solitude, pouvoir s'occuper d’un être aimé.",
+      "Célibataire, en couple sans enfant ou en famille, il est difficile de résister au charme de ces animaux attachants et fidèles, qui ne parlent pas mais dont le regard et les gestes expriment souvent autant que des mots."
+    ],
+    [
+      "Cette prolifération d'animaux domestiques a favorisé l'émergence d’un commerce en pleine expansion.",
+      "Il s’agit bien sûr de la nourriture (environ 70% du budget d’un propriétaire), mais aussi de toutes sortes de services : santé, toilettage, assurance, accessoires, habillement, produits de soins, hôtels et maisons de santé."
+    ],
+    [
+      "Les animaux domestiques sont traités comme des humains : on crée pour eux des lignes de parfums, des dentifrices, des colorants pour le museau, des déodorants…",
+      "Les chiens et les chats ont depuis longtemps leurs cimetières, mais ils ont aussi maintenant leurs agences matrimoniales et certains vétérinaires se spécialisent en psychologie animale pour aider les propriétaires à mieux comprendre leurs compagnons."
+    ]
+  ],
+  "sentenceTranslations": [
+    "法国人喜爱宠物，宠物数量**几乎相当于每位居民拥有一只**，总数约为6000万。",
+    "**数量最多**的是猫和狗，分别约有1000万只猫科动物和900万只犬科动物。",
+    "法国**每两个家庭中，就有一个家庭**养猫或养狗。",
+    "宠物主人为什么养宠物？为了**摆脱孤独**，也为了照顾一个自己喜爱的生命。",
+    "无论是单身、无子女伴侣还是有孩子的家庭，都**很难抵挡这些亲近而忠诚的动物的魅力**。它们不会说话，但目光和动作往往能表达与语言同样多的内容。",
+    "宠物数量的增加**催生了**相关商业活动，现已形成**一个快速发展的行业**。",
+    "这当然包括食品（约占宠物主人预算的70%），也包括各种服务：医疗、美容、保险、用品、服装、护理产品、宠物酒店和疗养机构。",
+    "宠物**被当作人一样对待**：人们为它们设计香水、牙膏、鼻子染色剂和除臭剂……",
+    "狗和猫早已拥有自己的墓地，如今还出现了宠物婚介机构；一些兽医也专门研究动物心理学，帮助主人更好地理解自己的伙伴。"
+  ],
+  "highlights": [
+    "on en compte pratiquement un",
+    "sont les plus nombreux",
+    "Une famille sur deux",
+    "Échapper à la solitude",
+    "il est difficile de résister au charme",
+    "favorisé l'émergence",
+    "un commerce en pleine expansion",
+    "traités comme des humains"
+  ],
+  "vocabulary": [
+    {
+      "fr": "animal de compagnie",
+      "pos": "n.m.",
+      "definition": "un animal élevé pour vivre avec des personnes",
+      "zh": "宠物"
+    },
+    {
+      "fr": "félin",
+      "pos": "n.m.",
+      "definition": "qui se rapporte aux chats",
+      "zh": "猫科动物"
+    },
+    {
+      "fr": "canin",
+      "pos": "n.m.",
+      "definition": "qui se rapporte aux chiens",
+      "zh": "犬科动物"
+    },
+    {
+      "fr": "fidèle",
+      "pos": "adj.",
+      "definition": "dont l’amitié est constante",
+      "zh": "忠诚的"
+    },
+    {
+      "fr": "prolifération",
+      "pos": "n.f.",
+      "definition": "une augmentation rapide du nombre",
+      "zh": "大量繁殖；激增"
+    },
+    {
+      "fr": "toilettage",
+      "pos": "n.m.",
+      "definition": "les soins et le nettoyage du pelage d’un animal",
+      "zh": "宠物美容"
+    },
+    {
+      "fr": "museau",
+      "pos": "n.m.",
+      "definition": "le nez et la partie avant de la tête d’un animal",
+      "zh": "动物口鼻部"
+    },
+    {
+      "fr": "matrimonial, e",
+      "pos": "adj.",
+      "definition": "qui concerne le mariage ou la recherche d’un partenaire",
+      "zh": "婚姻的；婚介的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "on en compte",
+      "zh": "其中有……数量",
+      "example": "On en compte plusieurs millions."
+    },
+    {
+      "fr": "une famille sur deux",
+      "zh": "每两个家庭中有一个",
+      "example": "Une famille sur deux possède un animal."
+    },
+    {
+      "fr": "échapper à la solitude",
+      "zh": "摆脱孤独",
+      "example": "Certaines personnes adoptent un animal pour échapper à la solitude."
+    },
+    {
+      "fr": "s’occuper de",
+      "zh": "照顾",
+      "example": "Elle s’occupe de son chat."
+    },
+    {
+      "fr": "il est difficile de résister à",
+      "zh": "很难抵挡……",
+      "example": "Il est difficile de résister au charme des animaux."
+    },
+    {
+      "fr": "favoriser l’émergence de",
+      "zh": "促进……的出现",
+      "example": "La demande favorise l’émergence de nouveaux services."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "en：代词式数量表达",
+      "detail": "on en compte pratiquement un… 中，en 代替 animaux de compagnie，表示“其中有……只”。",
+      "examples": [
+        {
+          "fr": "Des animaux ? On en compte beaucoup.",
+          "zh": "宠物？人们拥有很多只。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "des animaux… qui ne parlent pas 中，qui 指代 animaux，说明宠物的特点。",
+      "examples": [
+        {
+          "fr": "Des animaux qui ne parlent pas.",
+          "zh": "不会说话的动物。"
+        }
+      ]
+    },
+    {
+      "title": "il s’agit de",
+      "detail": "固定表达，表示“涉及的是／指的是”，后接名词。",
+      "examples": [
+        {
+          "fr": "Il s’agit de nourriture et de services.",
+          "zh": "这里涉及食品和服务。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Les animaux de compagnie et la famille",
+      "fr": "Les animaux de compagnie occupent une place importante dans de nombreux foyers. Ils peuvent accompagner les enfants, les personnes seules et les personnes âgées. Mais accueillir un animal demande du temps, de l’argent et une attention régulière. L’adoption implique donc une responsabilité qui dure souvent plusieurs années.",
+      "zh": "宠物在许多家庭中占据重要位置。它们可以陪伴儿童、独居者和老年人。但养宠物需要时间、金钱和持续照料。因此，领养宠物意味着承担一种往往持续多年的责任。",
+      "zhSentences": [
+        "宠物在许多家庭中占据重要位置。",
+        "它们可以陪伴儿童、独居者和老年人。",
+        "但养宠物需要时间、金钱和持续照料。",
+        "因此，领养宠物意味着承担一种往往持续多年的责任。"
+      ]
+    },
+    {
+      "title": "Un secteur économique en développement",
+      "fr": "Autour des animaux se développent des activités très diverses : alimentation, soins vétérinaires, assurance, éducation, garde et transport. Les entreprises proposent aussi des produits de confort et de loisir. Le marché des animaux de compagnie montre ainsi comment un lien affectif peut devenir le point de départ de nombreux services commerciaux.",
+      "zh": "围绕宠物出现了多种经济活动：食品、兽医护理、保险、训练、寄养和运输。企业还提供舒适和娱乐用品。宠物市场由此说明，一种情感联系如何成为众多商业服务的起点。",
+      "zhSentences": [
+        "围绕宠物出现了多种经济活动：食品、兽医护理、保险、训练、寄养和运输。",
+        "企业还提供舒适和娱乐用品。",
+        "宠物市场由此说明，一种情感联系如何成为众多商业服务的起点。"
+      ]
+    },
+    {
+      "title": "La place des animaux dans la société",
+      "fr": "Les animaux sont parfois considérés comme des membres de la famille. Cette place se voit dans les soins, les dépenses et les pratiques de deuil. Elle soulève aussi des questions : quels droits accorder aux animaux ? Comment garantir leur bien-être ? Jusqu’où peut-on les traiter comme des humains sans oublier leurs besoins propres ?",
+      "zh": "宠物有时被视为家庭成员。这种地位体现在医疗照护、经济支出和哀悼实践中。它也引发一些问题：应当赋予动物什么权利？如何保障它们的福祉？我们可以在多大程度上像对待人一样对待它们，同时又不忽略它们自身的需求？",
+      "zhSentences": [
+        "宠物有时被视为家庭成员。",
+        "这种地位体现在医疗照护、经济支出和哀悼实践中。",
+        "它也引发一些问题：应当赋予动物什么权利？",
+        "如何保障它们的福祉？",
+        "我们可以在多大程度上像对待人一样对待它们，同时又不忽略它们自身的需求？"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Combien d’animaux de compagnie le texte compte-t-il en France ?",
+    "Quels animaux sont les plus nombreux ?",
+    "Pourquoi les personnes possèdent-elles des animaux domestiques ?",
+    "Quels services sont proposés aux animaux ?",
+    "Comment les animaux sont-ils parfois traités comme des humains ?",
+    "Quels spécialistes peuvent aider les propriétaires à comprendre leurs animaux ?"
+  ],
+  "sourceNotes": [
+    "原书注释解释了法国家庭结构与宠物陪伴需求之间的联系，以及宠物产业的发展。原文宠物数量与消费数据属于出版时统计。",
+    "数据说明：原文关于宠物数量、家庭拥有率和消费比例的统计属于出版时数据。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "247–249",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/chiens-chats/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 6.7711
+      },
+      {
+        "start": 6.9411,
+        "end": 13.4846
+      },
+      {
+        "start": 13.6546,
+        "end": 17.1332
+      },
+      {
+        "start": 17.4932,
+        "end": 23.0557
+      },
+      {
+        "start": 23.2257,
+        "end": 35.5046
+      },
+      {
+        "start": 35.8646,
+        "end": 41.8276
+      },
+      {
+        "start": 41.9976,
+        "end": 56.5056
+      },
+      {
+        "start": 56.8656,
+        "end": 65.139
+      },
+      {
+        "start": 65.3091,
+        "end": 77.437
+      }
+    ]
+  }
+}

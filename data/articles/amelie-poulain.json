@@ -1,0 +1,238 @@
+{
+  "id": "amelie-poulain",
+  "title": "Amélie Poulain",
+  "chineseTitle": "天使爱美丽",
+  "level": "B1",
+  "topic": "culture",
+  "summary": "电影《天使爱美丽》如何通过日常细节、色彩与巴黎街区构造一个独特的世界？",
+  "groups": [
+    [
+      "Elle ne s’habille qu’en vert et en rouge, son poisson favori souffre de pulsions suicidaires, les os de son voisin sont tout en verre, elle embarque un nain de jardin dans un tour du monde, elle trouve délicieux le bruit de la croûte d’une crème brûlée qu’elle fait craquer avec sa cuillère, elle déteste les acteurs de cinéma qui ne regardent pas la route quand ils conduisent et elle voudrait faire le bonheur de toute l'humanité.",
+      "Elle s'appelle Amélie Poulain, elle a un sourire espiègle et les petites histoires qu’elle raconte ont fasciné le monde entier."
+    ],
+    [
+      "Avec Le Fabuleux Destin d'Amélie Poulain, Jean-Pierre Jeunet a signé un chef-d'œuvre.",
+      "Un film pittoresque, inattendu, fruit du travail très subtil de la caméra, des effets spéciaux, du choix des couleurs, de l'attention méticuleuse qu’il donne aux détails.",
+      "Couronné Film européen de l’année en 2001, il reçoit quatre Césars en 2002, fait plus de 30 millions d'entrées dans les cinémas de la planète et est traduit en 25 langues."
+    ],
+    [
+      "Le film n’a pas seulement réveillé la nostalgie du vieux Paris de Montmartre, il a aussi révélé une comédienne très attachante.",
+      "Audrey Tautou est devenue depuis une actrice fétiche du cinéma français, recherchée par les metteurs en scène contemporains : en 2009, elle a joué le rôle de Coco Chanel, une autre figure anticonformiste et déconcertante, comme Amélie."
+    ]
+  ],
+  "sentenceTranslations": [
+    "她**只穿绿色和红色的衣服**；她最喜欢的鱼**有自杀倾向**；邻居的骨头全是玻璃做的；她带着一个花园小矮人环游世界；她觉得用勺子敲碎焦糖布丁表层的声音十分美妙；她讨厌开车时不看路的电影演员；她还希望**让全人类都幸福**。",
+    "她叫阿梅丽·普兰，笑容调皮，她讲述的那些小故事迷住了全世界。",
+    "凭借《天使爱美丽》，让-皮埃尔·热内**创作了一部杰作**。",
+    "这部电影别致而出人意料，**得益于细致的制作**，包括摄影机的巧妙运用、特效、色彩选择，以及对细节的**细致关注**。",
+    "这部电影于2001年获得欧洲年度电影奖，2002年获得四项法国凯撒电影奖，在全球影院吸引了超过3000万观众，并被翻译成25种语言。",
+    "这部电影不仅**唤起了人们对蒙马特老巴黎的怀旧之情**，也让一位极具魅力的女演员进入公众视野。",
+    "此后，奥黛丽·塔图成为法国电影界备受喜爱的演员，受到当代导演的青睐。2009年，她饰演了可可·香奈儿——另一位与阿梅丽一样不循常规、令人惊喜的人物。"
+  ],
+  "highlights": [
+    "ne s’habille qu’en vert et en rouge",
+    "souffre de pulsions suicidaires",
+    "faire le bonheur de toute l'humanité",
+    "a signé un chef-d'œuvre",
+    "attention méticuleuse",
+    "réveillé la nostalgie du vieux Paris",
+    "fruit du travail très subtil"
+  ],
+  "vocabulary": [
+    {
+      "fr": "pulsion",
+      "pos": "n.f.",
+      "definition": "une force intérieure qui pousse à agir",
+      "zh": "冲动；本能倾向"
+    },
+    {
+      "fr": "nain de jardin",
+      "pos": "n.m.",
+      "definition": "une petite figurine décorative placée dans un jardin",
+      "zh": "花园小矮人摆件"
+    },
+    {
+      "fr": "croûte",
+      "pos": "n.f.",
+      "definition": "une couche dure qui recouvre une surface",
+      "zh": "硬皮；表层"
+    },
+    {
+      "fr": "espiègle",
+      "pos": "adj.",
+      "definition": "malicieux, qui aime faire des farces",
+      "zh": "调皮的"
+    },
+    {
+      "fr": "chef-d’œuvre",
+      "pos": "n.m.",
+      "definition": "une œuvre remarquable, une pièce maîtresse",
+      "zh": "杰作"
+    },
+    {
+      "fr": "pittoresque",
+      "pos": "adj.",
+      "definition": "qui a du caractère, de l’originalité et du charme",
+      "zh": "别致的；富有特色的"
+    },
+    {
+      "fr": "méticuleux, se",
+      "pos": "adj.",
+      "definition": "très attentif aux détails",
+      "zh": "一丝不苟的"
+    },
+    {
+      "fr": "déconcertant, e",
+      "pos": "adj.",
+      "definition": "surprenant, qui trouble les habitudes",
+      "zh": "令人惊讶的；出人意料的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "ne… que",
+      "zh": "只；仅仅",
+      "example": "Elle ne porte que des vêtements rouges."
+    },
+    {
+      "fr": "souffrir de",
+      "zh": "遭受；患有",
+      "example": "Le personnage souffre d’une maladie rare."
+    },
+    {
+      "fr": "trouver quelque chose délicieux",
+      "zh": "觉得某事很美妙",
+      "example": "Elle trouve ce bruit délicieux."
+    },
+    {
+      "fr": "faire le bonheur de",
+      "zh": "给……带来幸福",
+      "example": "Il veut faire le bonheur de ses amis."
+    },
+    {
+      "fr": "être le fruit de",
+      "zh": "是……的成果",
+      "example": "Le film est le fruit d’un travail collectif."
+    },
+    {
+      "fr": "réveiller la nostalgie de",
+      "zh": "唤起对……的怀旧之情",
+      "example": "Cette musique réveille la nostalgie de l’enfance."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "ne… que：限制范围",
+      "detail": "Elle ne s’habille qu’en vert et en rouge 表示“她只穿绿色和红色”，ne… que 不是普通否定。",
+      "examples": [
+        {
+          "fr": "Elle ne s’habille qu’en vert.",
+          "zh": "她只穿绿色的衣服。"
+        }
+      ]
+    },
+    {
+      "title": "faire + infinitif：使役结构",
+      "detail": "fait craquer 表示“使……发出碎裂声”，主语让另一个对象发生动作。",
+      "examples": [
+        {
+          "fr": "Elle fait craquer la croûte avec sa cuillère.",
+          "zh": "她用勺子敲碎表层。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作形容词",
+      "detail": "Couronné Film européen de l’année… 是过去分词短语，补充说明电影获得的荣誉。",
+      "examples": [
+        {
+          "fr": "Couronné en 2001, le film a connu un grand succès.",
+          "zh": "这部电影于2001年获奖，随后取得巨大成功。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Montmartre, un quartier de cinéma",
+      "fr": "Montmartre est un quartier situé au nord de Paris, connu pour sa butte, ses rues en pente et la basilique du Sacré-Cœur. À la fin du XIXe siècle et au début du XXe siècle, des artistes y vivent et y travaillent. Les cafés, les ateliers et les petites places nourrissent une image romantique de Paris. Le cinéma reprend souvent ces lieux pour construire un décor immédiatement reconnaissable.",
+      "zh": "蒙马特位于巴黎北部，以山丘、坡道和圣心大教堂闻名。19世纪末至20世纪初，许多艺术家曾在这里生活和工作。咖啡馆、工作室和小广场共同塑造了巴黎的浪漫形象。电影经常借用这些地点，构建观众一眼就能认出的场景。",
+      "zhSentences": [
+        "蒙马特位于巴黎北部，以山丘、坡道和圣心大教堂闻名。",
+        "19世纪末至20世纪初，许多艺术家曾在这里生活和工作。",
+        "咖啡馆、工作室和小广场共同塑造了巴黎的浪漫形象。",
+        "电影经常借用这些地点，构建观众一眼就能认出的场景。"
+      ]
+    },
+    {
+      "title": "Le cinéma de Jean-Pierre Jeunet",
+      "fr": "Jean-Pierre Jeunet aime les univers visuels très construits, les objets singuliers et les personnages qui ne ressemblent pas aux héros ordinaires. Dans ses films, les couleurs, les sons et les petits gestes ont une grande importance. Cette attention aux détails donne au récit une atmosphère particulière. Le spectateur découvre souvent une histoire à travers des éléments minuscules de la vie quotidienne.",
+      "zh": "让-皮埃尔·热内偏爱经过精心构建的视觉世界、独特的物品，以及不同于普通英雄的人物。在他的电影中，色彩、声音和细小动作都非常重要。对细节的关注赋予故事独特的氛围。观众常常通过日常生活中微小的元素，逐渐发现一个故事。",
+      "zhSentences": [
+        "让-皮埃尔·热内偏爱经过精心构建的视觉世界、独特的物品，以及不同于普通英雄的人物。",
+        "在他的电影中，色彩、声音和细小动作都非常重要。",
+        "对细节的关注赋予故事独特的氛围。",
+        "观众常常通过日常生活中微小的元素，逐渐发现一个故事。"
+      ]
+    },
+    {
+      "title": "Le succès international d’un film français",
+      "fr": "Le succès d’Amélie Poulain montre qu’un film ancré dans un lieu précis peut toucher un public international. Les spectateurs découvrent des rues, des habitudes et des personnages associés à Paris, mais ils reconnaissent aussi des émotions simples : la solitude, la curiosité, l’amitié et le désir d’aider les autres. Le local devient alors une porte d’entrée vers une expérience partagée.",
+      "zh": "《天使爱美丽》的成功说明，一部扎根于特定地点的电影也能打动国际观众。观众看到与巴黎相关的街道、习惯和人物，同时也能理解孤独、好奇、友谊和帮助他人的愿望等普遍情感。地方性经验由此成为通向共同体验的入口。",
+      "zhSentences": [
+        "《天使爱美丽》的成功说明，一部扎根于特定地点的电影也能打动国际观众。",
+        "观众看到与巴黎相关的街道、习惯和人物，同时也能理解孤独、好奇、友谊和帮助他人的愿望等普遍情感。",
+        "地方性经验由此成为通向共同体验的入口。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Comment Amélie Poulain est-elle décrite ?",
+    "Quel est le titre du film réalisé par Jean-Pierre Jeunet ?",
+    "Quels aspects du film ont contribué à son succès ?",
+    "Quelles récompenses le film a-t-il reçues ?",
+    "Quel quartier de Paris le film évoque-t-il ?",
+    "Qui joue le rôle d’Amélie Poulain ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了导演让-皮埃尔·热内、影片获得的欧洲电影奖与凯撒奖，以及奥黛丽·塔图后来饰演可可·香奈儿的经历。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "181–183",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/amelie-poulain/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 22.0382
+      },
+      {
+        "start": 22.2082,
+        "end": 28.7982
+      },
+      {
+        "start": 29.1582,
+        "end": 33.6816
+      },
+      {
+        "start": 33.8516,
+        "end": 44.3077
+      },
+      {
+        "start": 44.4777,
+        "end": 54.1327
+      },
+      {
+        "start": 54.4927,
+        "end": 61.6864
+      },
+      {
+        "start": 61.8565,
+        "end": 75.5866
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "tour-eiffel",
+  "title": "Tour Eiffel",
+  "chineseTitle": "埃菲尔铁塔",
+  "level": "B1",
+  "topic": "work",
+  "summary": "埃菲尔铁塔曾被视为不协调的工业建筑，如今却成为巴黎最重要的旅游象征。",
+  "groups": [
+    [
+      "La tour la plus célèbre du monde est une survivante.",
+      "Plusieurs fois après son installation en 1889, on a sérieusement pensé à la démonter, on trouvait sa silhouette dans le ciel de la capitale dérangeante et dangereuse.",
+      "Ce n'est qu’en 1910 qu’elle a acquis sa place permanente près de la Seine.",
+      "En 1964, la tour Eiffel a finalement été déclarée monument historique national."
+    ],
+    [
+      "La Grande Dame de fer est le fruit du travail de Gustave Eiffel et de ses deux partenaires ingénieurs Nouguier et Koechlin.",
+      "Construite en deux ans à l’occasion de l'Exposition Universelle de 1889, cette structure spectaculaire avait pour but d'illustrer l'essor industriel de la France, un siècle après la Révolution française."
+    ],
+    [
+      "Avec ses 312 mètres (il n’y avait pas encore d’antenne) et ses 1665 marches qu'on pouvait monter à pied, le succès de cette merveille technologique était assuré.",
+      "La tour est aujourd’hui l’une des attractions majeures du tourisme international.",
+      "Les Parisiens n’y prêtent pas beaucoup d'attention, mais près de 7 millions de visiteurs du monde entier viennent l’admirer chaque année."
+    ],
+    [
+      "La tour est repeinte tous les sept ans avec plus de 60 tonnes de peinture et, depuis quelques années, elle scintille de toutes ses lumières dans la nuit parisienne."
+    ]
+  ],
+  "sentenceTranslations": [
+    "世界上最著名的塔**是一位幸存者**。",
+    "1889年建成之后，**人们曾多次认真考虑拆除它**，因为它在首都天空中的轮廓被认为令人不安，甚至具有危险性。",
+    "直到1910年，它才在塞纳河附近**获得永久地位**。",
+    "1964年，埃菲尔铁塔最终**被列为国家历史古迹**。",
+    "这位“铁娘子”是古斯塔夫·埃菲尔及其两位工程师伙伴努吉耶和克希兰**共同工作的成果**。",
+    "这座壮观的建筑**在1889年世界博览会前后**用两年时间建成，**目的是展示**法国工业的发展；当时距离法国大革命已经过去一个世纪。",
+    "铁塔高312米（当时尚未安装天线），拥有1665级可以步行攀登的台阶，这一技术奇迹的成功似乎早已注定。",
+    "如今，铁塔是国际旅游**最重要的景点之一**。",
+    "巴黎人可能不太留意它，但每年仍有近700万来自世界各地的游客前来欣赏。",
+    "铁塔每七年重新粉刷一次，每次使用60多吨油漆；近些年来，它还会在巴黎夜空中闪烁灯光。"
+  ],
+  "highlights": [
+    "est une survivante",
+    "on a sérieusement pensé à la démonter",
+    "a acquis sa place permanente",
+    "déclarée monument historique national",
+    "est le fruit du travail de",
+    "à l’occasion de",
+    "avait pour but d'illustrer",
+    "l’une des attractions majeures"
+  ],
+  "vocabulary": [
+    {
+      "fr": "survivant, e",
+      "pos": "n.",
+      "definition": "un rescapé, qui a échappé à la disparition",
+      "zh": "幸存者"
+    },
+    {
+      "fr": "démonter",
+      "pos": "v.t.",
+      "definition": "déconstruire, démanteler",
+      "zh": "拆除"
+    },
+    {
+      "fr": "dérangeant, e",
+      "pos": "adj.",
+      "definition": "qui gêne ou provoque un malaise",
+      "zh": "令人不适的"
+    },
+    {
+      "fr": "avoir pour but de",
+      "pos": "loc.",
+      "definition": "avoir pour objectif de",
+      "zh": "目的是"
+    },
+    {
+      "fr": "essor",
+      "pos": "n.m.",
+      "definition": "la croissance, le développement",
+      "zh": "发展；兴起"
+    },
+    {
+      "fr": "prêter attention à",
+      "pos": "loc.",
+      "definition": "s’intéresser à quelque chose",
+      "zh": "关注"
+    },
+    {
+      "fr": "scintiller",
+      "pos": "v.i.",
+      "definition": "briller par petits éclats",
+      "zh": "闪烁"
+    },
+    {
+      "fr": "merveille",
+      "pos": "n.f.",
+      "definition": "une chose qui suscite l’admiration",
+      "zh": "奇迹；令人惊叹的事物"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "penser à + infinitif",
+      "zh": "考虑做……",
+      "example": "On a pensé à démonter la tour."
+    },
+    {
+      "fr": "être le fruit du travail de",
+      "zh": "是……共同努力的成果",
+      "example": "Le projet est le fruit du travail de plusieurs ingénieurs."
+    },
+    {
+      "fr": "à l’occasion de",
+      "zh": "值……之际",
+      "example": "La tour a été construite à l’occasion de l’Exposition universelle."
+    },
+    {
+      "fr": "avoir pour but de",
+      "zh": "目的是",
+      "example": "Le monument a pour but de montrer le progrès industriel."
+    },
+    {
+      "fr": "prêter attention à",
+      "zh": "注意；关注",
+      "example": "Les visiteurs prêtent attention aux détails."
+    },
+    {
+      "fr": "venir admirer",
+      "zh": "前来欣赏",
+      "example": "Des millions de visiteurs viennent admirer la tour."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "ne… que：限定时间",
+      "detail": "Ce n’est qu’en 1910 que… 强调直到1910年才发生，ce n’est que… que 是强调结构。",
+      "examples": [
+        {
+          "fr": "Ce n’est qu’en 1910 qu’elle a acquis sa place permanente.",
+          "zh": "直到1910年，它才获得永久地位。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作原因或背景补充",
+      "detail": "Construite en deux ans… 放在句首，补充说明 la structure 的建造背景。",
+      "examples": [
+        {
+          "fr": "Construite en deux ans, la tour est devenue célèbre.",
+          "zh": "这座塔在两年内建成，后来声名远播。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态与频率表达",
+      "detail": "est repeinte tous les sept ans 表示定期维护，tous les + 时间段表示“每隔……”。",
+      "examples": [
+        {
+          "fr": "La tour est repeinte tous les sept ans.",
+          "zh": "铁塔每七年重新粉刷一次。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "L’Exposition universelle de 1889",
+      "fr": "En 1889, Paris accueille une Exposition universelle destinée à présenter les innovations industrielles et techniques. La tour Eiffel est construite pour cette occasion. À l’époque, elle représente la confiance dans le progrès, l’ingénierie métallique et la capacité de construire à grande échelle. Son apparence divise pourtant les artistes et les écrivains, qui la jugent parfois incompatible avec le paysage historique de Paris.",
+      "zh": "1889年，巴黎举办世界博览会，展示工业和技术创新。埃菲尔铁塔正是为这一活动而建。当时，它代表着人们对进步、金属工程和大规模建造能力的信心。然而，它的外观也引发艺术家和作家的分歧，有人认为它与巴黎的历史景观并不协调。",
+      "zhSentences": [
+        "1889年，巴黎举办世界博览会，展示工业和技术创新。",
+        "埃菲尔铁塔正是为这一活动而建。",
+        "当时，它代表着人们对进步、金属工程和大规模建造能力的信心。",
+        "然而，它的外观也引发艺术家和作家的分歧，有人认为它与巴黎的历史景观并不协调。"
+      ]
+    },
+    {
+      "title": "Une construction d’abord contestée",
+      "fr": "Au moment de sa construction, plusieurs artistes et écrivains signent une protestation contre la tour. Ils craignent qu’elle défigure Paris. Pourtant, l’opinion évolue avec le temps. La tour devient utile pour les expériences scientifiques, les communications et l’observation. Elle finit par être considérée comme un monument national. Son histoire rappelle qu’un symbole collectif n’est pas toujours accepté dès sa naissance.",
+      "zh": "在铁塔建造之初，一些艺术家和作家曾联名抗议。他们担心铁塔会破坏巴黎的城市景观。但随着时间推移，公众态度发生变化。铁塔逐渐被用于科学实验、通信和观测，最终成为国家纪念性建筑。它的历史提醒我们，一个共同象征并不总是在诞生之初就得到认可。",
+      "zhSentences": [
+        "在铁塔建造之初，一些艺术家和作家曾联名抗议。",
+        "他们担心铁塔会破坏巴黎的城市景观。",
+        "但随着时间推移，公众态度发生变化。",
+        "铁塔逐渐被用于科学实验、通信和观测，最终成为国家纪念性建筑。",
+        "它的历史提醒我们，一个共同象征并不总是在诞生之初就得到认可。"
+      ]
+    },
+    {
+      "title": "La tour Eiffel aujourd’hui",
+      "fr": "La tour Eiffel est aujourd’hui un lieu touristique, mais aussi un espace de travail et de recherche. Elle accueille des visiteurs, des restaurants et des expositions. Son éclairage nocturne est devenu une image familière de Paris. La tour est également protégée et entretenue régulièrement, car le métal doit résister au temps, aux intempéries et à la fréquentation de millions de personnes.",
+      "zh": "如今，埃菲尔铁塔既是旅游景点，也是工作和研究场所。它接待游客，设有餐厅和展览空间。夜间灯光已经成为巴黎广为人知的景象。铁塔也受到保护并定期维护，因为金属结构必须经受时间、天气和数百万游客带来的影响。",
+      "zhSentences": [
+        "如今，埃菲尔铁塔既是旅游景点，也是工作和研究场所。",
+        "它接待游客，设有餐厅和展览空间。",
+        "夜间灯光已经成为巴黎广为人知的景象。",
+        "铁塔也受到保护并定期维护，因为金属结构必须经受时间、天气和数百万游客带来的影响。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "En quelle année la tour Eiffel a-t-elle été construite ?",
+    "Quel est son surnom ?",
+    "Pourquoi a-t-on pensé à la démonter ?",
+    "Quel était le but de sa construction ?",
+    "Quels travaux d’entretien sont réalisés régulièrement ?",
+    "Pourquoi la tour est-elle une attraction touristique majeure ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了铁塔建造初期的争议、古斯塔夫·埃菲尔、工程师努吉耶和克希兰，以及1889年世界博览会与法国大革命百年纪念的关系。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "173–175",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/tour-eiffel/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 3.5319
+      },
+      {
+        "start": 3.7019,
+        "end": 13.5775
+      },
+      {
+        "start": 13.7475,
+        "end": 17.5047
+      },
+      {
+        "start": 17.6747,
+        "end": 23.6493
+      },
+      {
+        "start": 24.0093,
+        "end": 30.3207
+      },
+      {
+        "start": 30.4907,
+        "end": 42.34
+      },
+      {
+        "start": 42.7,
+        "end": 52.564
+      },
+      {
+        "start": 52.734,
+        "end": 57.7334
+      },
+      {
+        "start": 57.9034,
+        "end": 64.2496
+      },
+      {
+        "start": 64.6096,
+        "end": 73.301
+      }
+    ]
+  }
+}

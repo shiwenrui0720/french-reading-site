@@ -1,0 +1,250 @@
+{
+  "id": "festival-cannes",
+  "title": "Festival de Cannes",
+  "chineseTitle": "戛纳电影节",
+  "level": "B1",
+  "topic": "culture",
+  "summary": "戛纳电影节如何通过红毯、奖项与媒体报道，成为国际电影产业的重要事件？",
+  "groups": [
+    [
+      "En mai chaque année, a lieu l’évènement principal du cinéma en France : le Festival de Cannes.",
+      "Il se déroule dans un cadre prestigieux, sur la Croisette, à quelques pas des flots bleus de la Méditerranée.",
+      "C’est une occasion unique pour les amateurs d’apercevoir les stars de cinéma faire leur entrée sur le tapis rouge qui couvre les « 24 marches de la gloire » du Palais des Festivals et des Congrès."
+    ],
+    [
+      "La première édition du Festival a eu lieu en 1946, juste après la guerre.",
+      "Depuis, le jury de Cannes décerne chaque année sa récompense suprême, la Palme d'Or, au meilleur film de l’année, français ou étranger.",
+      "Des prix sont aussi attribués au meilleur acteur ou à la meilleure actrice (Prix d'interprétation), au meilleur metteur en scène (Prix de la mise en scène), au meilleur scénariste."
+    ],
+    [
+      "Le festival fait grand bruit dans les médias.",
+      "Plusieurs milliers de journalistes et de photographes, des centaines de stations de radio et de télévision sont présents dans la ville.",
+      "L'industrie du cinéma en France est naturellement bénéficiaire de cet évènement annuel, les films récompensés sont en général assurés d’un bon succès commercial."
+    ]
+  ],
+  "sentenceTranslations": [
+    "每年五月，法国电影界最重要的活动——戛纳电影节都会举行。",
+    "电影节**在极具声望的环境中举办**，地点位于克鲁瓦塞特大道，距离地中海蔚蓝的海水只有几步之遥。",
+    "影迷可以在这里看到电影明星**走上红毯**，登上电影节宫的“24级荣耀台阶”，这是一个难得的机会。",
+    "电影节的首届活动**于1946年、战争刚结束后举行**。",
+    "此后，戛纳评审团**每年都会把最高奖项金棕榈奖颁给**当年最佳影片，无论影片来自法国还是其他国家。",
+    "电影节还会评选最佳男女演员、最佳导演和最佳编剧。",
+    "电影节**在媒体上引起巨大反响**。",
+    "数千名记者和摄影师、数百家广播电视机构**都会来到这座城市**。",
+    "法国电影产业自然会从这一年度盛事中受益，获奖影片通常**能够取得良好的商业成绩**。"
+  ],
+  "highlights": [
+    "se déroule dans un cadre prestigieux",
+    "faire leur entrée sur le tapis rouge",
+    "a eu lieu en 1946",
+    "décerne chaque année",
+    "fait grand bruit dans les médias",
+    "sont présents dans la ville",
+    "assurés d’un bon succès commercial"
+  ],
+  "vocabulary": [
+    {
+      "fr": "se dérouler",
+      "pos": "v.pr.",
+      "definition": "avoir lieu, se passer",
+      "zh": "举行；发生"
+    },
+    {
+      "fr": "cadre",
+      "pos": "n.m.",
+      "definition": "l’environnement ou le lieu d’un événement",
+      "zh": "环境；场所"
+    },
+    {
+      "fr": "flots",
+      "pos": "n.m.pl.",
+      "definition": "la mer, dans un style poétique",
+      "zh": "海浪"
+    },
+    {
+      "fr": "apercevoir",
+      "pos": "v.t.",
+      "definition": "voir brièvement",
+      "zh": "瞥见"
+    },
+    {
+      "fr": "décerner",
+      "pos": "v.t.",
+      "definition": "attribuer un prix ou une distinction",
+      "zh": "颁发"
+    },
+    {
+      "fr": "récompense",
+      "pos": "n.f.",
+      "definition": "un prix, une distinction",
+      "zh": "奖励；奖项"
+    },
+    {
+      "fr": "scénariste",
+      "pos": "n.",
+      "definition": "une personne qui écrit un scénario",
+      "zh": "编剧"
+    },
+    {
+      "fr": "prestigieux, se",
+      "pos": "adj.",
+      "definition": "qui a beaucoup de prestige",
+      "zh": "有声望的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "avoir lieu",
+      "zh": "举行",
+      "example": "Le festival a lieu chaque année en mai."
+    },
+    {
+      "fr": "se dérouler dans un cadre",
+      "zh": "在……环境中举行",
+      "example": "La cérémonie se déroule dans un cadre prestigieux."
+    },
+    {
+      "fr": "faire son entrée sur",
+      "zh": "走上；登上",
+      "example": "Les acteurs font leur entrée sur le tapis rouge."
+    },
+    {
+      "fr": "décerner un prix à",
+      "zh": "把奖项颁给……",
+      "example": "Le jury décerne un prix au réalisateur."
+    },
+    {
+      "fr": "faire grand bruit",
+      "zh": "引起巨大反响",
+      "example": "Le film fait grand bruit dans les médias."
+    },
+    {
+      "fr": "bénéficier de",
+      "zh": "从……中受益",
+      "example": "Le cinéma bénéficie de cet événement."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动语态：être attribué à",
+      "detail": "Des prix sont attribués au meilleur acteur 中，被动结构突出奖项的授予对象。",
+      "examples": [
+        {
+          "fr": "Le prix est attribué au meilleur film.",
+          "zh": "奖项颁给最佳影片。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "le tapis rouge qui couvre… 中，qui 指代 tapis rouge，说明红毯的位置。",
+      "examples": [
+        {
+          "fr": "Le tapis rouge qui couvre les marches.",
+          "zh": "覆盖台阶的红毯。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作形容词：récompensé",
+      "detail": "les films récompensés 表示“获奖影片”，过去分词作为形容词修饰 films。",
+      "examples": [
+        {
+          "fr": "Les films récompensés sont souvent très médiatisés.",
+          "zh": "获奖影片通常受到媒体广泛关注。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La Palme d’Or",
+      "fr": "La Palme d’Or est la récompense la plus connue du Festival de Cannes. Son nom et sa forme s’inspirent du palmier, un symbole de la ville de Cannes. Le jury choisit chaque année un film parmi les œuvres présentées en compétition officielle. Recevoir la Palme peut donner une grande visibilité internationale à un film et à son équipe.",
+      "zh": "金棕榈奖是戛纳电影节最知名的奖项。它的名称和形状来自棕榈树，而棕榈树是戛纳的象征之一。评审团每年从主竞赛单元的影片中选出一部作品。获得金棕榈奖可以为电影及其团队带来国际关注。",
+      "zhSentences": [
+        "金棕榈奖是戛纳电影节最知名的奖项。",
+        "它的名称和形状来自棕榈树，而棕榈树是戛纳的象征之一。",
+        "评审团每年从主竞赛单元的影片中选出一部作品。",
+        "获得金棕榈奖可以为电影及其团队带来国际关注。"
+      ]
+    },
+    {
+      "title": "La Croisette et le Palais des Festivals",
+      "fr": "La Croisette est une avenue qui longe le bord de mer à Cannes. Les hôtels, les boutiques et les plages contribuent à son image prestigieuse. Le Palais des Festivals accueille les projections et les cérémonies officielles. Pendant le festival, la ville change de rythme : les visiteurs, les professionnels du cinéma et les journalistes occupent les rues et les lieux publics.",
+      "zh": "克鲁瓦塞特大道是戛纳沿海的一条街道。酒店、商店和海滩共同塑造了它的声望形象。电影节宫举办影片放映和官方典礼。电影节期间，城市的节奏发生变化：游客、电影从业者和记者占据街道及公共场所。",
+      "zhSentences": [
+        "克鲁瓦塞特大道是戛纳沿海的一条街道。",
+        "酒店、商店和海滩共同塑造了它的声望形象。",
+        "电影节宫举办影片放映和官方典礼。",
+        "电影节期间，城市的节奏发生变化：游客、电影从业者和记者占据街道及公共场所。"
+      ]
+    },
+    {
+      "title": "Un festival et une industrie",
+      "fr": "Un festival de cinéma est à la fois un événement culturel et un lieu de rencontres professionnelles. Les réalisateurs présentent leurs films, les producteurs cherchent des partenaires et les distributeurs négocient les droits de diffusion. Les prix attirent l’attention, mais les échanges économiques et artistiques qui se déroulent en parallèle sont également importants.",
+      "zh": "电影节既是文化活动，也是电影行业人士交流的场所。导演展示作品，制片人寻找合作伙伴，发行商协商放映权。奖项会吸引公众注意，但与此同时发生的经济和艺术交流同样重要。",
+      "zhSentences": [
+        "电影节既是文化活动，也是电影行业人士交流的场所。",
+        "导演展示作品，制片人寻找合作伙伴，发行商协商放映权。",
+        "奖项会吸引公众注意，但与此同时发生的经济和艺术交流同样重要。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quand le Festival de Cannes a-t-il lieu ?",
+    "Où se déroule-t-il ?",
+    "En quelle année a eu lieu la première édition ?",
+    "Quelle est la récompense suprême du festival ?",
+    "Quels autres prix sont attribués ?",
+    "Pourquoi le festival est-il important pour l’industrie du cinéma ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了电影节的创办背景、克鲁瓦塞特大道、电影节宫和金棕榈奖的象征来源。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "201–203",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/festival-cannes/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 5.7029
+      },
+      {
+        "start": 5.873,
+        "end": 12.1495
+      },
+      {
+        "start": 12.3195,
+        "end": 21.9977
+      },
+      {
+        "start": 22.3577,
+        "end": 27.4268
+      },
+      {
+        "start": 27.5968,
+        "end": 36.3811
+      },
+      {
+        "start": 36.5511,
+        "end": 45.8927
+      },
+      {
+        "start": 46.2527,
+        "end": 49.081
+      },
+      {
+        "start": 49.251,
+        "end": 56.1893
+      },
+      {
+        "start": 56.3593,
+        "end": 65.7357
+      }
+    ]
+  }
+}

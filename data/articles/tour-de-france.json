@@ -1,0 +1,245 @@
+{
+  "id": "tour-de-france",
+  "title": "Tour de France",
+  "chineseTitle": "环法自行车赛",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "环法自行车赛如何从报纸推广活动发展为世界瞩目的体育赛事和夏季法国景观？",
+  "groups": [
+    [
+      "C'est en 1903 qu’un journal a eu l’idée d'organiser une compétition consistant à faire le tour de France à bicyclette.",
+      "Depuis cette date, l’une des épreuves sportives les plus spectaculaires du monde a lieu chaque année au mois de juillet, plusieurs centaines de coureurs de tous les pays y participant."
+    ],
+    [
+      "L'objectif du Tour de France est de parcourir en vingt étapes une distance d'environ 3000 km.",
+      "L'épreuve dure trois semaines, elle ne comprend que deux ou trois jours de repos.",
+      "L'itinéraire change chaque année, mais il réserve toujours aux concurrents d’interminables plaines et surtout des cols de montagne difficiles à passer.",
+      "Le coureur en tête du classement porte un maillot jaune et l’arrivée finale se déroule sur la prestigieuse avenue des Champs-Élysées à Paris."
+    ],
+    [
+      "Cette course exige des concurrents une endurance hors du commun et des millions de spectateurs viennent les encourager tout au long du parcours.",
+      "Comme un dragon bariolé qui s'étire sur les routes, la caravane du Tour réveille chaque été les villes et les campagnes de France."
+    ]
+  ],
+  "sentenceTranslations": [
+    "1903年，一家报纸提出举办一项**骑自行车环绕法国**的比赛。",
+    "从那时起，这项世界上最壮观的体育赛事之一**每年都在七月举行**，数百名来自不同国家的选手参加。",
+    "环法自行车赛的目标是**在二十个赛段中骑行**约3000公里。",
+    "比赛持续三周，期间**只有**两到三天休息。",
+    "比赛路线每年都会变化，但总会安排漫长的平原赛段，尤其是**难以翻越的山口**。",
+    "**排名第一**的车手穿黄色领骑衫，最终抵达巴黎著名的香榭丽舍大街。",
+    "这项比赛要求选手拥有非同寻常的耐力，数百万观众**沿途**为他们加油。",
+    "环法车队就像一条在道路上延伸的彩色巨龙，每年夏天都会唤醒法国的城镇和乡村。"
+  ],
+  "highlights": [
+    "faire le tour de France à bicyclette",
+    "a lieu chaque année",
+    "parcourir en vingt étapes",
+    "ne comprend que",
+    "des cols de montagne difficiles à passer",
+    "en tête du classement",
+    "tout au long du parcours"
+  ],
+  "vocabulary": [
+    {
+      "fr": "épreuve",
+      "pos": "n.f.",
+      "definition": "une compétition sportive",
+      "zh": "比赛；赛事"
+    },
+    {
+      "fr": "parcourir",
+      "pos": "v.t.",
+      "definition": "couvrir une distance ou accomplir un trajet",
+      "zh": "行进；走过"
+    },
+    {
+      "fr": "étape",
+      "pos": "n.f.",
+      "definition": "une partie d’un parcours avec une arrivée",
+      "zh": "赛段；中途站"
+    },
+    {
+      "fr": "repos",
+      "pos": "n.m.",
+      "definition": "une pause, un temps sans activité",
+      "zh": "休息"
+    },
+    {
+      "fr": "col de montagne",
+      "pos": "n.m.",
+      "definition": "un passage situé entre deux sommets",
+      "zh": "山口"
+    },
+    {
+      "fr": "se dérouler",
+      "pos": "v.pr.",
+      "definition": "avoir lieu, se passer",
+      "zh": "举行"
+    },
+    {
+      "fr": "endurance",
+      "pos": "n.f.",
+      "definition": "la capacité à résister à un effort prolongé",
+      "zh": "耐力"
+    },
+    {
+      "fr": "bariolé, e",
+      "pos": "adj.",
+      "definition": "coloré, multicolore",
+      "zh": "色彩斑斓的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "avoir l’idée de",
+      "zh": "想到；提出……想法",
+      "example": "Un journal a eu l’idée d’organiser une course."
+    },
+    {
+      "fr": "consister à + infinitif",
+      "zh": "在于做……",
+      "example": "La compétition consiste à faire le tour du pays."
+    },
+    {
+      "fr": "avoir lieu chaque année",
+      "zh": "每年举行",
+      "example": "La course a lieu chaque année en juillet."
+    },
+    {
+      "fr": "être en tête du classement",
+      "zh": "排名第一",
+      "example": "Le coureur en tête porte le maillot jaune."
+    },
+    {
+      "fr": "tout au long de",
+      "zh": "贯穿；沿着整个……",
+      "example": "Les spectateurs encouragent les coureurs tout au long du parcours."
+    },
+    {
+      "fr": "exiger une endurance",
+      "zh": "要求耐力",
+      "example": "La course exige une grande endurance."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "une compétition consistant à… 中，consistant 是现在分词，说明比赛的内容。",
+      "examples": [
+        {
+          "fr": "Une compétition consistant à parcourir le pays.",
+          "zh": "一项以骑行穿越全国为内容的比赛。"
+        }
+      ]
+    },
+    {
+      "title": "ne… que：数量限制",
+      "detail": "elle ne comprend que deux ou trois jours de repos 表示比赛“只有”两到三天休息。",
+      "examples": [
+        {
+          "fr": "La course ne comprend que trois jours de repos.",
+          "zh": "比赛只有三天休息。"
+        }
+      ]
+    },
+    {
+      "title": "现在分词：participant",
+      "detail": "plusieurs centaines de coureurs… y participant 用现在分词补充说明参与者。",
+      "examples": [
+        {
+          "fr": "Des coureurs de nombreux pays y participant.",
+          "zh": "来自许多国家的选手参加其中。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La naissance du Tour de France",
+      "fr": "Le Tour de France est créé en 1903 par le journal L’Auto. À l’origine, la course doit attirer des lecteurs et augmenter la diffusion du journal. Le projet devient rapidement un événement sportif important. Les premières éditions sont longues et difficiles, avec des étapes qui traversent plusieurs régions françaises.",
+      "zh": "环法自行车赛于1903年由《汽车报》创办。最初，这项赛事旨在吸引读者并提高报纸发行量。这个计划很快发展成一项重要体育赛事。早期比赛路线漫长而艰难，赛段穿越法国多个地区。",
+      "zhSentences": [
+        "环法自行车赛于1903年由《汽车报》创办。",
+        "最初，这项赛事旨在吸引读者并提高报纸发行量。",
+        "这个计划很快发展成一项重要体育赛事。",
+        "早期比赛路线漫长而艰难，赛段穿越法国多个地区。"
+      ]
+    },
+    {
+      "title": "Le maillot jaune",
+      "fr": "Le maillot jaune distingue le coureur qui occupe la première place du classement général. Il est devenu l’un des symboles les plus connus du cyclisme. D’autres maillots récompensent des performances particulières, par exemple les sprinteurs ou les grimpeurs. Les couleurs permettent aux spectateurs de comprendre rapidement les enjeux de la course.",
+      "zh": "黄色领骑衫用于标识总成绩排名第一的车手。它已经成为自行车运动中最知名的象征之一。其他颜色的骑行衫则奖励特定表现，例如冲刺选手或爬坡选手。不同颜色让观众能够迅速理解比赛的竞争情况。",
+      "zhSentences": [
+        "黄色领骑衫用于标识总成绩排名第一的车手。",
+        "它已经成为自行车运动中最知名的象征之一。",
+        "其他颜色的骑行衫则奖励特定表现，例如冲刺选手或爬坡选手。",
+        "不同颜色让观众能够迅速理解比赛的竞争情况。"
+      ]
+    },
+    {
+      "title": "Une fête populaire sur les routes",
+      "fr": "Le Tour attire des spectateurs qui attendent parfois plusieurs heures le passage des coureurs. La caravane publicitaire distribue des objets et anime les villages avant la course. L’événement devient ainsi un spectacle sportif, mais aussi une fête populaire qui traverse les paysages et les territoires.",
+      "zh": "环法自行车赛吸引许多观众，他们有时会等待数小时，只为观看车手经过。广告车队会在比赛前向观众分发物品，并活跃沿途村庄的气氛。因此，这项赛事不仅是体育比赛，也是穿越不同景观和地区的大众节日。",
+      "zhSentences": [
+        "环法自行车赛吸引许多观众，他们有时会等待数小时，只为观看车手经过。",
+        "广告车队会在比赛前向观众分发物品，并活跃沿途村庄的气氛。",
+        "因此，这项赛事不仅是体育比赛，也是穿越不同景观和地区的大众节日。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quand a eu lieu la première édition du Tour de France ?",
+    "Quel était l’objectif du journal qui a créé la course ?",
+    "Combien de kilomètres les coureurs parcourent-ils environ ?",
+    "Combien de temps dure l’épreuve ?",
+    "Que porte le coureur en tête du classement ?",
+    "Pourquoi le texte compare-t-il la caravane du Tour à un dragon bariolé ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了创办人Henri Desgrange、赛事路线和黄色领骑衫，以及其他颜色骑行衫的含义。",
+    "数据说明：原文中的赛段数、总里程和休息日是典型赛程概述；环法路线、赛段数量和总里程每年会变化。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "268–270",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/tour-de-france/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 6.4344
+      },
+      {
+        "start": 6.6044,
+        "end": 16.4452
+      },
+      {
+        "start": 16.8052,
+        "end": 22.6985
+      },
+      {
+        "start": 22.8686,
+        "end": 27.2991
+      },
+      {
+        "start": 27.4691,
+        "end": 35.8354
+      },
+      {
+        "start": 36.0054,
+        "end": 43.7912
+      },
+      {
+        "start": 44.1512,
+        "end": 52.0183
+      },
+      {
+        "start": 52.1883,
+        "end": 59.4053
+      }
+    ]
+  }
+}

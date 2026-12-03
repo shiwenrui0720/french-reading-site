@@ -1,0 +1,255 @@
+{
+  "id": "securite-sociale",
+  "title": "Sécurité sociale",
+  "chineseTitle": "社会保障机构",
+  "level": "B1",
+  "topic": "work",
+  "summary": "法国社会保障制度如何筹集资金，又为何长期面临财政压力？",
+  "groups": [
+    [
+      "Cette institution publique est à la base du système de protection sociale en France.",
+      "Fondée en 1945, ses prestations couvrent les aides financières aux familles (allocations familiales), les cas de maladie ou d'accident et les retraites.",
+      "La sécurité sociale est financée par les cotisations obligatoires de tous ses adhérents, c'est-à-dire les employés et les employeurs, ainsi que par l’État."
+    ],
+    [
+      "La « sécu » coûte cher, elle est en déficit permanent.",
+      "Les Français n'hésitent pas à aller chez le médecin, ils consomment une grande quantité de médicaments et ils comptent sur ce système pour se faire rembourser ces dépenses.",
+      "Le nombre élevé de chômeurs dans le pays a également un impact considérable sur les ressources de l'institution.",
+      "Enfin, le nombre de retraités augmente d'année en année, alors que celui des salariés cotisants diminue."
+    ],
+    [
+      "Chaque salarié en France contribue, avec environ 20% de son salaire, à financer les caisses de la sécurité sociale, ainsi que pour celles de l’assurance-chômage.",
+      "Avec les impôts et les différentes taxes qui lui prennent encore 10 à 20% de ses revenus, c'est plus d’un tiers de son salaire qu’un employé verse chaque mois à l’État."
+    ]
+  ],
+  "sentenceTranslations": [
+    "这一公共机构是**法国社会保障体系的基础**。",
+    "它成立于1945年，提供的福利涵盖家庭经济补助（家庭津贴）、疾病或事故相关保障，以及退休金。",
+    "社会保障**由所有参保成员——即雇员和雇主——缴纳的强制性费用，以及国家资金共同支持**。",
+    "“sécurité sociale”的口语简称“sécu”开支庞大，**长期处于赤字状态**。",
+    "法国人看病时通常不会犹豫，他们使用大量药品，并**依靠这一制度**报销相关费用。",
+    "该国较高的失业人数也对这一机构的资金来源产生了重大影响。",
+    "此外，退休人员数量**逐年增加**，而缴纳社会保险的在职员工数量却在减少。",
+    "法国每位雇员大约要拿出工资的20%，用于资助社会保障基金和失业保险基金。",
+    "再加上所得税和其他税费还会从收入中扣除10%至20%，一名雇员每月缴给国家的金额超过其工资的三分之一。"
+  ],
+  "highlights": [
+    "à la base du système de protection sociale",
+    "est financée par",
+    "en déficit permanent",
+    "comptent sur ce système",
+    "augmente d'année en année"
+  ],
+  "vocabulary": [
+    {
+      "fr": "prestation",
+      "pos": "n.f.",
+      "definition": "un service ou une aide fournie",
+      "zh": "福利；补助"
+    },
+    {
+      "fr": "retraite",
+      "pos": "n.f.",
+      "definition": "la cessation de l’activité professionnelle",
+      "zh": "退休；退休金"
+    },
+    {
+      "fr": "cotisation",
+      "pos": "n.f.",
+      "definition": "une contribution financière versée à un organisme",
+      "zh": "缴费；保险费"
+    },
+    {
+      "fr": "adhérent, e",
+      "pos": "n.",
+      "definition": "un membre d’une organisation",
+      "zh": "成员；参保人"
+    },
+    {
+      "fr": "rembourser",
+      "pos": "v.t.",
+      "definition": "rendre une somme d’argent",
+      "zh": "报销；偿还"
+    },
+    {
+      "fr": "élevé, e",
+      "pos": "adj.",
+      "definition": "important, d’un niveau haut",
+      "zh": "高的；数量大的"
+    },
+    {
+      "fr": "impôt",
+      "pos": "n.m.",
+      "definition": "une taxe prélevée sur les revenus ou les biens",
+      "zh": "税"
+    },
+    {
+      "fr": "revenus",
+      "pos": "n.m.pl.",
+      "definition": "le salaire, la rémunération, les gains",
+      "zh": "收入"
+    },
+    {
+      "fr": "verser",
+      "pos": "v.t.",
+      "definition": "payer ou transférer une somme d’argent",
+      "zh": "缴纳；支付"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être à la base de",
+      "zh": "构成……的基础",
+      "example": "La solidarité est à la base du système."
+    },
+    {
+      "fr": "être financé par",
+      "zh": "由……提供资金",
+      "example": "Le système est financé par les cotisations."
+    },
+    {
+      "fr": "compter sur",
+      "zh": "依靠；指望",
+      "example": "Les familles comptent sur cette aide."
+    },
+    {
+      "fr": "se faire rembourser",
+      "zh": "获得报销",
+      "example": "Il se fait rembourser ses frais médicaux."
+    },
+    {
+      "fr": "avoir un impact sur",
+      "zh": "对……产生影响",
+      "example": "Le chômage a un impact sur les ressources."
+    },
+    {
+      "fr": "contribuer à + infinitif",
+      "zh": "为……作贡献",
+      "example": "Chaque salarié contribue à financer le système."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "过去分词作形容词：fondée en 1945",
+      "detail": "fondée 与 institution 阴性单数一致，表示“成立于1945年的”。",
+      "examples": [
+        {
+          "fr": "Cette institution, fondée en 1945, organise la protection sociale.",
+          "zh": "这一成立于1945年的机构组织社会保障。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态：être financé par",
+      "detail": "être financée par les cotisations 表示资金来源，突出制度如何被筹资。",
+      "examples": [
+        {
+          "fr": "La sécurité sociale est financée par les cotisations.",
+          "zh": "社会保障由缴费提供资金。"
+        }
+      ]
+    },
+    {
+      "title": "比较结构 alors que",
+      "detail": "alors que 引出对比：退休人员增加，而缴费员工减少。",
+      "examples": [
+        {
+          "fr": "Le nombre de retraités augmente, alors que celui des salariés diminue.",
+          "zh": "退休人员数量增加，而在职缴费员工数量减少。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La Sécurité sociale : une institution de solidarité",
+      "fr": "La Sécurité sociale française est créée en 1945 dans le contexte de la reconstruction après la Seconde Guerre mondiale. Elle repose sur une idée de solidarité : les personnes qui travaillent contribuent au financement de protections dont elles-mêmes ou d’autres personnes peuvent avoir besoin. Le système couvre plusieurs risques de la vie, notamment la maladie, la famille, les accidents du travail et la vieillesse.",
+      "zh": "法国社会保障制度于1945年在二战后的重建背景下建立。它建立在团结互助的理念之上：劳动者为社会保障提供资金，而这些保障可能由自己或其他人使用。制度覆盖人生中的多种风险，尤其包括疾病、家庭、工伤和老年生活。",
+      "zhSentences": [
+        "法国社会保障制度于1945年在二战后的重建背景下建立。",
+        "它建立在团结互助的理念之上：劳动者为社会保障提供资金，而这些保障可能由自己或其他人使用。",
+        "制度覆盖人生中的多种风险，尤其包括疾病、家庭、工伤和老年生活。"
+      ]
+    },
+    {
+      "title": "Les cotisations et le financement",
+      "fr": "Le financement de la protection sociale repose sur plusieurs ressources, dont les cotisations liées au travail et les impôts. Les règles changent selon les branches et les périodes. Les débats portent souvent sur le niveau des dépenses, les recettes disponibles et la manière de répartir les contributions. Il faut donc distinguer le principe de solidarité et les choix budgétaires qui permettent de le mettre en œuvre.",
+      "zh": "社会保障的资金来源包括与劳动相关的缴费和税收等。不同分支和时期的筹资规则并不完全相同。相关争论通常围绕支出水平、可用收入以及缴费如何分担展开。因此，需要区分团结互助的原则，以及落实这一原则时所作出的预算选择。",
+      "zhSentences": [
+        "社会保障的资金来源包括与劳动相关的缴费和税收等。",
+        "不同分支和时期的筹资规则并不完全相同。",
+        "相关争论通常围绕支出水平、可用收入以及缴费如何分担展开。",
+        "因此，需要区分团结互助的原则，以及落实这一原则时所作出的预算选择。"
+      ]
+    },
+    {
+      "title": "La carte Vitale et les démarches de santé",
+      "fr": "La carte Vitale facilite les démarches de remboursement des soins en France. Elle permet de transmettre certaines informations administratives aux organismes d’assurance maladie. Elle ne signifie pas que tous les soins sont gratuits : selon la situation, une partie des dépenses peut rester à la charge du patient ou être couverte par une complémentaire santé. Le système combine donc assurance obligatoire et protections complémentaires.",
+      "zh": "Vitale卡使法国的医疗费用报销手续更加便利。它可以向医疗保险机构传递部分行政信息。但这并不意味着所有医疗服务都免费：根据具体情况，部分费用仍可能由患者承担，或由补充医疗保险支付。因此，这一体系结合了强制性医疗保险和补充保障。",
+      "zhSentences": [
+        "Vitale卡使法国的医疗费用报销手续更加便利。",
+        "它可以向医疗保险机构传递部分行政信息。",
+        "但这并不意味着所有医疗服务都免费：根据具体情况，部分费用仍可能由患者承担，或由补充医疗保险支付。",
+        "因此，这一体系结合了强制性医疗保险和补充保障。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "À quoi sert la sécurité sociale ?",
+    "Depuis quelle année existe-t-elle ?",
+    "Quelles prestations sont couvertes par le système ?",
+    "Comment la sécurité sociale est-elle financée ?",
+    "Pourquoi le système connaît-il un déficit ?",
+    "Quelle part du salaire contribue au financement selon le texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了1945年法国统一社会保障制度的建立、医疗费用先支付后报销的原则，以及失业保险制度的背景。原文中的具体报销比例和财政数字属于出版时资料，不应直接当作当前数据使用。",
+    "数据说明：原文关于工资扣缴比例、赤字和失业人数的数字属于出版时资料，适合用于理解文章论证，不应作为2026年的现状数据。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "167–169",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/securite-sociale/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 5.1108
+      },
+      {
+        "start": 5.2809,
+        "end": 14.0767
+      },
+      {
+        "start": 14.2468,
+        "end": 22.7756
+      },
+      {
+        "start": 23.1356,
+        "end": 26.2194
+      },
+      {
+        "start": 26.3894,
+        "end": 34.837
+      },
+      {
+        "start": 35.007,
+        "end": 41.0281
+      },
+      {
+        "start": 41.1981,
+        "end": 46.8244
+      },
+      {
+        "start": 47.1844,
+        "end": 56.0035
+      },
+      {
+        "start": 56.1736,
+        "end": 65.2597
+      }
+    ]
+  }
+}

@@ -28,13 +28,13 @@
       "id": "culture",
       "fr": "Langue, médias, culture",
       "zh": "语言、媒体、文化",
-      "total": 15
+      "total": 16
     },
     {
       "id": "daily",
       "fr": "Vie quotidienne",
       "zh": "日常生活",
-      "total": 14
+      "total": 13
     }
   ],
   "articleOrder": [
@@ -76,6 +76,47 @@
     "marianne",
     "marseillaise",
     "napoleon",
-    "republique"
+    "republique",
+    "2cv",
+    "cocotte-minute",
+    "grandes-ecoles",
+    "laguiole",
+    "sorbonne",
+    "metro-boulot-dodo",
+    "michelin",
+    "pole-emploi",
+    "securite-sociale",
+    "tgv",
+    "tour-eiffel",
+    "vuitton",
+    "amelie-poulain",
+    "roland-barthes",
+    "canard-enchaine",
+    "simone-de-beauvoir",
+    "jacques-derrida",
+    "dictee",
+    "festival-cannes",
+    "guignols",
+    "victor-hugo",
+    "impressionnistes",
+    "le-monde",
+    "petit-prince",
+    "prix-goncourt",
+    "sempe",
+    "tintin",
+    "boris-vian",
+    "accordeon",
+    "baguette-beret",
+    "bricolage",
+    "carotte",
+    "chiens-chats",
+    "concierge",
+    "galanterie",
+    "petanque",
+    "rentree",
+    "salutations",
+    "tierce-loto",
+    "tour-de-france",
+    "vacances"
   ]
 }

@@ -1,0 +1,249 @@
+{
+  "id": "laguiole",
+  "title": "Laguiole",
+  "chineseTitle": "拉吉约勒刀",
+  "level": "B1",
+  "topic": "work",
+  "summary": "一把来自法国乡村的小刀，如何成为地方身份与工艺传统的象征？",
+  "groups": [
+    [
+      "Avec le fromage de Roquefort, le viaduc de Millau et le parc national des Cévennes, le couteau Laguiole compte parmi les trésors de l'Aveyron, l’un des huit départements de la région Midi-Pyrénées.",
+      "Ce couteau légendaire orné d’une abeille doit sa réputation mondiale à la silhouette effilée de son manche et à sa lame de style mauresque."
+    ],
+    [
+      "Originaire du village de Laguiole, le couteau est apparu vers 1820, les bergers s’en servaient pour couper le pain, ouvrir des bouteilles avec le tire-bouchon ou trouer le cuir avec le poinçon.",
+      "Le couteau s'est vite répandu dans la France entière : en pliant la lame à la fin du repas, le chef de famille donnait le signal que tout le monde pouvait quitter la table."
+    ],
+    [
+      "Le manche peut être en bois précieux, en corne ou en ivoire, et les plus chers ont une lame en damas, qui lui donne des motifs naturels et mystérieux.",
+      "Certains modèles de collection peuvent coûter plusieurs milliers d'euros."
+    ],
+    [
+      "L'appellation Laguiole (prononcer layole) n'est pas une marque déposée pour les couteaux, ce nom peut donc être utilisé par tout fabricant, en France ou ailleurs.",
+      "Aujourd’hui, la majorité des couteaux Laguiole ne viennent pas de l'Aveyron, ils sont fabriqués à Thiers (Puy-de-Dôme).",
+      "On trouve aussi partout dans les supermarchés des modèles moins chers fabriqués en Chine, au Pakistan ou en Corée du Sud."
+    ]
+  ],
+  "sentenceTranslations": [
+    "与罗克福尔奶酪、米约高架桥和塞文山脉国家公园一样，Laguiole刀也**是阿韦龙省的珍宝之一**；阿韦龙省是南部比利牛斯大区的八个省之一。",
+    "这把装饰着蜜蜂图案的传奇小刀，凭借细长的刀柄轮廓和摩尔风格的刀刃**而享誉世界**。",
+    "这种刀源自Laguiole村，**大约在1820年出现**。**牧羊人用它**切面包、用开瓶器开瓶，或用锥子在皮革上打孔。",
+    "这种刀**很快传遍法国**：一顿饭结束时，家长把刀刃折叠起来，就表示大家可以离席了。",
+    "刀柄可以用珍贵木材、兽角或象牙制作；最昂贵的款式使用大马士革钢刀刃，呈现自然而神秘的纹路。",
+    "一些收藏款式的**价格可达数千欧元**。",
+    "Laguiole这一名称（读作 layole）并不是刀具领域的注册商标，因此法国或其他国家的任何生产商都可以使用这个名称。",
+    "如今，大多数标注Laguiole的刀并非产自阿韦龙省，而是在多姆山省的蒂耶尔生产。",
+    "在超市里也能买到来自中国、巴基斯坦或韩国的廉价款式。"
+  ],
+  "highlights": [
+    "compte parmi les trésors de l'Aveyron",
+    "doit sa réputation mondiale à",
+    "est apparu vers 1820",
+    "les bergers s’en servaient",
+    "s'est vite répandu",
+    "peuvent coûter plusieurs milliers d'euros"
+  ],
+  "vocabulary": [
+    {
+      "fr": "abeille",
+      "pos": "n.f.",
+      "definition": "un insecte qui produit du miel",
+      "zh": "蜜蜂"
+    },
+    {
+      "fr": "effilé, e",
+      "pos": "adj.",
+      "definition": "long et fin",
+      "zh": "细长的"
+    },
+    {
+      "fr": "manche",
+      "pos": "n.m.",
+      "definition": "la partie que l’on tient en main",
+      "zh": "刀柄；把手"
+    },
+    {
+      "fr": "lame",
+      "pos": "n.f.",
+      "definition": "la partie métallique qui coupe",
+      "zh": "刀刃"
+    },
+    {
+      "fr": "berger",
+      "pos": "n.m.",
+      "definition": "une personne qui garde les moutons",
+      "zh": "牧羊人"
+    },
+    {
+      "fr": "cuir",
+      "pos": "n.m.",
+      "definition": "la peau d’un animal préparée pour être utilisée",
+      "zh": "皮革"
+    },
+    {
+      "fr": "damas",
+      "pos": "n.m.",
+      "definition": "un acier travaillé présentant des motifs",
+      "zh": "大马士革钢"
+    },
+    {
+      "fr": "poinçon",
+      "pos": "n.m.",
+      "definition": "un outil pointu servant à percer",
+      "zh": "锥子"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "compter parmi",
+      "zh": "属于……之列",
+      "example": "Ce monument compte parmi les symboles de la ville."
+    },
+    {
+      "fr": "devoir sa réputation à",
+      "zh": "因……而享有声誉",
+      "example": "La région doit sa réputation à ses produits."
+    },
+    {
+      "fr": "être originaire de",
+      "zh": "起源于；来自",
+      "example": "Ce fromage est originaire du sud de la France."
+    },
+    {
+      "fr": "se servir de",
+      "zh": "使用",
+      "example": "Les bergers se servaient de ce couteau."
+    },
+    {
+      "fr": "se répandre dans",
+      "zh": "传播到；遍布",
+      "example": "Cette tradition s’est répandue dans le pays."
+    },
+    {
+      "fr": "donner le signal",
+      "zh": "发出信号",
+      "example": "Il donne le signal du départ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "qui 引导关系从句，补充说明前面的名词，如 une lame en damas, qui lui donne des motifs…。",
+      "examples": [
+        {
+          "fr": "Une lame en damas, qui lui donne des motifs naturels.",
+          "zh": "大马士革钢刀刃使它呈现自然纹路。"
+        }
+      ]
+    },
+    {
+      "title": "代词 en：来源与数量",
+      "detail": "ne viennent pas de l’Aveyron 中的 de l’Aveyron 表示来源；在上下文中，en 可替代由 de 引出的内容。",
+      "examples": [
+        {
+          "fr": "La majorité des couteaux n’en viennent pas.",
+          "zh": "大多数刀并非产自那里。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态：être fabriqué",
+      "detail": "sont fabriqués à Thiers 表示“在蒂耶尔制造”，强调生产地点而非生产者。",
+      "examples": [
+        {
+          "fr": "Ces couteaux sont fabriqués à Thiers.",
+          "zh": "这些刀具在蒂耶尔制造。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Laguiole : un objet et un territoire",
+      "fr": "Le nom Laguiole désigne à la fois un village de l’Aveyron et un type de couteau. L’objet est devenu un symbole local, associé aux paysages, à l’élevage et aux savoir-faire artisanaux. Dans de nombreuses régions, les produits emblématiques servent à raconter une histoire collective : ils donnent une forme visible à l’identité d’un territoire.",
+      "zh": "Laguiole既是阿韦龙省一个村庄的名称，也是某种刀具的名称。这件物品逐渐成为地方象征，与当地景观、畜牧业和手工技艺联系在一起。在许多地区，具有代表性的产品都被用来讲述共同历史：它们让地方身份变得可见。",
+      "zhSentences": [
+        "Laguiole既是阿韦龙省一个村庄的名称，也是某种刀具的名称。",
+        "这件物品逐渐成为地方象征，与当地景观、畜牧业和手工技艺联系在一起。",
+        "在许多地区，具有代表性的产品都被用来讲述共同历史：它们让地方身份变得可见。"
+      ]
+    },
+    {
+      "title": "Le couteau dans la vie rurale",
+      "fr": "Avant de devenir un objet de collection, le couteau était un outil quotidien. Il accompagnait les bergers, les paysans et les voyageurs. Un même objet pouvait servir à préparer un repas, réparer un équipement ou ouvrir une bouteille. Sa valeur venait donc de son utilité, mais aussi de sa solidité et de la confiance qu’on lui accordait.",
+      "zh": "在成为收藏品之前，小刀首先是一种日常工具。它陪伴牧羊人、农民和旅行者。同一把刀可以用来准备食物、修理装备或打开瓶子。因此，它的价值不仅来自实用性，也来自耐用性以及人们对它的信任。",
+      "zhSentences": [
+        "在成为收藏品之前，小刀首先是一种日常工具。",
+        "它陪伴牧羊人、农民和旅行者。",
+        "同一把刀可以用来准备食物、修理装备或打开瓶子。",
+        "因此，它的价值不仅来自实用性，也来自耐用性以及人们对它的信任。"
+      ]
+    },
+    {
+      "title": "Le nom d’un produit et son origine",
+      "fr": "Un nom géographique peut devenir une marque de qualité, mais son usage commercial dépend du droit. Lorsque le nom d’un lieu n’est pas protégé comme indication géographique ou marque, plusieurs fabricants peuvent l’utiliser. Le consommateur doit alors regarder l’origine réelle du produit, les matériaux et les conditions de fabrication, plutôt que de se fier uniquement au nom.",
+      "zh": "一个地名可能成为品质标志，但它的商业使用取决于法律。如果某个地名没有作为地理标志或商标受到保护，不同生产商就可能使用它。消费者因此需要关注产品的真实产地、材料和制造条件，而不能只凭名称判断。",
+      "zhSentences": [
+        "一个地名可能成为品质标志，但它的商业使用取决于法律。",
+        "如果某个地名没有作为地理标志或商标受到保护，不同生产商就可能使用它。",
+        "消费者因此需要关注产品的真实产地、材料和制造条件，而不能只凭名称判断。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Dans quelle région française se trouve Laguiole ?",
+    "À quoi servait le couteau pour les bergers ?",
+    "Que signifiait le geste de plier la lame à la fin du repas ?",
+    "Quels matériaux peuvent être utilisés pour fabriquer le manche ?",
+    "Pourquoi le nom Laguiole peut-il être utilisé par différents fabricants ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了Roquefort、米约高架桥、塞文山脉国家公园、Laguiole村、阿韦龙省、摩尔风格和大马士革钢。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "151–153",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/laguiole/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 10.9623
+      },
+      {
+        "start": 11.1323,
+        "end": 18.593
+      },
+      {
+        "start": 18.953,
+        "end": 29.978
+      },
+      {
+        "start": 30.148,
+        "end": 39.0484
+      },
+      {
+        "start": 39.4084,
+        "end": 47.5193
+      },
+      {
+        "start": 47.6893,
+        "end": 51.7367
+      },
+      {
+        "start": 52.0967,
+        "end": 59.9173
+      },
+      {
+        "start": 60.0873,
+        "end": 66.0039
+      },
+      {
+        "start": 66.174,
+        "end": 72.822
+      }
+    ]
+  }
+}

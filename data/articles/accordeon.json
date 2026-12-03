@@ -1,0 +1,240 @@
+{
+  "id": "accordeon",
+  "title": "Accordéon",
+  "chineseTitle": "手风琴",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "手风琴如何从巴黎大众娱乐的声音，转变为法国音乐传统中的多元乐器？",
+  "groups": [
+    [
+      "C'est l'instrument qui met la France en musique, il accompagne les images du Paris des touristes, des rues de Montmartre, des quartiers pittoresques ; il donne une touche de romance et de sentiment aux films qui désirent retrouver la trace d’une France traditionnelle, pittoresque."
+    ],
+    [
+      "L'accordéon a eu son heure de gloire dans les années trente et quarante : au cœur de la musique populaire du moment, il évoque le style « bal-musette », les fêtes en famille, les cabarets dansants, les guinguettes du bord de la Marne, comme celle de La Grenouillère, où Renoir et Monet venaient chercher l'inspiration."
+    ],
+    [
+      "Ignoré ou méprisé par les jeunes générations, on entendait l'accordéon dans les bals du 14 Juillet ou à l’occasion d’un mariage, lorsqu'un oncle amateur sortait l'instrument de sa boîte.",
+      "Le souffle généreux et coloré de l'instrument poussait alors sa chanson nostalgique, le temps d’une soirée."
+    ],
+    [
+      "Mais si le bal-musette est aujourd’hui démodé, l'accordéon n’a pas terminé sa carrière.",
+      "Il revient pour s’insérer dans des orchestres de musiques traditionnelles, chez des artistes de la chanson française ou encore dans des groupes de musique contemporaine et de jazz.",
+      "Populaire, classique ou d'avant-garde, l'accordéon étonne toujours."
+    ]
+  ],
+  "sentenceTranslations": [
+    "手风琴是**让法国充满音乐**的一种乐器。它伴随着游客眼中的巴黎形象、蒙马特街道和富有特色的街区；它也为那些试图重现传统法国风情的电影**增添浪漫**与情感。",
+    "手风琴在20世纪30至40年代**迎来了黄金时期**：它是当时**大众音乐的核心**，让人联想到“bal-musette”乡村舞会、家庭聚会、舞厅，以及马恩河畔的露天咖啡馆，例如拉格勒努耶尔。雷诺阿和莫奈曾到那里**寻找灵感**。",
+    "年轻一代可能忽视甚至轻视手风琴，但在7月14日的舞会或婚礼上，人们仍会听到它的声音，那时一位喜欢音乐的叔叔会从盒子里拿出乐器。",
+    "手风琴充满气息、色彩丰富的声音，会在那个夜晚奏出怀旧的旋律。",
+    "尽管乡村舞会如今已经过时，手风琴的**音乐生涯却没有结束**。",
+    "它**重新进入**传统音乐乐团、法国歌曲艺术家的作品，以及当代音乐和爵士乐团体。",
+    "无论是大众音乐、古典音乐还是先锋音乐，手风琴**始终令人惊喜**。"
+  ],
+  "highlights": [
+    "met la France en musique",
+    "donne une touche de romance",
+    "a eu son heure de gloire",
+    "au cœur de la musique populaire",
+    "venaient chercher l'inspiration",
+    "n’a pas terminé sa carrière",
+    "s’insérer dans",
+    "étonne toujours"
+  ],
+  "vocabulary": [
+    {
+      "fr": "pittoresque",
+      "pos": "adj.",
+      "definition": "charmant, typique, qui ressemble à une carte postale",
+      "zh": "富有特色的；别致的"
+    },
+    {
+      "fr": "heure de gloire",
+      "pos": "n.f.",
+      "definition": "une période de grand succès",
+      "zh": "辉煌时期"
+    },
+    {
+      "fr": "bal-musette",
+      "pos": "n.m.",
+      "definition": "un bal populaire accompagné d’accordéon",
+      "zh": "手风琴伴奏的乡村舞会"
+    },
+    {
+      "fr": "guinguette",
+      "pos": "n.f.",
+      "definition": "un café-restaurant populaire où l’on peut danser",
+      "zh": "露天咖啡馆；乡村小酒馆"
+    },
+    {
+      "fr": "méprisé, e",
+      "pos": "adj.",
+      "definition": "dédaigné, peu aimé",
+      "zh": "受到轻视的"
+    },
+    {
+      "fr": "souffle",
+      "pos": "n.m.",
+      "definition": "un mouvement d’air, la respiration",
+      "zh": "气息；气流"
+    },
+    {
+      "fr": "nostalgique",
+      "pos": "adj.",
+      "definition": "qui évoque le passé avec mélancolie",
+      "zh": "怀旧的"
+    },
+    {
+      "fr": "démodé, e",
+      "pos": "adj.",
+      "definition": "qui n’est plus à la mode",
+      "zh": "过时的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "avoir son heure de gloire",
+      "zh": "迎来辉煌时期",
+      "example": "L’accordéon a eu son heure de gloire dans les années trente."
+    },
+    {
+      "fr": "au cœur de",
+      "zh": "处于……的核心",
+      "example": "Cet instrument est au cœur de la musique populaire."
+    },
+    {
+      "fr": "venir chercher l’inspiration",
+      "zh": "前来寻找灵感",
+      "example": "Les artistes viennent chercher l’inspiration au bord de la rivière."
+    },
+    {
+      "fr": "à l’occasion de",
+      "zh": "值……之际",
+      "example": "On entend l’accordéon à l’occasion d’un mariage."
+    },
+    {
+      "fr": "sortir quelque chose de sa boîte",
+      "zh": "从盒子里拿出某物",
+      "example": "Il sort son instrument de sa boîte."
+    },
+    {
+      "fr": "s’insérer dans",
+      "zh": "融入；进入",
+      "example": "L’accordéon s’insère dans des groupes de jazz."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 où",
+      "detail": "les guinguettes… où Renoir et Monet venaient… 中，où 表示地点，说明艺术家前往何处寻找灵感。",
+      "examples": [
+        {
+          "fr": "Une guinguette où les artistes venaient chercher l’inspiration.",
+          "zh": "艺术家曾到那里寻找灵感的小酒馆。"
+        }
+      ]
+    },
+    {
+      "title": "过去未完成时：习惯与背景",
+      "detail": "avait son heure de gloire、on entendait、sortait 描写过去一段时期内反复发生的情况。",
+      "examples": [
+        {
+          "fr": "On entendait l’accordéon dans les bals.",
+          "zh": "人们过去常在舞会上听到手风琴。"
+        }
+      ]
+    },
+    {
+      "title": "si + présent：让步或条件",
+      "detail": "si le bal-musette est aujourd’hui démodé… 这里先承认一个事实，再引出相反结果。",
+      "examples": [
+        {
+          "fr": "Si cette tradition est démodée, elle n’a pas disparu.",
+          "zh": "尽管这一传统过时了，它并没有消失。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le bal-musette",
+      "fr": "Le bal-musette est une forme de bal populaire associée à l’accordéon et aux danses à deux. Il se développe dans les cafés et les lieux de divertissement, notamment à Paris et dans sa région. On y danse, on écoute de la musique et on se retrouve entre amis. Cette pratique appartient à une histoire des loisirs populaires.",
+      "zh": "bal-musette是一种与手风琴和双人舞联系在一起的大众舞会。它在咖啡馆和娱乐场所发展起来，尤其流行于巴黎及其周边地区。人们在那里跳舞、听音乐，并与朋友相聚。这种活动属于大众休闲文化的历史。",
+      "zhSentences": [
+        "bal-musette是一种与手风琴和双人舞联系在一起的大众舞会。",
+        "它在咖啡馆和娱乐场所发展起来，尤其流行于巴黎及其周边地区。",
+        "人们在那里跳舞、听音乐，并与朋友相聚。",
+        "这种活动属于大众休闲文化的历史。"
+      ]
+    },
+    {
+      "title": "L’accordéon dans les musiques actuelles",
+      "fr": "L’accordéon n’est pas réservé à la musique traditionnelle. On l’entend dans la chanson, le jazz, les musiques du monde et parfois dans la musique expérimentale. Son timbre peut être joyeux, nostalgique ou mélancolique. Les musiciens l’utilisent donc pour créer des atmosphères très différentes.",
+      "zh": "手风琴并不只属于传统音乐。它也出现在流行歌曲、爵士乐、世界音乐，有时还出现在实验音乐中。它的音色可以欢快、怀旧，也可以忧伤。因此，音乐家会用它营造不同的氛围。",
+      "zhSentences": [
+        "手风琴并不只属于传统音乐。",
+        "它也出现在流行歌曲、爵士乐、世界音乐，有时还出现在实验音乐中。",
+        "它的音色可以欢快、怀旧，也可以忧伤。",
+        "因此，音乐家会用它营造不同的氛围。"
+      ]
+    },
+    {
+      "title": "La guinguette comme lieu social",
+      "fr": "Une guinguette est plus qu’un restaurant ou un café : c’est un lieu où les gens se rencontrent, dansent et passent du temps ensemble. Certaines guinguettes sont installées au bord de l’eau, loin du centre-ville. Elles représentent une manière populaire de profiter du dimanche et des beaux jours.",
+      "zh": "露天小酒馆不只是餐厅或咖啡馆，也是人们相聚、跳舞和共度时光的地方。一些小酒馆位于水边，远离市中心。它们代表了一种大众化的休闲方式，让人们享受周日和晴朗的日子。",
+      "zhSentences": [
+        "露天小酒馆不只是餐厅或咖啡馆，也是人们相聚、跳舞和共度时光的地方。",
+        "一些小酒馆位于水边，远离市中心。",
+        "它们代表了一种大众化的休闲方式，让人们享受周日和晴朗的日子。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quel rôle l’accordéon joue-t-il dans l’image traditionnelle de la France ?",
+    "À quelle époque a-t-il connu son heure de gloire ?",
+    "À quels lieux et événements est-il associé ?",
+    "Pourquoi les jeunes générations l’ont-elles parfois méprisé ?",
+    "Dans quels styles musicaux l’accordéon revient-il aujourd’hui ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了20世纪30年代的bal-musette、马恩河、La Grenouillère，以及雷诺阿和莫奈的相关画作。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "235–237",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/accordeon/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 15.6063
+      },
+      {
+        "start": 15.9663,
+        "end": 32.0764
+      },
+      {
+        "start": 32.4364,
+        "end": 43.0783
+      },
+      {
+        "start": 43.2483,
+        "end": 49.5596
+      },
+      {
+        "start": 49.9196,
+        "end": 54.6172
+      },
+      {
+        "start": 54.7872,
+        "end": 64.1868
+      },
+      {
+        "start": 64.3568,
+        "end": 69.124
+      }
+    ]
+  }
+}

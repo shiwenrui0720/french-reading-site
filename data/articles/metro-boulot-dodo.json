@@ -1,0 +1,228 @@
+{
+  "id": "metro-boulot-dodo",
+  "title": "Métro, boulot, dodo",
+  "chineseTitle": "地铁、工作、睡觉",
+  "level": "A2",
+  "topic": "work",
+  "summary": "三个押韵的词概括了单调重复的日常生活，也表达了对摆脱束缚的呼吁。",
+  "groups": [
+    [
+      "Il existe une chose que la langue française qualifie parce qu'elle reflète l'ennui d’une existence sans saveur et sans couleur : c’est la routine quotidienne dominée par la répétition et la platitude."
+    ],
+    [
+      "Quoi de plus triste en effet que de se lever chaque matin pour prendre les transports en commun avec des milliers d’autres somnambules, effectuer sa journée au travail comme un automate tout programmé, puis finalement rentrer le soir à la maison pour y dormir et reprendre des forces avant d'affronter le lendemain une nouvelle journée en tout point identique ?"
+    ],
+    [
+      "« Métro, boulot, dodo », avec cette assonance qui exprime bien son caractère mécanique et monotone, est une locution inventée par un peuple conscient que l'existence peut facilement basculer dans la servitude si l’on ne reste pas vigilant."
+    ],
+    [
+      "Cette expression, aussi chère aux Français que l’idée de liberté, est un appel universel aux humains qui résume en trois mots simples une menace permanente sur nos vies.",
+      "C’est une expression qui nous invite, face à l’asservissement au quotidien, à retrouver le contrôle de nos existences."
+    ]
+  ],
+  "sentenceTranslations": [
+    "法语中有一个表达，用来描述一种**乏味、缺少色彩**的生活：由重复和平庸支配的**日常惯例**。",
+    "还有什么比这样的生活更令人难过呢？每天早晨起床，和成千上万像梦游者一样的人一起**乘坐公共交通**；**像一台预先编好程序的自动机器一样**完成工作；晚上回家睡觉、**恢复体力**，然后迎接第二天**一模一样**的生活。",
+    "“地铁、工作、睡觉”这一短语通过押韵表达出机械而单调的特征。它由一个意识到生活很容易在不知不觉间**滑向奴役状态**的民族创造出来。",
+    "这一表达对法国人而言如同自由观念一样珍贵。它用三个简单的词向所有人发出普遍呼吁，概括了我们生活中始终存在的一种威胁。",
+    "面对日常生活中的束缚，这个表达提醒我们重新掌握自己生活的控制权。"
+  ],
+  "highlights": [
+    "routine quotidienne",
+    "sans saveur et sans couleur",
+    "prendre les transports en commun",
+    "comme un automate",
+    "reprendre des forces",
+    "en tout point identique",
+    "basculer dans la servitude"
+  ],
+  "vocabulary": [
+    {
+      "fr": "routine",
+      "pos": "n.f.",
+      "definition": "une habitude répétée chaque jour",
+      "zh": "日常惯例"
+    },
+    {
+      "fr": "platitude",
+      "pos": "n.f.",
+      "definition": "le caractère banal, sans relief",
+      "zh": "平庸；单调"
+    },
+    {
+      "fr": "somnambule",
+      "pos": "n.",
+      "definition": "une personne qui marche pendant son sommeil",
+      "zh": "梦游者"
+    },
+    {
+      "fr": "automate",
+      "pos": "n.m.",
+      "definition": "une machine qui exécute des mouvements programmés",
+      "zh": "自动机器"
+    },
+    {
+      "fr": "assonance",
+      "pos": "n.f.",
+      "definition": "la répétition d’un même son vocalique",
+      "zh": "谐音；元音重复"
+    },
+    {
+      "fr": "servitude",
+      "pos": "n.f.",
+      "definition": "la soumission, l’esclavage",
+      "zh": "奴役；束缚"
+    },
+    {
+      "fr": "vigilant, e",
+      "pos": "adj.",
+      "definition": "attentif, éveillé, alerte",
+      "zh": "警惕的"
+    },
+    {
+      "fr": "asservissement",
+      "pos": "n.m.",
+      "definition": "l’état de dépendance ou de soumission",
+      "zh": "受支配；奴役状态"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être dominé par",
+      "zh": "由……支配",
+      "example": "La vie quotidienne est dominée par la répétition."
+    },
+    {
+      "fr": "prendre les transports en commun",
+      "zh": "乘坐公共交通",
+      "example": "Je prends les transports en commun chaque matin."
+    },
+    {
+      "fr": "reprendre des forces",
+      "zh": "恢复体力",
+      "example": "Il se repose pour reprendre des forces."
+    },
+    {
+      "fr": "en tout point identique",
+      "zh": "在各方面都一样",
+      "example": "Les deux journées sont en tout point identiques."
+    },
+    {
+      "fr": "basculer dans",
+      "zh": "滑向；转入",
+      "example": "La situation peut basculer dans la violence."
+    },
+    {
+      "fr": "retrouver le contrôle de",
+      "zh": "重新掌握……的控制权",
+      "example": "Elle veut retrouver le contrôle de sa vie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "泛指结构：Quoi de plus… que… ?",
+      "detail": "用于提出带有强调意味的反问，意思是“还有什么比……更……？”",
+      "examples": [
+        {
+          "fr": "Quoi de plus triste que cette routine ?",
+          "zh": "还有什么比这种日常惯例更令人难过？"
+        }
+      ]
+    },
+    {
+      "title": "comme + 名词：比喻",
+      "detail": "comme un automate 用来把人比作自动机器，突出动作机械、缺少自主性。",
+      "examples": [
+        {
+          "fr": "Il travaille comme un automate.",
+          "zh": "他像自动机器一样工作。"
+        }
+      ]
+    },
+    {
+      "title": "关系代词 qui",
+      "detail": "un peuple conscient que… 中的 que 引出宾语从句；assonance qui exprime… 中的 qui 则引导关系从句。",
+      "examples": [
+        {
+          "fr": "Une expression qui résume une menace.",
+          "zh": "一个概括某种威胁的表达。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Une formule née dans la culture populaire",
+      "fr": "« Métro, boulot, dodo » est une formule familière qui joue sur le rythme et la répétition des sons. Elle ne décrit pas seulement un emploi du temps : elle exprime une critique de la vie moderne lorsque le travail et les déplacements occupent presque toute la journée. Les trois mots sont faciles à retenir, ce qui explique leur circulation dans les conversations et les médias.",
+      "zh": "“地铁、工作、睡觉”是一个利用节奏和声音重复形成的口语表达。它描述的不只是时间安排，也批评了现代生活中工作和通勤几乎占据一整天的状态。三个词很容易记住，因此广泛出现在日常谈话和媒体中。",
+      "zhSentences": [
+        "“地铁、工作、睡觉”是一个利用节奏和声音重复形成的口语表达。",
+        "它描述的不只是时间安排，也批评了现代生活中工作和通勤几乎占据一整天的状态。",
+        "三个词很容易记住，因此广泛出现在日常谈话和媒体中。"
+      ]
+    },
+    {
+      "title": "Le temps de transport et la vie urbaine",
+      "fr": "Dans les grandes villes, le temps passé dans les transports fait partie de l’expérience quotidienne. Métro, bus, train et marche organisent les déplacements entre le domicile et le travail. Les horaires, les correspondances et les retards influencent la manière dont les habitants vivent leur journée. Le transport n’est donc pas seulement une question technique : il touche aussi au temps libre et à la qualité de vie.",
+      "zh": "在大城市，花在交通上的时间是日常生活的一部分。地铁、公交、火车和步行组织着人们在住所与工作地点之间的移动。时刻表、换乘和延误都会影响居民如何度过一天。因此，交通不仅是技术问题，也关系到闲暇时间和生活质量。",
+      "zhSentences": [
+        "在大城市，花在交通上的时间是日常生活的一部分。",
+        "地铁、公交、火车和步行组织着人们在住所与工作地点之间的移动。",
+        "时刻表、换乘和延误都会影响居民如何度过一天。",
+        "因此，交通不仅是技术问题，也关系到闲暇时间和生活质量。"
+      ]
+    },
+    {
+      "title": "La routine : sécurité ou contrainte ?",
+      "fr": "Les habitudes peuvent rendre la vie plus simple : elles évitent de décider chaque détail et donnent un rythme prévisible. Mais une routine peut aussi devenir une contrainte lorsque les mêmes gestes se répètent sans choix ni satisfaction. La question n’est pas de supprimer toute habitude, mais de savoir si l’on peut encore modifier son emploi du temps et donner un sens à ses activités.",
+      "zh": "习惯可以让生活更简单：它使人不必对每个细节都重新作决定，也提供了可预期的节奏。但当同样的动作不断重复，而且没有选择或满足感时，惯例也可能变成束缚。问题并不是要消除所有习惯，而是我们是否仍能改变时间安排，并赋予自己的活动以意义。",
+      "zhSentences": [
+        "习惯可以让生活更简单：它使人不必对每个细节都重新作决定，也提供了可预期的节奏。",
+        "但当同样的动作不断重复，而且没有选择或满足感时，惯例也可能变成束缚。",
+        "问题并不是要消除所有习惯，而是我们是否仍能改变时间安排，并赋予自己的活动以意义。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Qu'est-ce que l'expression « métro, boulot, dodo » qualifie ?",
+    "Comment se passe une journée ordinaire selon le texte ?",
+    "Que représente le mot « boulot » ?",
+    "Que représente le mot « métro » ?",
+    "Que représente le mot « dodo » ?",
+    "Comment contrer l’asservissement à la routine ?",
+    "Qu'est-ce qui s'oppose à la servitude ?"
+  ],
+  "sourceNotes": [
+    "原书注释将“自由、平等、博爱”联系到法国大革命，并指出自由在法国共和国格言中的位置。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "158–160",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/metro-boulot-dodo/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 11.4499
+      },
+      {
+        "start": 11.8099,
+        "end": 29.2436
+      },
+      {
+        "start": 29.6036,
+        "end": 43.0783
+      },
+      {
+        "start": 43.4383,
+        "end": 52.745
+      },
+      {
+        "start": 52.915,
+        "end": 59.3192
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "id": "petanque",
+  "title": "Pétanque",
+  "chineseTitle": "滚球游戏",
+  "level": "A2",
+  "topic": "daily",
+  "summary": "滚球游戏规则简单、参与门槛低，却同时是一项需要技巧和训练的竞技运动。",
+  "groups": [
+    [
+      "La pétanque est probablement le jeu de loisir le plus populaire en France.",
+      "Elle se pratique à tout âge, dans toutes les régions, sur tous les terrains, par tous les temps.",
+      "On y joue en famille, entre amis et, bien sûr, entre professionnels, car c’est aussi un sport de compétition qui nécessite beaucoup d'adresse et d'entraînement."
+    ],
+    [
+      "On joue à la pétanque avec des boules d’acier et un but, plus souvent appelé « cochonnet », « bouchon » ou « petit ».",
+      "L'objectif est simple : les joueurs ou les équipes doivent placer les boules le plus près possible du but."
+    ],
+    [
+      "On peut y jouer à deux (trois boules chacun), c'est le tête-à-tête ; la doublette se joue à quatre joueurs (deux équipes, trois boules par joueur) ; enfin, la triplette se joue à six joueurs (trois contre trois, deux boules chacun).",
+      "Selon le règlement, il ne peut pas y avoir plus de douze boules sur le terrain."
+    ],
+    [
+      "En général, il existe deux types de joueurs dans les équipes : le pointeur, celui qui place les boules près du but, et le tireur, celui qui déplace les boules de l'adversaire.",
+      "La première équipe qui atteint un score de 13 points gagne la partie, mais la victoire finale se joue en général en trois manches."
+    ]
+  ],
+  "sentenceTranslations": [
+    "滚球游戏可能是法国**最受欢迎的休闲游戏**。",
+    "**任何年龄的人都可以玩**，在法国各个地区、**各种场地和天气条件下都能进行**。",
+    "人们可以与家人、朋友一起玩，当然也有职业选手，因为它同时也是一项**需要技巧和训练**的竞技运动。",
+    "滚球游戏使用钢球和一个目标小球，目标小球通常被称为“cochonnet”“bouchon”或“petit”。",
+    "游戏目标很简单：玩家或队伍必须让自己的球**尽可能靠近目标小球**。",
+    "两人可以进行单人对抗（每人三颗球），这叫 tête-à-tête；双人组比赛由四名选手参加（两队，每位选手三颗球）；三人组比赛由六名选手参加（三对三，每人两颗球）。",
+    "**根据规则**，场地上的球不能超过十二颗。",
+    "一般来说，每队**有两种类型的选手**：pointeur负责把球放到目标附近，tireur负责击走对手的球。",
+    "首先**达到13分**的队伍赢得这一局，但最终胜利通常要通过三局比赛决定。"
+  ],
+  "highlights": [
+    "le jeu de loisir le plus populaire",
+    "se pratique à tout âge",
+    "par tous les temps",
+    "nécessite beaucoup d'adresse",
+    "le plus près possible du but",
+    "il existe deux types de joueurs",
+    "atteint un score de 13 points",
+    "Selon le règlement"
+  ],
+  "vocabulary": [
+    {
+      "fr": "adresse",
+      "pos": "n.f.",
+      "definition": "l’habileté, la dextérité",
+      "zh": "技巧；灵巧"
+    },
+    {
+      "fr": "acier",
+      "pos": "n.m.",
+      "definition": "un métal solide",
+      "zh": "钢"
+    },
+    {
+      "fr": "but",
+      "pos": "n.m.",
+      "definition": "un petit objet que les joueurs doivent viser",
+      "zh": "目标小球"
+    },
+    {
+      "fr": "équipe",
+      "pos": "n.f.",
+      "definition": "un groupe de personnes qui jouent ensemble",
+      "zh": "队伍"
+    },
+    {
+      "fr": "doublette",
+      "pos": "n.f.",
+      "definition": "une équipe de deux joueurs",
+      "zh": "双人组"
+    },
+    {
+      "fr": "triplette",
+      "pos": "n.f.",
+      "definition": "une équipe de trois joueurs",
+      "zh": "三人组"
+    },
+    {
+      "fr": "pointeur",
+      "pos": "n.m.",
+      "definition": "un joueur qui place sa boule près du but",
+      "zh": "靠球手"
+    },
+    {
+      "fr": "tireur",
+      "pos": "n.m.",
+      "definition": "un joueur qui éloigne les boules adverses",
+      "zh": "击球手"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "se pratiquer à tout âge",
+      "zh": "适合所有年龄",
+      "example": "La pétanque se pratique à tout âge."
+    },
+    {
+      "fr": "par tous les temps",
+      "zh": "无论天气如何",
+      "example": "On joue par tous les temps."
+    },
+    {
+      "fr": "le plus près possible de",
+      "zh": "尽可能靠近……",
+      "example": "Il faut placer la boule le plus près possible du but."
+    },
+    {
+      "fr": "selon le règlement",
+      "zh": "根据规则",
+      "example": "Selon le règlement, il y a douze boules au maximum."
+    },
+    {
+      "fr": "atteindre un score de",
+      "zh": "达到……分",
+      "example": "La première équipe atteint treize points."
+    },
+    {
+      "fr": "gagner la partie",
+      "zh": "赢得一局",
+      "example": "L’équipe gagne la partie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "y：代替地点或活动",
+      "detail": "On y joue、On peut y jouer 中的 y 代替前文提到的 pétanque，表示“玩这种游戏”。",
+      "examples": [
+        {
+          "fr": "La pétanque est populaire. On y joue partout.",
+          "zh": "滚球游戏很受欢迎，人们到处都玩。"
+        }
+      ]
+    },
+    {
+      "title": "比较最高级：le plus… possible",
+      "detail": "le plus près possible 表示“尽可能近”，结构为 le plus + 形容词 + possible。",
+      "examples": [
+        {
+          "fr": "Placez la boule le plus près possible du but.",
+          "zh": "把球放得尽可能靠近目标。"
+        }
+      ]
+    },
+    {
+      "title": "il existe / il y a",
+      "detail": "il existe deux types 表示“存在两种类型”；il ne peut pas y avoir 表示“不能有”。",
+      "examples": [
+        {
+          "fr": "Il existe deux types de joueurs.",
+          "zh": "有两种类型的选手。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La pétanque en Provence",
+      "fr": "La pétanque est particulièrement associée au sud de la France et à la Provence. On y joue souvent sur des places, dans des parcs ou près des cafés. Les joueurs forment un cercle, discutent et attendent leur tour. Le jeu est donc aussi un moment de sociabilité, où la compétition reste liée à la conversation et à la convivialité.",
+      "zh": "滚球游戏尤其与法国南部和普罗旺斯联系在一起。人们常在广场、公园或咖啡馆附近玩。选手围成一圈，交谈并等待轮到自己。因此，这项游戏也是一种社交活动，竞技与谈话、友好氛围结合在一起。",
+      "zhSentences": [
+        "滚球游戏尤其与法国南部和普罗旺斯联系在一起。",
+        "人们常在广场、公园或咖啡馆附近玩。",
+        "选手围成一圈，交谈并等待轮到自己。",
+        "因此，这项游戏也是一种社交活动，竞技与谈话、友好氛围结合在一起。"
+      ]
+    },
+    {
+      "title": "Un jeu simple, mais technique",
+      "fr": "Les règles de la pétanque sont faciles à comprendre, mais les joueurs expérimentés développent des techniques précises. Il faut choisir la force du lancer, la trajectoire et le point d’impact. Le terrain peut être dur, sableux ou irrégulier, ce qui oblige les joueurs à adapter leur geste.",
+      "zh": "滚球游戏的规则容易理解，但有经验的选手会发展出精细技巧。他们需要选择投掷力度、轨迹和落点。场地可能坚硬、松软或不平整，因此选手必须调整动作。",
+      "zhSentences": [
+        "滚球游戏的规则容易理解，但有经验的选手会发展出精细技巧。",
+        "他们需要选择投掷力度、轨迹和落点。",
+        "场地可能坚硬、松软或不平整，因此选手必须调整动作。"
+      ]
+    },
+    {
+      "title": "La pétanque comme activité sociale",
+      "fr": "On peut jouer à la pétanque sans être un sportif professionnel. Des amis, des familles et des voisins se retrouvent pour une partie. Le jeu crée une occasion de passer du temps ensemble et de rencontrer d’autres personnes. Cette dimension sociale contribue à sa popularité.",
+      "zh": "玩滚球游戏并不需要成为职业运动员。朋友、家庭成员和邻居可以聚在一起比赛。游戏为人们提供了共同消磨时间和认识他人的机会。这种社交属性也促成了它的广泛流行。",
+      "zhSentences": [
+        "玩滚球游戏并不需要成为职业运动员。",
+        "朋友、家庭成员和邻居可以聚在一起比赛。",
+        "游戏为人们提供了共同消磨时间和认识他人的机会。",
+        "这种社交属性也促成了它的广泛流行。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quel est le principe du jeu de la pétanque ?",
+    "Combien de boules possède chaque joueur dans un tête-à-tête ?",
+    "Combien de joueurs participent à une doublette ?",
+    "Combien de joueurs participent à une triplette ?",
+    "Quels sont les deux styles de jeu dans une équipe ?",
+    "Combien de points faut-il pour gagner une partie ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了滚球游戏的普罗旺斯词源、投掷时双脚必须留在圈内的规则，以及世界和欧洲赛事。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "256–258",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/petanque/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 3.9615
+      },
+      {
+        "start": 4.1315,
+        "end": 8.6549
+      },
+      {
+        "start": 8.8249,
+        "end": 17.2028
+      },
+      {
+        "start": 17.5628,
+        "end": 23.7464
+      },
+      {
+        "start": 23.9165,
+        "end": 29.9608
+      },
+      {
+        "start": 30.3208,
+        "end": 41.7985
+      },
+      {
+        "start": 41.9686,
+        "end": 45.9695
+      },
+      {
+        "start": 46.3295,
+        "end": 56.5999
+      },
+      {
+        "start": 56.7699,
+        "end": 63.9055
+      }
+    ]
+  }
+}

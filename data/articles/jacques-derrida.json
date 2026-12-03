@@ -1,0 +1,259 @@
+{
+  "id": "jacques-derrida",
+  "title": "Jacques Derrida",
+  "chineseTitle": "雅克·德里达",
+  "level": "B2",
+  "topic": "culture",
+  "summary": "德里达的解构如何质疑传统概念中的二元对立与等级关系？",
+  "groups": [
+    [
+      "Le philosophe français le plus lu au monde fait partie d’une génération d’intellectuels qui ont marqué l'après-guerre dans des domaines tels que la philosophie, la sociologie, la psychanalyse, l’histoire, la critique littéraire, l'épistémologie.",
+      "Jacques Derrida est l’auteur d’une œuvre volumineuse qui a refaçonné les systèmes de pensée modernes et influencé les milieux intellectuels d'aujourd'hui."
+    ],
+    [
+      "Jacques Derrida est né en Algérie en 1930, il a enseigné la philosophie à Paris et dans de nombreuses universités américaines.",
+      "Après la publication de ses ouvrages-clés en 1967 (De la Grammatologie et L’Écriture et la Différence), son nom est associé à l’ère de la postmodernité et surtout à la déconstruction, une stratégie de lecture des « grands textes » classiques qui interroge la binarité des concepts analytiques (corps / esprit, sacré / profane, parole / écriture, présence / absence, etc.) et leur hiérarchie.",
+      "Déconstruire engage ainsi à suivre la trace de voix toujours complexes et différentes qui s'échappent de notions totalisantes."
+    ],
+    [
+      "On a beaucoup parlé du style obscur de Jacques Derrida.",
+      "Dans une lettre de 1992, un groupe d’universitaires britanniques déclarait que l’œuvre de Derrida « n’était pas conforme aux normes acceptées de clarté et de rigueur ».",
+      "Rien n’est immédiatement clair en effet dans les pages de Derrida, le mot fait souvent double sens, l’ellipse rend les phrases plus ouvertes, les allusions, les références déconcertent le lecteur."
+    ],
+    [
+      "Jacques Derrida a publié plus de 80 ouvrages, travaillant frénétiquement, conscient que la vie est toujours menacée par la mort.",
+      "Il est décédé à l'automne 2004 à la suite d’une longue maladie."
+    ]
+  ],
+  "sentenceTranslations": [
+    "这位被广泛阅读的法国哲学家**属于战后一代知识分子**，他们在哲学、社会学、精神分析、历史、文学批评和认识论等领域**留下了重要影响**。",
+    "雅克·德里达著作丰富，**重塑了现代思想体系**，并影响了当代知识界。",
+    "雅克·德里达1930年**出生于阿尔及利亚**，曾在巴黎以及美国多所大学教授哲学。",
+    "1967年，他出版了两部重要著作——《论文字学》和《书写与差异》。此后，**他的名字与后现代主义时代，尤其是“解构”联系在一起**。解构是一种阅读经典“大文本”的策略，它**质疑分析性概念中的二元对立**（身体／精神、神圣／世俗、言语／书写、在场／缺席等）及其等级关系。",
+    "解构意味着**追踪**那些复杂而不同的声音；这些声音从试图将一切归为统一整体的概念中逸出。",
+    "德里达晦涩的文风曾引起广泛讨论。",
+    "1992年，一群英国学者在一封信中声称，德里达的作品“**不符合公认的清晰与严谨标准**”。",
+    "事实上，德里达的文字并不会立即显得清楚：词语经常具有双重含义，省略使句子更加开放，暗示和典故也会令读者困惑。",
+    "德里达出版了80多部著作，工作极为勤奋，因为他意识到生命始终受到死亡的威胁。",
+    "他在2004年秋天因长期患病去世。"
+  ],
+  "highlights": [
+    "fait partie d’une génération",
+    "ont marqué l'après-guerre",
+    "a refaçonné les systèmes de pensée modernes",
+    "est né en Algérie",
+    "son nom est associé à",
+    "interroge la binarité des concepts",
+    "suivre la trace de",
+    "n’était pas conforme aux normes acceptées"
+  ],
+  "vocabulary": [
+    {
+      "fr": "épistémologie",
+      "pos": "n.f.",
+      "definition": "l’étude critique des sciences et de la connaissance",
+      "zh": "认识论"
+    },
+    {
+      "fr": "œuvre",
+      "pos": "n.f.",
+      "definition": "l’ensemble des travaux d’un auteur",
+      "zh": "作品；著作"
+    },
+    {
+      "fr": "ouvrage-clé",
+      "pos": "n.m.",
+      "definition": "une publication essentielle",
+      "zh": "重要著作"
+    },
+    {
+      "fr": "déconstruction",
+      "pos": "n.f.",
+      "definition": "une stratégie de lecture qui interroge les oppositions conceptuelles",
+      "zh": "解构"
+    },
+    {
+      "fr": "binarité",
+      "pos": "n.f.",
+      "definition": "une organisation en deux termes opposés",
+      "zh": "二元性"
+    },
+    {
+      "fr": "ellipse",
+      "pos": "n.f.",
+      "definition": "une omission dans une phrase ou un discours",
+      "zh": "省略"
+    },
+    {
+      "fr": "déconcerter",
+      "pos": "v.t.",
+      "definition": "troubler, surprendre, dérouter",
+      "zh": "使困惑"
+    },
+    {
+      "fr": "frénétiquement",
+      "pos": "adv.",
+      "definition": "avec ardeur et passion",
+      "zh": "狂热地；极其勤奋地"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "faire partie de",
+      "zh": "属于……的一部分",
+      "example": "Derrida fait partie d’une génération d’intellectuels."
+    },
+    {
+      "fr": "être l’auteur de",
+      "zh": "是……的作者",
+      "example": "Il est l’auteur de nombreux ouvrages."
+    },
+    {
+      "fr": "être associé à",
+      "zh": "与……联系在一起",
+      "example": "Son nom est associé à la déconstruction."
+    },
+    {
+      "fr": "interroger la binarité de",
+      "zh": "质疑……的二元对立",
+      "example": "La déconstruction interroge la binarité des concepts."
+    },
+    {
+      "fr": "suivre la trace de",
+      "zh": "追踪……的痕迹",
+      "example": "Il faut suivre la trace de plusieurs voix."
+    },
+    {
+      "fr": "à la suite de",
+      "zh": "由于；继……之后",
+      "example": "Il est décédé à la suite d’une maladie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "une génération d’intellectuels qui ont marqué… 中，qui 指代 intellectuels，作动词 ont marqué 的主语。",
+      "examples": [
+        {
+          "fr": "Une génération qui a marqué la philosophie.",
+          "zh": "一个对哲学产生重要影响的世代。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作形容词：associé à",
+      "detail": "son nom est associé à 表示“他的名字与……联系在一起”，是被动语态。",
+      "examples": [
+        {
+          "fr": "Son nom est associé à la déconstruction.",
+          "zh": "他的名字与解构联系在一起。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句与不定式结构",
+      "detail": "une stratégie … qui interroge… 后面又使用 Déconstruire engage à…，分别说明解构的功能与行动要求。",
+      "examples": [
+        {
+          "fr": "Déconstruire engage à suivre plusieurs voix.",
+          "zh": "解构意味着追踪多种声音。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La déconstruction en quelques mots",
+      "fr": "La déconstruction ne consiste pas à détruire un texte. Elle cherche plutôt à lire attentivement les oppositions qui organisent sa pensée. Dans une tradition philosophique, certains termes sont souvent valorisés par rapport à d’autres : la parole plutôt que l’écriture, la présence plutôt que l’absence, l’esprit plutôt que le corps. Derrida invite à examiner comment ces hiérarchies se construisent et ce qu’elles laissent de côté.",
+      "zh": "解构并不是摧毁文本，而是仔细阅读组织其思想的各种对立关系。在某种哲学传统中，一些概念往往比另一些概念更受重视：言语高于书写，在场高于缺席，精神高于身体。德里达邀请读者考察这些等级关系如何形成，以及它们排除了什么。",
+      "zhSentences": [
+        "解构并不是摧毁文本，而是仔细阅读组织其思想的各种对立关系。",
+        "在某种哲学传统中，一些概念往往比另一些概念更受重视：言语高于书写，在场高于缺席，精神高于身体。",
+        "德里达邀请读者考察这些等级关系如何形成，以及它们排除了什么。"
+      ]
+    },
+    {
+      "title": "Lire un texte autrement",
+      "fr": "Une lecture déconstructive s’intéresse aux tensions, aux ambiguïtés et aux détails qui semblent secondaires. Elle demande si un texte peut vraiment contrôler tous ses sens. Un mot peut avoir plusieurs valeurs, une opposition peut dépendre de ce qu’elle exclut, et une phrase peut produire des effets que son auteur n’avait pas prévus. Lire devient alors une enquête sur le fonctionnement du langage.",
+      "zh": "解构式阅读关注文本中的张力、歧义，以及看似次要的细节。它会追问：文本真的能够控制自己的全部意义吗？一个词可能具有多种含义，一组对立可能依赖于它所排除的内容，而一个句子也可能产生作者未曾预料的效果。阅读因此成为对语言运作方式的探究。",
+      "zhSentences": [
+        "解构式阅读关注文本中的张力、歧义，以及看似次要的细节。",
+        "它会追问：文本真的能够控制自己的全部意义吗？",
+        "一个词可能具有多种含义，一组对立可能依赖于它所排除的内容，而一个句子也可能产生作者未曾预料的效果。",
+        "阅读因此成为对语言运作方式的探究。"
+      ]
+    },
+    {
+      "title": "La difficulté des textes philosophiques",
+      "fr": "Les textes de Derrida demandent souvent une lecture lente. Il faut suivre les mots, repérer les références et observer les changements de sens. La difficulté ne vient pas seulement du vocabulaire spécialisé : elle tient aussi à la manière dont le texte met en question les habitudes de lecture. Une première lecture peut donc laisser des zones obscures, qui deviennent plus compréhensibles lorsqu’on revient au texte.",
+      "zh": "德里达的文本往往需要慢慢阅读。读者需要追踪词语、辨认典故，并留意意义的变化。阅读难度不仅来自专业词汇，也来自文本质疑常规阅读习惯的方式。因此，第一次阅读可能留下许多模糊之处；重新回到文本时，这些地方才会逐渐变得清楚。",
+      "zhSentences": [
+        "德里达的文本往往需要慢慢阅读。",
+        "读者需要追踪词语、辨认典故，并留意意义的变化。",
+        "阅读难度不仅来自专业词汇，也来自文本质疑常规阅读习惯的方式。",
+        "因此，第一次阅读可能留下许多模糊之处；重新回到文本时，这些地方才会逐渐变得清楚。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Dans quels domaines Derrida a-t-il marqué les milieux intellectuels ?",
+    "Où est-il né et où a-t-il enseigné ?",
+    "Quels ouvrages importants a-t-il publiés en 1967 ?",
+    "Qu’est-ce que la déconstruction selon le texte ?",
+    "Pourquoi son style est-il jugé obscur ?",
+    "Combien d’ouvrages a-t-il publiés ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了德里达的生平、代表作、任教经历、后现代主义和解构主义的背景。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "194–197",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/jacques-derrida/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 13.4468
+      },
+      {
+        "start": 13.6168,
+        "end": 21.4026
+      },
+      {
+        "start": 21.7626,
+        "end": 29.8155
+      },
+      {
+        "start": 29.9855,
+        "end": 52.4057
+      },
+      {
+        "start": 52.5757,
+        "end": 59.2586
+      },
+      {
+        "start": 59.6186,
+        "end": 62.4585
+      },
+      {
+        "start": 62.6286,
+        "end": 72.6435
+      },
+      {
+        "start": 72.8135,
+        "end": 83.1883
+      },
+      {
+        "start": 83.5483,
+        "end": 91.3574
+      },
+      {
+        "start": 91.5274,
+        "end": 95.4471
+      }
+    ]
+  }
+}

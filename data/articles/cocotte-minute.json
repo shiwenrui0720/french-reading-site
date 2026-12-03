@@ -1,0 +1,244 @@
+{
+  "id": "cocotte-minute",
+  "title": "Cocotte-minute",
+  "chineseTitle": "快易高压力锅",
+  "level": "B1",
+  "topic": "work",
+  "summary": "一口压力锅如何成为现代生活追求速度与效率的象征？",
+  "groups": [
+    [
+      "La Cocotte-minute est plus qu’un autocuiseur, c'est le symbole d’une époque qui favorise la rapidité, l’automatisme et la technologie.",
+      "Inventée en 1953 par la société SEB, on la trouve aujourd’hui dans la plupart des cuisines de France et 50 millions d'unités ont été vendues dans le monde."
+    ],
+    [
+      "Avec son système de haute pression, la cocotte-minute divise par trois ou quatre le temps de cuisson des aliments, c’est-à-dire qu’une pomme de terre cuira en 5 minutes au lieu de 15.",
+      "On comprend tout de suite l'avantage que ce gain de temps représente pour les gens pressés, ainsi que pour toutes les femmes qui travaillent à l'extérieur la journée mais qui doivent encore préparer le dîner."
+    ],
+    [
+      "La fameuse « cocotte » — onomatopée pour « poule » — est même passée comme expression dans la langue : dans une interview, un politicien pessimiste qualifiait la France de « cocotte-minute », signifiant par là que le pays était sous pression et sur le point d’exploser.",
+      "Mais la Cocotte-minute est parfois critiquée : on dit en effet qu’à cause de la chaleur excessive qu’elle produit, les vitamines et les sels minéraux sont détruits et le goût des aliments est modifié.",
+      "Est-ce le prix à payer pour cuisiner plus vite ?"
+    ]
+  ],
+  "sentenceTranslations": [
+    "快易高压力锅**不仅仅是一种压力烹饪器具**，它还是**一个时代的象征**：这个时代**崇尚速度**、自动化和技术。",
+    "它由SEB公司于1953年发明，如今几乎遍布法国各家厨房，全球销量已达5000万只。",
+    "凭借**高压系统**，快易高压力锅能将食物的烹饪时间**缩短至原来的三分之一或四分之一**；也就是说，土豆只需煮5分钟，**而不是15分钟**。",
+    "人们很容易理解，**节省时间**对忙碌的人有多大好处；对于白天外出工作的女性来说尤其如此，因为她们晚上还得准备晚餐。",
+    "著名的“cocotte”一词原本是模仿母鸡叫声的拟声词，如今甚至进入了日常表达：一位悲观的政治家曾在采访中把法国称作“压力锅”，意思是这个国家正承受压力，**随时可能爆发**。",
+    "不过，快易高压力锅有时也受到批评：有人认为，它产生的高温会破坏维生素和矿物质，也会改变食物的味道。",
+    "为了更快地烹饪，这样的代价是否值得？"
+  ],
+  "highlights": [
+    "plus qu’un autocuiseur",
+    "le symbole d’une époque",
+    "favorise la rapidité",
+    "système de haute pression",
+    "divise par trois ou quatre",
+    "au lieu de 15",
+    "ce gain de temps",
+    "sur le point d’exploser"
+  ],
+  "vocabulary": [
+    {
+      "fr": "autocuiseur",
+      "pos": "n.m.",
+      "definition": "un appareil de cuisson sous pression",
+      "zh": "压力锅"
+    },
+    {
+      "fr": "rapidité",
+      "pos": "n.f.",
+      "definition": "la qualité de ce qui est rapide",
+      "zh": "速度"
+    },
+    {
+      "fr": "automatisme",
+      "pos": "n.m.",
+      "definition": "un fonctionnement automatique",
+      "zh": "自动化"
+    },
+    {
+      "fr": "haute pression",
+      "pos": "n.f.",
+      "definition": "une pression élevée",
+      "zh": "高压"
+    },
+    {
+      "fr": "gain",
+      "pos": "n.m.",
+      "definition": "un avantage, une économie obtenue",
+      "zh": "收益；节省"
+    },
+    {
+      "fr": "pressé, e",
+      "pos": "adj.",
+      "definition": "qui manque de temps",
+      "zh": "匆忙的；赶时间的"
+    },
+    {
+      "fr": "onomatopée",
+      "pos": "n.f.",
+      "definition": "un mot qui imite un son",
+      "zh": "拟声词"
+    },
+    {
+      "fr": "excessif, ive",
+      "pos": "adj.",
+      "definition": "qui dépasse la mesure",
+      "zh": "过度的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "plus qu’un(e)…",
+      "zh": "不仅仅是一种……",
+      "example": "La cuisine est plus qu’une activité quotidienne."
+    },
+    {
+      "fr": "favoriser quelque chose",
+      "zh": "促进；有利于某事",
+      "example": "Cette technologie favorise la rapidité."
+    },
+    {
+      "fr": "diviser par trois",
+      "zh": "缩短／减少到原来的三分之一",
+      "example": "La machine divise le temps de travail par trois."
+    },
+    {
+      "fr": "au lieu de",
+      "zh": "而不是；代替",
+      "example": "Il travaille le soir au lieu de se reposer."
+    },
+    {
+      "fr": "être sous pression",
+      "zh": "承受压力",
+      "example": "Les salariés sont parfois sous pression."
+    },
+    {
+      "fr": "être sur le point de + infinitif",
+      "zh": "即将……",
+      "example": "Le train est sur le point de partir."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "比较结构：plus… que",
+      "detail": "plus qu’un autocuiseur 表示“远不止一种压力锅”，强调对象的象征意义超出其实际功能。",
+      "examples": [
+        {
+          "fr": "La Cocotte-minute est plus qu’un autocuiseur.",
+          "zh": "快易高压力锅不仅仅是一种压力锅。"
+        }
+      ]
+    },
+    {
+      "title": "数量表达：diviser par…",
+      "detail": "diviser par trois ou quatre 表示“除以三或四”，即时间缩短到原来的三分之一或四分之一。注意与 réduire de 的表达区别。",
+      "examples": [
+        {
+          "fr": "Elle divise par trois le temps de cuisson.",
+          "zh": "它将烹饪时间缩短至原来的三分之一。"
+        }
+      ]
+    },
+    {
+      "title": "原因表达：à cause de",
+      "detail": "à cause de 后接名词，说明原因，常用于负面结果。",
+      "examples": [
+        {
+          "fr": "À cause de la chaleur, les vitamines sont détruites.",
+          "zh": "由于高温，维生素被破坏。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La pression dans la cuisine moderne",
+      "fr": "Après 1945, les appareils ménagers se multiplient dans les foyers français. Le réfrigérateur, la machine à laver et l’autocuiseur promettent de réduire le travail domestique. La cuisine devient plus rapide et plus organisée. Mais ces objets ne libèrent pas automatiquement les personnes qui cuisinent : ils changent aussi les attentes. Quand un repas peut être préparé plus vite, on peut attendre de la personne qui cuisine qu’elle fasse encore davantage. La technologie transforme donc le temps domestique, sans faire disparaître la répartition inégale du travail.",
+      "zh": "1945年以后，法国家庭中的家用电器逐渐增多。冰箱、洗衣机和压力锅都承诺减少家务劳动。烹饪因此变得更快，也更有计划性。但这些物品并不会自动解放做饭的人：它们也改变了人们的期待。当一顿饭可以更快做好时，人们可能反而要求做饭的人承担更多事情。因此，技术改变了家庭劳动的时间安排，却没有自动消除家务分工的不平等。",
+      "zhSentences": [
+        "1945年以后，法国家庭中的家用电器逐渐增多。",
+        "冰箱、洗衣机和压力锅都承诺减少家务劳动。",
+        "烹饪因此变得更快，也更有计划性。",
+        "但这些物品并不会自动解放做饭的人：它们也改变了人们的期待。",
+        "当一顿饭可以更快做好时，人们可能反而要求做饭的人承担更多事情。",
+        "因此，技术改变了家庭劳动的时间安排，却没有自动消除家务分工的不平等。"
+      ]
+    },
+    {
+      "title": "SEB et l’industrie des appareils ménagers",
+      "fr": "SEB est une entreprise française d’équipement domestique née au XIXe siècle. Elle s’est développée autour de produits destinés à faciliter la vie quotidienne. La Cocotte-minute est devenue l’un de ses objets emblématiques. Son succès montre qu’un appareil peut dépasser sa fonction technique : il entre dans les habitudes, les conversations et même les métaphores politiques. Une marque devient alors associée à une manière de vivre et à une période de l’histoire sociale.",
+      "zh": "SEB是一家法国小家电企业，起源于19世纪，围绕改善日常生活的产品逐步发展。快易高压力锅成为它最具代表性的产品之一。它的成功说明，一件家用电器可以超越技术功能：它会进入人们的生活习惯、日常谈话，甚至政治隐喻。品牌由此与一种生活方式和特定的社会历史时期联系起来。",
+      "zhSentences": [
+        "SEB是一家法国小家电企业，起源于19世纪，围绕改善日常生活的产品逐步发展。",
+        "快易高压力锅成为它最具代表性的产品之一。",
+        "它的成功说明，一件家用电器可以超越技术功能：它会进入人们的生活习惯、日常谈话，甚至政治隐喻。",
+        "品牌由此与一种生活方式和特定的社会历史时期联系起来。"
+      ]
+    },
+    {
+      "title": "La cocotte-minute comme métaphore",
+      "fr": "En français, la cocotte-minute peut désigner une situation où la tension augmente et où une explosion semble possible. Cette image est facile à comprendre : la pression s’accumule dans un récipient fermé jusqu’à ce qu’elle soit libérée. On utilise parfois cette métaphore pour parler d’une société, d’une organisation ou d’un conflit. Elle rappelle que les tensions invisibles ne disparaissent pas simplement parce qu’on ne les voit pas.",
+      "zh": "在法语中，“压力锅”可以用来形容一种紧张不断累积、似乎随时可能爆发的局面。这个比喻很容易理解：压力在封闭容器中不断增加，直到最终释放。人们有时用它来描述社会、组织或冲突。这个比喻提醒我们，看不见的紧张并不会因为暂时没有显现就自动消失。",
+      "zhSentences": [
+        "在法语中，“压力锅”可以用来形容一种紧张不断累积、似乎随时可能爆发的局面。",
+        "这个比喻很容易理解：压力在封闭容器中不断增加，直到最终释放。",
+        "人们有时用它来描述社会、组织或冲突。",
+        "这个比喻提醒我们，看不见的紧张并不会因为暂时没有显现就自动消失。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Qu'est-ce qu’une Cocotte-minute ?",
+    "Quand la Cocotte-minute a-t-elle été commercialisée ? Par qui ?",
+    "Qu'est-ce qui montre que cet appareil a eu beaucoup de succès ?",
+    "À quoi sert la Cocotte-minute ? Que peut-elle faire ?",
+    "Comment fonctionne-t-elle ?",
+    "Qui, en particulier, apprécie ses qualités ?",
+    "Comment utilise-t-on la Cocotte-minute comme métaphore ?",
+    "Pourquoi certaines personnes critiquent la Cocotte-minute ?"
+  ],
+  "sourceNotes": [
+    "原书第145页列出SEB企业背景、cocotte一词的拟声来源，以及政治家将法国比作压力锅的采访背景。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "144–146",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/cocotte-minute/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 7.5025
+      },
+      {
+        "start": 7.6725,
+        "end": 16.4568
+      },
+      {
+        "start": 16.8168,
+        "end": 26.6459
+      },
+      {
+        "start": 26.816,
+        "end": 36.6335
+      },
+      {
+        "start": 36.9935,
+        "end": 50.7004
+      },
+      {
+        "start": 50.8704,
+        "end": 61.698
+      },
+      {
+        "start": 61.8681,
+        "end": 64.3249
+      }
+    ]
+  }
+}

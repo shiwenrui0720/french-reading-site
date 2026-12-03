@@ -1,0 +1,226 @@
+{
+  "id": "le-monde",
+  "title": "Le Monde",
+  "chineseTitle": "《世界报》",
+  "level": "A2",
+  "topic": "culture",
+  "summary": "《世界报》有哪些编辑与经营特点，使它在法国新闻界具有特殊地位？",
+  "groups": [
+    [
+      "Même s’il n’est pas lu par une majorité des Français (son tirage est d'environ 320 000 exemplaires par jour), le journal Le Monde est généralement considéré en France et à l'étranger comme le meilleur quotidien de la presse française pour la qualité et la richesse de ses informations.",
+      "Le journal a été fondé à la Libération en 1944 par le journaliste Hubert Beuve-Méry."
+    ],
+    [
+      "Le Monde possède certaines originalités qui le distinguent de ses concurrents : le journal est distribué en début d'après-midi et est daté du jour suivant ; il est soutenu par une « société de lecteurs », qui lui assure une indépendance financière ; l'information fait une large part à la politique étrangère, à la situation internationale et à la diplomatie ; ses pages offrent enfin de nombreuses analyses et commentaires sur les événements, rédigés par des journalistes de talent."
+    ],
+    [
+      "Depuis quelques années, Le Monde contient de plus en plus de photographies illustrant ses articles, mais l’accent reste placé sur l'aspect textuel de l'information.",
+      "Sur la « une » du quotidien figure souvent un dessin humoristique qui résume en quelques traits l’article principal de l’édition."
+    ]
+  ],
+  "sentenceTranslations": [
+    "尽管《世界报》**并非大多数法国人都会阅读**的报纸（其日发行量约为32万份），但在法国国内外，它**通常被视为**法国日报中信息质量高、内容丰富的代表。",
+    "这份报纸由记者于贝尔·伯夫-梅里**于1944年巴黎解放后创办**。",
+    "《世界报》有一些区别于竞争对手的特点：它在下午较早时段发行，报纸日期标注为次日；它得到“读者协会”的支持，从而保持财政独立；它的新闻报道**大量关注**外交、国际局势和外交政策；此外，报纸还刊登许多由优秀记者撰写的分析和评论。",
+    "近些年来，《世界报》刊登的配图越来越多，但它**仍然强调**新闻信息的文字内容。",
+    "日报头版**常常刊登一幅幽默漫画**，用几笔概括当期的主要文章。"
+  ],
+  "highlights": [
+    "n’est pas lu par une majorité",
+    "est généralement considéré",
+    "a été fondé à la Libération",
+    "fait une large part à",
+    "l’accent reste placé sur",
+    "figure souvent un dessin humoristique"
+  ],
+  "vocabulary": [
+    {
+      "fr": "tirage",
+      "pos": "n.m.",
+      "definition": "le nombre d’exemplaires imprimés",
+      "zh": "印数；发行量"
+    },
+    {
+      "fr": "quotidien",
+      "pos": "n.m.",
+      "definition": "un journal publié chaque jour",
+      "zh": "日报"
+    },
+    {
+      "fr": "concurrent",
+      "pos": "n.m.",
+      "definition": "un rival, un compétiteur",
+      "zh": "竞争者"
+    },
+    {
+      "fr": "soutenu, e",
+      "pos": "adj.",
+      "definition": "aidé, assisté",
+      "zh": "得到支持的"
+    },
+    {
+      "fr": "rédiger",
+      "pos": "v.t.",
+      "definition": "écrire un texte",
+      "zh": "撰写"
+    },
+    {
+      "fr": "accent",
+      "pos": "n.m.",
+      "definition": "l’importance donnée à un élément",
+      "zh": "重点"
+    },
+    {
+      "fr": "une",
+      "pos": "n.f.",
+      "definition": "la première page d’un journal",
+      "zh": "头版"
+    },
+    {
+      "fr": "diplomatie",
+      "pos": "n.f.",
+      "definition": "les relations politiques entre États",
+      "zh": "外交"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "même si",
+      "zh": "即使；尽管",
+      "example": "Même si le journal est connu, tout le monde ne le lit pas."
+    },
+    {
+      "fr": "être considéré comme",
+      "zh": "被视为",
+      "example": "Le Monde est considéré comme un grand quotidien."
+    },
+    {
+      "fr": "être fondé par",
+      "zh": "由……创办",
+      "example": "Le journal a été fondé par un journaliste."
+    },
+    {
+      "fr": "se distinguer de",
+      "zh": "区别于",
+      "example": "Le journal se distingue de ses concurrents."
+    },
+    {
+      "fr": "faire une large part à",
+      "zh": "大量关注；给予很大篇幅",
+      "example": "Le journal fait une large part à l’actualité internationale."
+    },
+    {
+      "fr": "mettre l’accent sur",
+      "zh": "强调；着重于",
+      "example": "Le journal met l’accent sur l’information écrite."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "même si：让步",
+      "detail": "même si 后接直陈式，表示“即使／尽管”，引出与主句形成对照的事实。",
+      "examples": [
+        {
+          "fr": "Même si le journal est connu, il n’est pas lu par tous.",
+          "zh": "尽管这份报纸很有名，但并非人人都读。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态：être fondé par",
+      "detail": "a été fondé par 表示创办行为，突出报纸而非创办人。",
+      "examples": [
+        {
+          "fr": "Le journal a été fondé en 1944.",
+          "zh": "这份报纸创办于1944年。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "une société de lecteurs, qui lui assure… 中，qui 指代 société de lecteurs，说明它的作用。",
+      "examples": [
+        {
+          "fr": "Une société qui assure l’indépendance financière.",
+          "zh": "一个保障财政独立的读者组织。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La création du Monde",
+      "fr": "Le Monde paraît pour la première fois en décembre 1944, quelques mois après la libération de Paris. Le journal est créé dans un contexte de reconstruction politique et médiatique. Il doit proposer une information nationale et internationale, tout en construisant une réputation de sérieux et d’indépendance.",
+      "zh": "《世界报》于1944年12月首次发行，时间距巴黎解放仅数月。当时法国正处于政治和媒体重建的背景之中。这份报纸需要提供国内外新闻，同时建立严肃、独立的声誉。",
+      "zhSentences": [
+        "《世界报》于1944年12月首次发行，时间距巴黎解放仅数月。",
+        "当时法国正处于政治和媒体重建的背景之中。",
+        "这份报纸需要提供国内外新闻，同时建立严肃、独立的声誉。"
+      ]
+    },
+    {
+      "title": "La une d’un journal",
+      "fr": "La une est la première page d’un journal. Elle présente les titres principaux et donne une idée des sujets que la rédaction juge importants. Le choix des photographies, des dessins et des mots influence la manière dont les lecteurs découvrent l’actualité. La une est donc aussi un espace éditorial, et pas seulement une page de présentation.",
+      "zh": "“une”指报纸的头版。它展示主要标题，也让读者了解编辑部认为重要的议题。照片、漫画和文字的选择会影响读者接触新闻的方式。因此，头版也是一个编辑空间，而不仅仅是展示页面。",
+      "zhSentences": [
+        "“une”指报纸的头版。",
+        "它展示主要标题，也让读者了解编辑部认为重要的议题。",
+        "照片、漫画和文字的选择会影响读者接触新闻的方式。",
+        "因此，头版也是一个编辑空间，而不仅仅是展示页面。"
+      ]
+    },
+    {
+      "title": "Le journal papier et le numérique",
+      "fr": "Les journaux doivent aujourd’hui adapter leurs formats aux usages numériques. Les articles sont lus sur des téléphones, des ordinateurs et des tablettes. Les rédactions publient des textes, des photographies, des vidéos et des graphiques. Mais les questions fondamentales restent proches : vérifier les informations, expliquer les événements et préserver la confiance du public.",
+      "zh": "如今，报纸需要根据数字媒体的使用习惯调整形式。文章会在手机、电脑和平板上阅读。编辑部发布文字、照片、视频和图表。但一些根本问题仍然相似：核实信息、解释事件，并维护公众信任。",
+      "zhSentences": [
+        "如今，报纸需要根据数字媒体的使用习惯调整形式。",
+        "文章会在手机、电脑和平板上阅读。",
+        "编辑部发布文字、照片、视频和图表。",
+        "但一些根本问题仍然相似：核实信息、解释事件，并维护公众信任。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quel est le tirage quotidien du Monde selon le texte ?",
+    "Quand et par qui le journal a-t-il été fondé ?",
+    "À quel moment de la journée est-il distribué ?",
+    "Quel rôle joue la société de lecteurs ?",
+    "Quels sujets occupent une place importante dans le journal ?",
+    "Que trouve-t-on souvent à la une ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了法国人口背景、巴黎解放、创办人Hubert Beuve-Méry及读者协会的融资与编辑独立性。原书发行量为出版时数据，不应视为当前发行量。",
+    "数据说明：原文所列《世界报》日发行量是出版时的统计，不应直接作为当前发行量。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "214–216",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/le-monde/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 15.3508
+      },
+      {
+        "start": 15.5209,
+        "end": 21.3214
+      },
+      {
+        "start": 21.6814,
+        "end": 47.451
+      },
+      {
+        "start": 47.811,
+        "end": 56.6069
+      },
+      {
+        "start": 56.7769,
+        "end": 63.3901
+      }
+    ]
+  }
+}

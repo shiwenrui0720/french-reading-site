@@ -1,0 +1,248 @@
+{
+  "id": "roland-barthes",
+  "title": "Roland Barthes",
+  "chineseTitle": "罗兰·巴特",
+  "level": "B2",
+  "topic": "culture",
+  "summary": "罗兰·巴特如何通过符号学分析日常文化，并追问“常识”如何成为主导话语？",
+  "groups": [
+    [
+      "La critique sémiologique de Roland Barthes s'intéresse à tout : Racine et la tragédie, Beethoven, Brecht, le Japon, la mode, le discours amoureux, le bifteck-frites, le catch, le strip-tease, la DS 21, la photographie...",
+      "Dans un style qui allie savoir et saveur, Barthes déchiffre non pas le sens de ces œuvres, objets ou figures, mais leur signification, c'est-à-dire leur place de mythes dans la culture."
+    ],
+    [
+      "Le mythe — ou signe — est important à étudier parce qu'il habite le langage, qui fonde et régule les rapports sociaux.",
+      "Les mythes contribuent à créer un discours dominant, celui du « bon sens », que Barthes nomme la doxa : « c’est l’Opinion publique, l'Esprit majoritaire, le Consensus petit-bourgeois, la Voix du Naturel, la Violence du Préjugé »."
+    ],
+    [
+      "Dans Éléments de Sémiologie (1965), Barthes formalise une méthode pour décrire le comportement des signes, méthode qu'il avait déjà brillamment illustrée dans ses célèbres textes de Mythologies (1957).",
+      "Pour contrer la dominance des signes dans le langage, Barthes cherche une signification moins lourde des mots, des idées, autrement dit une « expression blanche », un Degré zéro de l'écriture (1953), qu’il trouve par exemple chez Maurice Blanchot, dans L'Étranger de Camus, dans la photographie ou encore dans le haïku japonais."
+    ],
+    [
+      "Roland Barthes examine aussi le rôle du lecteur dans le processus de lecture du texte.",
+      "De cette interaction entre le texte et le lecteur (Le Plaisir du Texte, 1973) provient un univers de sensations et d'expériences."
+    ]
+  ],
+  "sentenceTranslations": [
+    "罗兰·巴特的符号学批评几乎**关注一切**：拉辛与悲剧、贝多芬、布莱希特、日本、时尚、爱情话语、牛排薯条、摔跤、脱衣舞、雪铁龙DS 21以及摄影……",
+    "巴特以一种**兼具知识性与趣味性**的文风，**解读这些作品、物品或人物的并非只是其表面意义**，而是它们的意指作用，也就是它们**在文化中作为神话的位置**。",
+    "神话——或者说符号——值得研究，因为它存在于语言之中，而语言**奠定并调节着社会关系**。",
+    "神话**参与创造一种主导话语**，即所谓的“常识”。巴特称之为doxa（意见），并将其描述为“公众意见、多数人的精神、小资产阶级的共识、自然的声音、偏见的暴力”。",
+    "在《符号学原理》（1965）中，巴特**将描述符号行为的方法系统化**；他此前已在著名的《神话学》（1957）中出色地展示了这种方法。",
+    "为了抵抗符号在语言中的支配地位，巴特试图寻找一种不那么沉重的词语和思想意义，也就是一种“白色表达”或“写作的零度”（1953）；他在莫里斯·布朗肖、加缪的《局外人》、摄影以及日本俳句中都发现了这样的表达。",
+    "罗兰·巴特也考察**读者在文本阅读过程中的作用**。",
+    "文本与读者之间的互动（《文本的愉悦》，1973）由此产生一个由感受和经验构成的世界。"
+  ],
+  "highlights": [
+    "s'intéresse à tout",
+    "allie savoir et saveur",
+    "déchiffre non pas le sens",
+    "place de mythes dans la culture",
+    "fonde et régule les rapports sociaux",
+    "contribuent à créer un discours dominant",
+    "formalise une méthode",
+    "le rôle du lecteur"
+  ],
+  "vocabulary": [
+    {
+      "fr": "sémiologique",
+      "pos": "adj.",
+      "definition": "qui concerne l’étude des signes et de leur signification",
+      "zh": "符号学的"
+    },
+    {
+      "fr": "déchiffrer",
+      "pos": "v.t.",
+      "definition": "lire attentivement et analyser",
+      "zh": "解读；破译"
+    },
+    {
+      "fr": "signification",
+      "pos": "n.f.",
+      "definition": "le sens produit par un signe",
+      "zh": "意指；意义"
+    },
+    {
+      "fr": "doxa",
+      "pos": "n.f.",
+      "definition": "l’opinion commune, les idées considérées comme évidentes",
+      "zh": "公众意见；常识"
+    },
+    {
+      "fr": "préjugé",
+      "pos": "n.m.",
+      "definition": "une idée préconçue, un stéréotype",
+      "zh": "偏见"
+    },
+    {
+      "fr": "comportement",
+      "pos": "n.m.",
+      "definition": "une manière d’agir ou de fonctionner",
+      "zh": "行为；表现"
+    },
+    {
+      "fr": "expression blanche",
+      "pos": "n.f.",
+      "definition": "une écriture qui cherche à réduire les marques personnelles",
+      "zh": "白色表达"
+    },
+    {
+      "fr": "haïku",
+      "pos": "n.m.",
+      "definition": "une forme poétique japonaise très brève",
+      "zh": "俳句"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "s’intéresser à",
+      "zh": "对……感兴趣",
+      "example": "Barthes s’intéresse aux objets de la vie quotidienne."
+    },
+    {
+      "fr": "allier A et B",
+      "zh": "将A与B结合",
+      "example": "Son style allie savoir et saveur."
+    },
+    {
+      "fr": "contribuer à + infinitif",
+      "zh": "促成；有助于",
+      "example": "Les mythes contribuent à créer un discours dominant."
+    },
+    {
+      "fr": "autrement dit",
+      "zh": "换句话说",
+      "example": "Il cherche une expression blanche, autrement dit une écriture neutre."
+    },
+    {
+      "fr": "contrer quelque chose",
+      "zh": "抵制；对抗",
+      "example": "Il cherche à contrer la dominance des signes."
+    },
+    {
+      "fr": "l’interaction entre A et B",
+      "zh": "A与B之间的互动",
+      "example": "Le texte naît de l’interaction entre l’auteur et le lecteur."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "ne… pas… mais…：对照结构",
+      "detail": "Barthes déchiffre non pas le sens…, mais leur signification 强调他关注的不是表面含义，而是文化层面的意指。",
+      "examples": [
+        {
+          "fr": "Il étudie non pas l’objet, mais sa signification.",
+          "zh": "他研究的不是物品本身，而是它的意指作用。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 que",
+      "detail": "que Barthes nomme la doxa 中，que 指代前面的 discours dominant，作 nommer 的宾语。",
+      "examples": [
+        {
+          "fr": "Le discours dominant que Barthes nomme la doxa.",
+          "zh": "巴特称为doxa的主导话语。"
+        }
+      ]
+    },
+    {
+      "title": "被动语态：être + participe passé",
+      "detail": "est important à étudier 中的 à étudier 表示“值得研究”；文本中也出现了被动结构与名词化表达。",
+      "examples": [
+        {
+          "fr": "Le mythe est important à étudier.",
+          "zh": "神话值得研究。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Mythologies : lire les objets ordinaires",
+      "fr": "Dans Mythologies, Roland Barthes observe des objets et des pratiques qui semblent ordinaires : une publicité, un plat, un spectacle sportif ou une photographie. Il cherche à comprendre comment ces éléments produisent des significations culturelles. Un objet n’est donc jamais seulement un objet : il peut aussi porter des valeurs, des idées et des représentations sociales.",
+      "zh": "在《神话学》中，罗兰·巴特观察广告、一道菜、体育表演或一张照片等看似普通的物品和实践。他试图理解这些元素如何产生文化意义。因此，一件物品从来不只是物品：它也可能承载价值观、思想和社会表象。",
+      "zhSentences": [
+        "在《神话学》中，罗兰·巴特观察广告、一道菜、体育表演或一张照片等看似普通的物品和实践。",
+        "他试图理解这些元素如何产生文化意义。",
+        "因此，一件物品从来不只是物品：它也可能承载价值观、思想和社会表象。"
+      ]
+    },
+    {
+      "title": "La notion de doxa",
+      "fr": "La doxa désigne les opinions qui paraissent naturelles et évidentes dans une société. Parce qu’elles sont familières, elles semblent ne pas avoir besoin d’être expliquées. Barthes invite à les examiner : qui les produit ? À qui profitent-elles ? Quelles valeurs cachent-elles ? L’analyse des signes permet ainsi de rendre visibles des idées que l’on ne remarque plus.",
+      "zh": "doxa指在一个社会中看起来天然、显而易见的观点。因为这些观点十分熟悉，人们似乎觉得它们不需要解释。巴特邀请读者重新审视它们：是谁生产了这些观点？谁从中获益？它们隐藏着什么价值？符号分析由此让那些不再被人注意的思想重新显现出来。",
+      "zhSentences": [
+        "doxa指在一个社会中看起来天然、显而易见的观点。",
+        "因为这些观点十分熟悉，人们似乎觉得它们不需要解释。",
+        "巴特邀请读者重新审视它们：是谁生产了这些观点？",
+        "谁从中获益？",
+        "它们隐藏着什么价值？",
+        "符号分析由此让那些不再被人注意的思想重新显现出来。"
+      ]
+    },
+    {
+      "title": "Le lecteur et le texte",
+      "fr": "Pour Barthes, lire ne consiste pas seulement à retrouver l’intention de l’auteur. Le lecteur participe à la production du sens. Ses expériences, ses connaissances et ses associations influencent la manière dont il comprend un texte. La lecture devient donc une activité, et non une simple réception d’un message déjà fixé.",
+      "zh": "对巴特而言，阅读并不只是寻找作者的意图。读者也参与意义的生成。读者的经验、知识和联想会影响其理解文本的方式。因此，阅读是一种主动活动，而不是单纯接收一个已经确定的信息。",
+      "zhSentences": [
+        "对巴特而言，阅读并不只是寻找作者的意图。",
+        "读者也参与意义的生成。",
+        "读者的经验、知识和联想会影响其理解文本的方式。",
+        "因此，阅读是一种主动活动，而不是单纯接收一个已经确定的信息。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quels sont les domaines d’observation de Roland Barthes ?",
+    "Qu’est-ce qu’un mythe pour Roland Barthes ?",
+    "Pourquoi le langage est-il important pour Barthes ?",
+    "Comment Barthes décrit-il la doxa ?",
+    "Quel rôle le lecteur joue-t-il dans la lecture du texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了罗兰·巴特及其代表作、拉辛、贝多芬、布莱希特、DS汽车、“神话”概念、白色表达、布朗肖和加缪。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "184–187",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/roland-barthes/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 15.2347
+      },
+      {
+        "start": 15.4048,
+        "end": 26.3833
+      },
+      {
+        "start": 26.7433,
+        "end": 33.6119
+      },
+      {
+        "start": 33.782,
+        "end": 47.0709
+      },
+      {
+        "start": 47.4309,
+        "end": 59.9303
+      },
+      {
+        "start": 60.1004,
+        "end": 78.7183
+      },
+      {
+        "start": 79.0783,
+        "end": 83.8339
+      },
+      {
+        "start": 84.0039,
+        "end": 92.3934
+      }
+    ]
+  }
+}

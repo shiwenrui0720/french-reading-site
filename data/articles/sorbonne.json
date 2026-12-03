@@ -1,0 +1,255 @@
+{
+  "id": "sorbonne",
+  "title": "La Sorbonne",
+  "chineseTitle": "索邦大学",
+  "level": "B1",
+  "topic": "work",
+  "summary": "索邦大学不仅是知识机构，也曾成为政治抗争的空间。",
+  "groups": [
+    [
+      "Le foyer intellectuel de Paris est situé au centre de la capitale, dans le Quartier latin.",
+      "Dans ce quartier, le latin était en usage au moment où se formaient les grands centres universitaires de l’Europe médiévale.",
+      "C’est ici qu’un collège de théologie, fondé en 1257 par Robert de Sorbon, allait se développer progressivement et devenir une institution majeure de l’Université française."
+    ],
+    [
+      "Richelieu, ministre de Louis XIII, proviseur de la Sorbonne, a fait construire en 1627 la chapelle dont le dôme apparaît derrière la façade.",
+      "Après la Révolution de 1789, la Sorbonne, trop associée à l'Ancien Régime, perd beaucoup de son crédit et subit la concurrence des écoles spécialisées."
+    ],
+    [
+      "Sous la IIIe République, la Sorbonne retrouve son prestige, de nouveaux aménagements sont créés, les programmes et l'administration sont réformés, c’est la nouvelle Sorbonne, « sanctuaire de l'esprit ».",
+      "On installe dans l’amphithéâtre Richelieu une œuvre immense du peintre Puvis de Chavannes, vaste allégorie aux lettres, aux sciences et aux arts."
+    ],
+    [
+      "La liste des anciens élèves et professeurs de la Sorbonne qui ont marqué l’histoire intellectuelle française est longue : Honoré de Balzac, Henri Bergson, Pierre et Marie Curie, Jean-Paul Sartre et Simone de Beauvoir, Jean-Luc Godard, Jacques Derrida, Claude Lévi-Strauss, Raymond Queneau, Léopold Sédar Senghor."
+    ],
+    [
+      "Mais la Sorbonne n’est pas seulement l’un des emblèmes du savoir en France, elle est aussi un lieu légendaire de révolte : personne n’a oublié aujourd’hui qu'en mai 1968, les barricades des « sorbonnards » dans les rues du quartier ont paralysé le pays entier."
+    ]
+  ],
+  "sentenceTranslations": [
+    "巴黎的知识中心**位于首都中心**的拉丁区。",
+    "在欧洲中世纪的大学中心形成时，这个街区**曾通行**拉丁语。",
+    "正是在这里，罗贝尔·德·索邦于1257年创办了一所神学院；它**逐渐发展**，最终成为法国大学体系中的重要机构。",
+    "路易十三的大臣、索邦大学校长黎塞留于1627年主持修建了教堂，其穹顶从建筑正面后方显现出来。",
+    "1789年革命之后，由于索邦大学与旧制度联系过于紧密，它的**声望大幅下降**，并受到专业院校的竞争。",
+    "在法兰西第三共和国时期，索邦大学**重新获得声望**。学校进行了新的设施建设，改革了课程和行政管理，成为“**精神的圣殿**”——新索邦大学。",
+    "画家普维·德·夏凡纳的一幅巨型作品被安置在黎塞留阶梯教室中。这是一幅关于文学、科学和艺术的宏大寓意画。",
+    "索邦大学的历届学生和教师中，有许多人**对法国思想史产生了重要影响**，例如巴尔扎克、柏格森、居里夫妇、萨特、波伏瓦、戈达尔、德里达、列维-斯特劳斯、雷蒙·格诺和桑戈尔。",
+    "但索邦大学不仅是法国知识的象征，也是**一个传奇般的抗争场所**：今天仍没有人忘记，1968年5月，索邦学生在街区街道上设置的路障曾使整个国家陷入瘫痪。"
+  ],
+  "highlights": [
+    "est situé au centre de la capitale",
+    "était en usage",
+    "se développer progressivement",
+    "perd beaucoup de son crédit",
+    "retrouve son prestige",
+    "sanctuaire de l'esprit",
+    "ont marqué l’histoire intellectuelle française",
+    "lieu légendaire de révolte"
+  ],
+  "vocabulary": [
+    {
+      "fr": "foyer",
+      "pos": "n.m.",
+      "definition": "le centre, le cœur d’une activité",
+      "zh": "中心；发源地"
+    },
+    {
+      "fr": "intellectuel, le",
+      "pos": "adj.",
+      "definition": "qui concerne la pensée et les idées",
+      "zh": "知识的；思想的"
+    },
+    {
+      "fr": "médiéval, e",
+      "pos": "adj.",
+      "definition": "qui appartient au Moyen Âge",
+      "zh": "中世纪的"
+    },
+    {
+      "fr": "subir",
+      "pos": "v.t.",
+      "definition": "endurer, être soumis à quelque chose",
+      "zh": "遭受；承受"
+    },
+    {
+      "fr": "concurrence",
+      "pos": "n.f.",
+      "definition": "la rivalité, la compétition",
+      "zh": "竞争"
+    },
+    {
+      "fr": "aménagement",
+      "pos": "n.m.",
+      "definition": "une installation ou une transformation d’un lieu",
+      "zh": "设施；改造"
+    },
+    {
+      "fr": "prestige",
+      "pos": "n.m.",
+      "definition": "l’influence et le respect attachés à une personne ou une institution",
+      "zh": "声望"
+    },
+    {
+      "fr": "révolte",
+      "pos": "n.f.",
+      "definition": "une opposition collective à une autorité",
+      "zh": "反抗；起义"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être situé au centre de",
+      "zh": "位于……中心",
+      "example": "La bibliothèque est située au centre de la ville."
+    },
+    {
+      "fr": "au moment où",
+      "zh": "在……的时候",
+      "example": "Au moment où l’université se développe, la ville change."
+    },
+    {
+      "fr": "se développer progressivement",
+      "zh": "逐渐发展",
+      "example": "Le collège se développe progressivement."
+    },
+    {
+      "fr": "être associé à",
+      "zh": "与……联系在一起",
+      "example": "La Sorbonne est associée à l’histoire intellectuelle."
+    },
+    {
+      "fr": "perdre de son crédit",
+      "zh": "失去声望／公信力",
+      "example": "L’institution perd de son crédit."
+    },
+    {
+      "fr": "retrouver son prestige",
+      "zh": "重新获得声望",
+      "example": "L’école retrouve son prestige."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "过去未完成时：背景描述",
+      "detail": "était en usage 描述中世纪时期的语言环境；se formaient 描述大学中心逐渐形成的历史背景。",
+      "examples": [
+        {
+          "fr": "Le latin était en usage dans ce quartier.",
+          "zh": "这个街区当时通行拉丁语。"
+        }
+      ]
+    },
+    {
+      "title": "关系从句 qui",
+      "detail": "les anciens élèves et professeurs … qui ont marqué… 中，qui 指代前面的“学生和教师”，引导补充说明。",
+      "examples": [
+        {
+          "fr": "Les professeurs qui ont marqué l’histoire sont nombreux.",
+          "zh": "对历史产生重要影响的教师很多。"
+        }
+      ]
+    },
+    {
+      "title": "ne… pas seulement… mais aussi…",
+      "detail": "用于并列两个特征，表达“不仅……而且……”。",
+      "examples": [
+        {
+          "fr": "La Sorbonne n’est pas seulement un lieu de savoir, mais aussi un lieu de révolte.",
+          "zh": "索邦大学不仅是知识场所，也是抗争场所。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le Quartier latin et la vie universitaire",
+      "fr": "Le Quartier latin doit son nom à l’usage du latin dans les écoles médiévales. Il se trouve sur la rive gauche de la Seine, autour de la Sorbonne et d’autres établissements d’enseignement. Depuis plusieurs siècles, les étudiants, les librairies, les cafés et les institutions culturelles donnent à ce quartier une identité particulière. Le lieu est ainsi associé à la fois au savoir, à la jeunesse et à la vie intellectuelle.",
+      "zh": "拉丁区的名称来自中世纪学校使用拉丁语的传统。它位于塞纳河左岸，索邦大学及其他教育机构分布于此。几个世纪以来，学生、书店、咖啡馆和文化机构共同塑造了这个街区独特的身份。因此，这里既与知识联系在一起，也与青年和思想生活联系在一起。",
+      "zhSentences": [
+        "拉丁区的名称来自中世纪学校使用拉丁语的传统。",
+        "它位于塞纳河左岸，索邦大学及其他教育机构分布于此。",
+        "几个世纪以来，学生、书店、咖啡馆和文化机构共同塑造了这个街区独特的身份。",
+        "因此，这里既与知识联系在一起，也与青年和思想生活联系在一起。"
+      ]
+    },
+    {
+      "title": "Mai 1968 et les universités",
+      "fr": "En mai 1968, les mobilisations étudiantes commencent dans plusieurs universités françaises et s’étendent rapidement à d’autres secteurs de la société. Les occupations, les assemblées et les manifestations contestent l’autorité et les formes traditionnelles d’organisation. La Sorbonne devient l’un des lieux symboliques de ce mouvement. Les événements montrent qu’un établissement d’enseignement peut aussi devenir un espace de débat et de conflit politique.",
+      "zh": "1968年5月，学生运动在法国多所大学展开，并迅速扩展到社会其他领域。占领校园、召开集会和举行示威等行动，挑战了权威和传统组织形式。索邦大学成为这一运动的象征性地点之一。这些事件说明，教育机构也可能成为政治讨论与冲突的空间。",
+      "zhSentences": [
+        "1968年5月，学生运动在法国多所大学展开，并迅速扩展到社会其他领域。",
+        "占领校园、召开集会和举行示威等行动，挑战了权威和传统组织形式。",
+        "索邦大学成为这一运动的象征性地点之一。",
+        "这些事件说明，教育机构也可能成为政治讨论与冲突的空间。"
+      ]
+    },
+    {
+      "title": "Une institution et ses mémoires",
+      "fr": "Une université conserve plusieurs mémoires : celle de ses fondateurs, celle des savoirs enseignés, celle des étudiants et celle des événements politiques. Les bâtiments et les noms des amphithéâtres rendent parfois ces mémoires visibles. Mais l’histoire d’une institution ne se limite pas à ses grands noms. Elle se construit aussi dans les pratiques quotidiennes, les débats et les mobilisations de celles et ceux qui la fréquentent.",
+      "zh": "一所大学保存着多种记忆：创办者的记忆、所传授知识的记忆、学生的记忆，以及政治事件的记忆。建筑和阶梯教室的名称有时会让这些记忆变得可见。但一所机构的历史并不只由著名人物构成，也是在日常实践、讨论以及师生的集体行动中形成的。",
+      "zhSentences": [
+        "一所大学保存着多种记忆：创办者的记忆、所传授知识的记忆、学生的记忆，以及政治事件的记忆。",
+        "建筑和阶梯教室的名称有时会让这些记忆变得可见。",
+        "但一所机构的历史并不只由著名人物构成，也是在日常实践、讨论以及师生的集体行动中形成的。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Où se trouve le Quartier latin ?",
+    "Pourquoi ce quartier porte-t-il ce nom ?",
+    "Qui a fondé le collège de théologie en 1257 ?",
+    "Pourquoi la Sorbonne a-t-elle perdu de son prestige après la Révolution ?",
+    "Que se passe-t-il sous la IIIe République ?",
+    "Pourquoi la Sorbonne est-elle aussi un lieu de révolte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了拉丁区、罗贝尔·德·索邦、黎塞留、专业院校竞争、普维·德·夏凡纳，以及索邦大学与1968年五月运动的历史关联。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "154–157",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/sorbonne/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 5.3082
+      },
+      {
+        "start": 5.4782,
+        "end": 12.045
+      },
+      {
+        "start": 12.215,
+        "end": 22.8801
+      },
+      {
+        "start": 23.2401,
+        "end": 31.7457
+      },
+      {
+        "start": 31.9157,
+        "end": 41.5591
+      },
+      {
+        "start": 41.9191,
+        "end": 53.1183
+      },
+      {
+        "start": 53.2883,
+        "end": 61.9913
+      },
+      {
+        "start": 62.3513,
+        "end": 82.0373
+      },
+      {
+        "start": 82.3973,
+        "end": 96.3596
+      }
+    ]
+  }
+}

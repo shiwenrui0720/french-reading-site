@@ -1,0 +1,248 @@
+{
+  "id": "galanterie",
+  "title": "Galanterie",
+  "chineseTitle": "殷勤",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "传统殷勤礼仪究竟是尊重女性的表达，还是以性别差异为前提的社会规范？",
+  "groups": [
+    [
+      "Il existe un monde où la femme est souveraine, où les hommes lui font hommage, la servent et la protègent ; dans ce monde, les portes s'ouvrent devant elle, on l’aide à passer son manteau, on s'occupe de ses bagages, on ne lui laisse pas voir l'addition au restaurant, on la raccompagne chez elle après dîner.",
+      "Ce monde, où la femme est au centre, où ses désirs sont des ordres, c’est celui de la galanterie."
+    ],
+    [
+      "C'est au Moyen-Âge qu’un nouveau rapport s’est établi entre hommes et femmes, reproduisant entre les sexes les relations d'usage entre vassal et suzerain.",
+      "À la cour d’Aliénor d'Aquitaine, les troubadours chantaient l’amour courtois, l’art d'aimer et de respecter sa dame, la promesse d’allégeance et de fidélité à celle-ci.",
+      "Au 17e siècle, dans les salons tenus par de précieuses aristocrates, la galanterie exprimait la distinction de « l’honnête homme », le plus haut degré de sociabilité, l’état idéal de la civilité."
+    ],
+    [
+      "Aujourd’hui, à une époque qui valorise l’indifférenciation des sexes, la galanterie peut apparaître désuète ou ridicule, peut-être même insultante.",
+      "Certains voient en effet dans ce rituel une forme de sexisme.",
+      "D’autres, au contraire, considèrent ce code social comme une conversation subtile entre les sexes, demandant aux hommes réserve et douceur, ainsi que respect envers les femmes.",
+      "La galanterie ferait ainsi reculer la brutalité, elle serait le signe d’une société qui se raffine."
+    ]
+  ],
+  "sentenceTranslations": [
+    "**存在这样一个世界：女性拥有至高地位**，男性**向她致敬**、为她服务并保护她。在这个世界里，门会为她打开，人们帮助她穿外套、照看行李，不让她看到餐厅账单，并在晚餐后送她回家。",
+    "这个**女性处于中心**、她的愿望就是命令的世界，就是殷勤礼仪的世界。",
+    "中世纪时期，男女之间**形成了一种新的关系**，它模仿了封臣与封君之间的惯常关系。",
+    "在阿基坦的埃莉诺宫廷中，游吟诗人歌颂**宫廷爱情**，赞美爱与尊重女性的艺术，以及对女性的效忠和忠诚。",
+    "到了17世纪，在贵族女性主持的沙龙中，殷勤礼仪体现了“正人君子”的风度，也被视为最高程度的社交能力和理想的礼貌状态。",
+    "如今，在一个强调性别不应有差异的时代，殷勤礼仪**可能显得过时**、可笑，甚至带有侮辱性。",
+    "有人认为，这种礼仪实际上是一种性别歧视。",
+    "另一些人则相反，认为这是一种男女之间微妙的社会对话，要求男性保持克制、温和，并尊重女性。",
+    "因此，殷勤礼仪可能减少粗暴行为，也可能象征一个不断变得文明的社会。"
+  ],
+  "highlights": [
+    "un monde où la femme est souveraine",
+    "lui font hommage",
+    "la femme est au centre",
+    "un nouveau rapport s’est établi",
+    "l’amour courtois",
+    "peut apparaître désuète"
+  ],
+  "vocabulary": [
+    {
+      "fr": "hommage",
+      "pos": "n.m.",
+      "definition": "une marque de respect ou d’admiration",
+      "zh": "敬意；致敬"
+    },
+    {
+      "fr": "vassal",
+      "pos": "n.m.",
+      "definition": "une personne liée à un seigneur par un engagement de fidélité",
+      "zh": "封臣"
+    },
+    {
+      "fr": "suzerain",
+      "pos": "n.m.",
+      "definition": "un seigneur qui exerce une autorité sur un vassal",
+      "zh": "封君"
+    },
+    {
+      "fr": "allégeance",
+      "pos": "n.f.",
+      "definition": "une promesse de fidélité et de soumission",
+      "zh": "效忠"
+    },
+    {
+      "fr": "civilité",
+      "pos": "n.f.",
+      "definition": "la politesse et les bonnes manières",
+      "zh": "礼貌；社交礼仪"
+    },
+    {
+      "fr": "désuet, ète",
+      "pos": "adj.",
+      "definition": "démodé, passé, obsolète",
+      "zh": "过时的"
+    },
+    {
+      "fr": "réserve",
+      "pos": "n.f.",
+      "definition": "la retenue dans le comportement",
+      "zh": "克制"
+    },
+    {
+      "fr": "raffiner",
+      "pos": "v.i.",
+      "definition": "devenir plus délicat, plus civilisé",
+      "zh": "变得文雅；精致"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "faire hommage à",
+      "zh": "向……致敬",
+      "example": "Les hommes font hommage à la dame."
+    },
+    {
+      "fr": "s’occuper de",
+      "zh": "照料；负责",
+      "example": "Il s’occupe des bagages."
+    },
+    {
+      "fr": "raccompagner quelqu’un chez soi",
+      "zh": "送某人回家",
+      "example": "Il la raccompagne chez elle."
+    },
+    {
+      "fr": "s’établir entre",
+      "zh": "在……之间形成",
+      "example": "Un nouveau rapport s’établit entre les groupes."
+    },
+    {
+      "fr": "apparaître désuet",
+      "zh": "显得过时",
+      "example": "Cette pratique apparaît désuète."
+    },
+    {
+      "fr": "être considéré comme",
+      "zh": "被视为",
+      "example": "Ce code est considéré comme une forme de respect."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 où",
+      "detail": "un monde où la femme est souveraine 中，où 引出抽象情境，说明这个世界的特点。",
+      "examples": [
+        {
+          "fr": "Un monde où les femmes sont au centre.",
+          "zh": "一个女性处于中心的世界。"
+        }
+      ]
+    },
+    {
+      "title": "过去未完成时：历史习惯",
+      "detail": "chantaient、exprimait 描述中世纪和17世纪的社会文化实践。",
+      "examples": [
+        {
+          "fr": "Les troubadours chantaient l’amour courtois.",
+          "zh": "游吟诗人歌颂宫廷爱情。"
+        }
+      ]
+    },
+    {
+      "title": "条件式：ferait / serait",
+      "detail": "ferait reculer、serait le signe 表达作者对殷勤礼仪社会作用的推测，而非确定事实。",
+      "examples": [
+        {
+          "fr": "La galanterie ferait reculer la brutalité.",
+          "zh": "殷勤礼仪或许能减少粗暴行为。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "L’amour courtois au Moyen Âge",
+      "fr": "L’amour courtois est une tradition littéraire et sociale développée dans les cours aristocratiques médiévales. Les troubadours composent des poèmes et des chansons qui célèbrent une dame. Le chevalier doit montrer sa fidélité, sa patience et son respect. Cette tradition influence longtemps les représentations de l’amour et les manières de se comporter.",
+      "zh": "宫廷爱情是中世纪贵族宫廷中发展起来的一种文学和社会传统。游吟诗人创作赞美女性的诗歌和歌曲。骑士需要表现出忠诚、耐心和尊重。这一传统长期影响了人们对爱情的想象和行为方式。",
+      "zhSentences": [
+        "宫廷爱情是中世纪贵族宫廷中发展起来的一种文学和社会传统。",
+        "游吟诗人创作赞美女性的诗歌和歌曲。",
+        "骑士需要表现出忠诚、耐心和尊重。",
+        "这一传统长期影响了人们对爱情的想象和行为方式。"
+      ]
+    },
+    {
+      "title": "La galanterie et les normes de genre",
+      "fr": "La galanterie peut être comprise comme une forme de politesse, mais elle repose parfois sur des rôles différents pour les femmes et les hommes. Les hommes sont invités à protéger et à servir ; les femmes sont placées dans une position particulière. Aujourd’hui, cette différence peut être discutée : le geste est-il librement choisi ou impose-t-il une attente liée au genre ?",
+      "zh": "殷勤礼仪可以被理解为一种礼貌形式，但它有时建立在男女不同角色的基础上。男性被要求保护和服务，女性则被置于一种特殊位置。今天，这种差异可以被讨论：这些行为是自由选择的，还是施加了与性别有关的期待？",
+      "zhSentences": [
+        "殷勤礼仪可以被理解为一种礼貌形式，但它有时建立在男女不同角色的基础上。",
+        "男性被要求保护和服务，女性则被置于一种特殊位置。",
+        "今天，这种差异可以被讨论：这些行为是自由选择的，还是施加了与性别有关的期待？"
+      ]
+    },
+    {
+      "title": "Les gestes de politesse aujourd’hui",
+      "fr": "Les gestes de politesse changent selon les générations, les milieux sociaux et les situations. Ouvrir une porte, offrir son aide ou payer l’addition peut être interprété comme une attention ou comme une manière de maintenir une hiérarchie. Le sens d’un geste dépend donc aussi de la relation entre les personnes et du contexte.",
+      "zh": "礼貌行为会随着代际、社会环境和情境而变化。开门、主动帮忙或支付账单，既可能被理解为体贴，也可能被视为维持等级关系的方式。因此，一个动作的意义也取决于人与人之间的关系和具体情境。",
+      "zhSentences": [
+        "礼貌行为会随着代际、社会环境和情境而变化。",
+        "开门、主动帮忙或支付账单，既可能被理解为体贴，也可能被视为维持等级关系的方式。",
+        "因此，一个动作的意义也取决于人与人之间的关系和具体情境。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Comment la femme est-elle représentée dans le monde de la galanterie ?",
+    "À quelle époque le texte situe-t-il l’apparition d’un nouveau rapport entre hommes et femmes ?",
+    "Que chantaient les troubadours à la cour d’Aliénor d’Aquitaine ?",
+    "Que représentait la galanterie au XVIIe siècle ?",
+    "Pourquoi certains considèrent-ils aujourd’hui la galanterie comme sexiste ?",
+    "Comment d’autres interprètent-ils ce code social ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了封君与封臣制度、阿基坦的埃莉诺，以及17世纪“女才子”沙龙和莫里哀作品的文化背景。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "253–255",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/galanterie/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 16.4306
+      },
+      {
+        "start": 16.6006,
+        "end": 22.343
+      },
+      {
+        "start": 22.703,
+        "end": 31.2899
+      },
+      {
+        "start": 31.46,
+        "end": 41.3472
+      },
+      {
+        "start": 41.5172,
+        "end": 52.7279
+      },
+      {
+        "start": 53.0879,
+        "end": 61.582
+      },
+      {
+        "start": 61.752,
+        "end": 65.5556
+      },
+      {
+        "start": 65.7256,
+        "end": 76.4023
+      },
+      {
+        "start": 76.5723,
+        "end": 82.663
+      }
+    ]
+  }
+}

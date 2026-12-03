@@ -1,0 +1,240 @@
+{
+  "id": "salutations",
+  "title": "Salutations",
+  "chineseTitle": "致意",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "法国人的问候不仅涉及语言表达，也涉及握手、亲吻、称谓和电子邮件礼貌。",
+  "groups": [
+    [
+      "Les longues formules de politesse exigées par la correspondance administrative sont connues : « Dans l’attente de recevoir de vos nouvelles, je vous prie d'accepter, Monsieur le Directeur, l'assurance de mes meilleures salutations ».",
+      "Ce paragraphe conventionnel et formel, placé juste avant la signature, n’est jamais vraiment lu, il ne contient aucune information, mais il doit être correctement rédigé."
+    ],
+    [
+      "La rencontre autorise plus de chaleur : on se serre la main à toute occasion, qu’on se rencontre ou se quitte ; on se fait une, deux, trois ou quatre bises, on n’est jamais tout à fait sûr du nombre exact ; on se fait parfois l'accolade, surtout entre hommes ; on se saisit quelquefois par les deux mains, surtout entre femmes ; on embrasse sur le front ou on pose doucement la main sur la tête des enfants.",
+      "La rencontre entre personnes est marquée par le rapprochement, le toucher."
+    ],
+    [
+      "La parole apporte une autre dimension aux salutations : bonjour ou bonsoir, au revoir ou salut, à tout à l’heure ou à bientôt, et plus rarement adieu ; les options sont variées et les situations sont en général claires.",
+      "Cela se complique lorsqu'on hésite entre madame ou mademoiselle ou entre vous et tu."
+    ],
+    [
+      "Quant au courrier électronique, communément appelé « mail » ou « courriel », que l’on a situé en France quelque part entre l'appel téléphonique et la lettre postale, il commence souvent par un informel « bonjour » et finit par un laconique « cordialement »."
+    ]
+  ],
+  "sentenceTranslations": [
+    "**行政通信中要求使用**的长篇**礼貌套语**广为人知，例如：“期待收到您的回复，请接受，主任先生，我最诚挚的问候。”",
+    "这段固定而正式的文字通常放在签名之前，人们从来不会真正阅读它；它不包含任何信息，但**必须写得规范**。",
+    "面对面相遇时，问候会更加热情：无论见面还是告别，人们都会**握手**；会**亲吻一到四下**，但通常无法完全确定准确次数；有时会拥抱，尤其是在男性之间；女性之间有时会双手相握；人们也会亲吻孩子的额头，或轻轻把手放在孩子头上。",
+    "人与人之间的相遇**以靠近和身体接触为特征**。",
+    "语言为问候**增加了另一个维度**：bonjour或bonsoir，au revoir或salut，à tout à l’heure或à bientôt，更少使用adieu。表达方式很多，但通常可以根据情境选择。",
+    "当人们需要在madame和mademoiselle之间，或在vous和tu之间作出选择时，情况就会变得复杂。",
+    "至于电子邮件，通常被称为mail或courriel，在法国，它被视为介于电话和传统信件之间的沟通方式。邮件通常以不太正式的“bonjour”开头，**以简洁的“cordialement”结尾**。"
+  ],
+  "highlights": [
+    "formules de politesse",
+    "exigées par la correspondance administrative",
+    "doit être correctement rédigé",
+    "se serre la main",
+    "se fait une, deux, trois ou quatre bises",
+    "est marquée par le rapprochement",
+    "apporte une autre dimension",
+    "finit par un laconique"
+  ],
+  "vocabulary": [
+    {
+      "fr": "correspondance",
+      "pos": "n.f.",
+      "definition": "l’échange de lettres ou de messages",
+      "zh": "通信；往来信件"
+    },
+    {
+      "fr": "conventionnel, le",
+      "pos": "adj.",
+      "definition": "qui suit une règle ou une habitude",
+      "zh": "惯例的；约定俗成的"
+    },
+    {
+      "fr": "accolade",
+      "pos": "n.f.",
+      "definition": "un geste de salutation avec les bras",
+      "zh": "拥抱"
+    },
+    {
+      "fr": "rapprochement",
+      "pos": "n.m.",
+      "definition": "le fait de se rapprocher",
+      "zh": "靠近；接近"
+    },
+    {
+      "fr": "toucher",
+      "pos": "n.m.",
+      "definition": "le contact physique",
+      "zh": "触碰"
+    },
+    {
+      "fr": "laconique",
+      "pos": "adj.",
+      "definition": "bref, court, sobre",
+      "zh": "简洁的"
+    },
+    {
+      "fr": "courriel",
+      "pos": "n.m.",
+      "definition": "un message envoyé par courrier électronique",
+      "zh": "电子邮件"
+    },
+    {
+      "fr": "formule",
+      "pos": "n.f.",
+      "definition": "une expression fixe ou habituelle",
+      "zh": "固定表达；套语"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être exigé par",
+      "zh": "由……要求",
+      "example": "Cette formule est exigée par l’administration."
+    },
+    {
+      "fr": "être placé avant",
+      "zh": "被放在……之前",
+      "example": "La formule est placée avant la signature."
+    },
+    {
+      "fr": "se serrer la main",
+      "zh": "握手",
+      "example": "Ils se serrent la main pour se saluer."
+    },
+    {
+      "fr": "se faire la bise",
+      "zh": "互相亲吻脸颊问候",
+      "example": "Les amis se font la bise."
+    },
+    {
+      "fr": "être sûr de",
+      "zh": "确定……",
+      "example": "On n’est pas sûr du nombre de bises."
+    },
+    {
+      "fr": "quant à",
+      "zh": "至于",
+      "example": "Quant au courriel, il commence souvent par bonjour."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动语态：être exigé par",
+      "detail": "les formules… exigées par la correspondance administrative 中，exigées 修饰 formules，表示“被行政通信要求的”。",
+      "examples": [
+        {
+          "fr": "Une formule exigée par l’administration.",
+          "zh": "行政部门要求使用的套语。"
+        }
+      ]
+    },
+    {
+      "title": "代词式动词：se serrer / se faire",
+      "detail": "se serrer la main、se faire la bise 表示双方互相进行的问候动作。",
+      "examples": [
+        {
+          "fr": "Ils se serrent la main et se font la bise.",
+          "zh": "他们握手并互相亲吻脸颊。"
+        }
+      ]
+    },
+    {
+      "title": "quant à：话题转换",
+      "detail": "quant à 用来引出另一个讨论对象，意思是“至于……”。",
+      "examples": [
+        {
+          "fr": "Quant au courriel, il est souvent plus court.",
+          "zh": "至于电子邮件，它通常更简短。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La bise en France",
+      "fr": "La bise est une manière de se saluer entre amis, membres de la famille ou collègues selon les contextes. Le nombre de bises varie selon les régions et les relations. Certaines personnes préfèrent serrer la main ou simplement dire bonjour. Il n’existe donc pas une règle unique : la situation et la relation entre les personnes comptent beaucoup.",
+      "zh": "在法国，亲吻脸颊是一种问候方式，常见于朋友、家人或某些同事之间。亲吻的次数会因地区和关系而不同。有些人更喜欢握手，或只说一句bonjour。因此，这里没有统一规则，具体情境和双方关系非常重要。",
+      "zhSentences": [
+        "在法国，亲吻脸颊是一种问候方式，常见于朋友、家人或某些同事之间。",
+        "亲吻的次数会因地区和关系而不同。",
+        "有些人更喜欢握手，或只说一句bonjour。",
+        "因此，这里没有统一规则，具体情境和双方关系非常重要。"
+      ]
+    },
+    {
+      "title": "Vous et tu",
+      "fr": "Le choix entre vous et tu dépend de la relation, de l’âge, du contexte professionnel et des habitudes de chacun. Tu marque souvent une proximité ou une relation informelle, tandis que vous peut exprimer la politesse, la distance ou le respect. Mais ces usages évoluent et ne sont pas identiques dans tous les milieux.",
+      "zh": "vous和tu的选择取决于双方关系、年龄、职业情境和个人习惯。tu通常表示亲近或非正式关系，而vous可以表达礼貌、距离或尊重。但这些用法会发生变化，在不同社会环境中也并不完全相同。",
+      "zhSentences": [
+        "vous和tu的选择取决于双方关系、年龄、职业情境和个人习惯。",
+        "tu通常表示亲近或非正式关系，而vous可以表达礼貌、距离或尊重。",
+        "但这些用法会发生变化，在不同社会环境中也并不完全相同。"
+      ]
+    },
+    {
+      "title": "Les formules de courriel",
+      "fr": "Un courriel professionnel commence souvent par une formule d’ouverture et se termine par une formule de politesse. Le degré de formalité dépend du destinataire et de la relation. Un message à un collègue proche peut être plus direct qu’une lettre adressée à une administration ou à une personne inconnue.",
+      "zh": "职业邮件通常以开头问候语开始，并以礼貌结束语收尾。正式程度取决于收件人和双方关系。发给熟悉同事的邮件可以比写给行政机构或陌生人的信更加直接。",
+      "zhSentences": [
+        "职业邮件通常以开头问候语开始，并以礼貌结束语收尾。",
+        "正式程度取决于收件人和双方关系。",
+        "发给熟悉同事的邮件可以比写给行政机构或陌生人的信更加直接。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quelle formule de politesse est citée dans le texte ?",
+    "Pourquoi le paragraphe de politesse doit-il être correctement rédigé ?",
+    "Quels gestes physiques sont utilisés pour se saluer ?",
+    "Pourquoi le nombre de bises peut-il être incertain ?",
+    "Dans quelles situations hésite-t-on entre madame et mademoiselle ou entre vous et tu ?",
+    "Comment commence et se termine souvent un courriel ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了正式信件结尾套语、accolade与embrassade的区别、告别表达的情境差异、madame和mademoiselle的使用争论，以及courriel一词的来源。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "262–264",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/salutations/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 12.7502
+      },
+      {
+        "start": 12.9202,
+        "end": 23.6317
+      },
+      {
+        "start": 23.9917,
+        "end": 45.3728
+      },
+      {
+        "start": 45.5429,
+        "end": 49.5554
+      },
+      {
+        "start": 49.9154,
+        "end": 62.589
+      },
+      {
+        "start": 62.759,
+        "end": 67.6191
+      },
+      {
+        "start": 67.9791,
+        "end": 81.4422
+      }
+    ]
+  }
+}

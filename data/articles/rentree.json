@@ -1,0 +1,246 @@
+{
+  "id": "rentree",
+  "title": "Rentrée",
+  "chineseTitle": "开学",
+  "level": "B1",
+  "topic": "daily",
+  "summary": "法国的“开学季”不仅标志着学校重新开课，也成为政治、商业和文化生活的年度节奏。",
+  "groups": [
+    [
+      "En France, il y a l’année civile qui commence le 1er janvier dans les embrassades et l’année scolaire qui débute en septembre et finit en juin, ajustée sur le calendrier des enfants.",
+      "La « rentrée des classes » signifie ainsi la fin des « grandes vacances » de juillet et août.",
+      "La rentrée coïncide avec les premiers jours de l’automne."
+    ],
+    [
+      "L'air fraîchit, les feuilles des arbres tombent dans les cours d'écoles.",
+      "Une appréhension s’installe parmi les écoliers : la nouvelle classe, la nouvelle enseignante, les livres neufs, les nouveaux camarades, tout est inconnu.",
+      "Après les longs jours de l'été, on reprend un rythme prévisible, beaucoup moins ludique."
+    ],
+    [
+      "Ce recommencement est général, il est porté par l'ambiance, les médias : les « bonnes affaires » de la rentrée dans les magasins ; la rentrée politique de l’Assemblée, le discours de rentrée du président ; les « livres » de la rentrée, les prix littéraires de la rentrée, les nouveaux films et les nouveaux spectacles : les « chiffres » de la rentrée (chômage, inflation, commerce extérieur) ; les « affaires » de la rentrée, rapportées par les journaux.",
+      "Alors que la saison froide approche, cette soudaine fébrilité vient dissiper la nostalgie des jours aisés, la parenthèse estivale où le temps s’est arrêté."
+    ]
+  ],
+  "sentenceTranslations": [
+    "在法国，一年有两种起点：**公历年**从1月1日开始，**学校年度**则从9月开始，到次年6月结束，并按照儿童的时间安排。",
+    "“开学”意味着7月和8月漫长暑假的结束。",
+    "开学季**恰好与秋天的最初几天重合**。",
+    "空气开始变凉，树叶落在校园里。",
+    "学生们**开始感到不安**：新班级、新老师、新课本、新同学，**一切都是未知的**。",
+    "漫长的夏日结束后，人们**重新进入一种可预期、也不那么有趣的生活节奏**。",
+    "**这种重新开始是普遍的**，并由社会氛围和媒体共同推动：商店里的开学促销、议会的政治复会、总统的开学演讲、新书和文学奖、新电影和演出，以及失业、通货膨胀和对外贸易等经济数据，还有报纸报道的各种“新事件”。",
+    "随着寒冷季节临近，这种突然出现的忙碌与兴奋**驱散了人们对悠闲日子的怀旧**，也结束了那个仿佛时间停止的夏日间歇。"
+  ],
+  "highlights": [
+    "l’année civile",
+    "l’année scolaire",
+    "coïncide avec",
+    "tout est inconnu",
+    "reprend un rythme prévisible",
+    "vient dissiper la nostalgie",
+    "Une appréhension s’installe",
+    "Ce recommencement est général"
+  ],
+  "vocabulary": [
+    {
+      "fr": "appréhension",
+      "pos": "n.f.",
+      "definition": "l’angoisse, la peur devant une situation nouvelle",
+      "zh": "不安；忧虑"
+    },
+    {
+      "fr": "inconnu, e",
+      "pos": "adj.",
+      "definition": "qu’on ne connaît pas",
+      "zh": "未知的"
+    },
+    {
+      "fr": "prévisible",
+      "pos": "adj.",
+      "definition": "qu’on peut prévoir",
+      "zh": "可预见的"
+    },
+    {
+      "fr": "ludique",
+      "pos": "adj.",
+      "definition": "qui concerne le jeu ou le plaisir",
+      "zh": "有趣的；娱乐性的"
+    },
+    {
+      "fr": "chiffre",
+      "pos": "n.m.",
+      "definition": "un nombre ou une statistique",
+      "zh": "数字；统计数据"
+    },
+    {
+      "fr": "fébrilité",
+      "pos": "n.f.",
+      "definition": "une agitation nerveuse ou enthousiaste",
+      "zh": "兴奋；焦躁"
+    },
+    {
+      "fr": "parenthèse",
+      "pos": "n.f.",
+      "definition": "une période limitée, séparée du reste",
+      "zh": "插曲；间歇"
+    },
+    {
+      "fr": "nostalgie",
+      "pos": "n.f.",
+      "definition": "le regret des choses passées",
+      "zh": "怀旧"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "coïncider avec",
+      "zh": "与……同时发生",
+      "example": "La rentrée coïncide avec le début de l’automne."
+    },
+    {
+      "fr": "une appréhension s’installer",
+      "zh": "不安感逐渐出现",
+      "example": "Une appréhension s’installe chez les élèves."
+    },
+    {
+      "fr": "reprendre un rythme",
+      "zh": "重新恢复节奏",
+      "example": "Les élèves reprennent un rythme scolaire."
+    },
+    {
+      "fr": "être porté par",
+      "zh": "由……推动",
+      "example": "La rentrée est portée par les médias."
+    },
+    {
+      "fr": "alors que",
+      "zh": "当……时；然而",
+      "example": "Alors que l’automne approche, la vie reprend."
+    },
+    {
+      "fr": "venir dissiper",
+      "zh": "驱散；消除",
+      "example": "La rentrée vient dissiper la nostalgie."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "l’année scolaire… qui débute en septembre 中，qui 指代 année scolaire，说明它的时间安排。",
+      "examples": [
+        {
+          "fr": "L’année scolaire qui débute en septembre.",
+          "zh": "从九月开始的学年。"
+        }
+      ]
+    },
+    {
+      "title": "代词 y：替代地点",
+      "detail": "dans les cours d’écoles 中的地点可由 y 替代；on y retourne 表示“人们回到那里”。",
+      "examples": [
+        {
+          "fr": "Les élèves retournent à l’école. Ils y retrouvent leurs amis.",
+          "zh": "学生们回到学校，在那里见到朋友。"
+        }
+      ]
+    },
+    {
+      "title": "alors que：时间与对比",
+      "detail": "alors que la saison froide approche 在这里表示“随着寒冷季节临近”，也可用于表达对比。",
+      "examples": [
+        {
+          "fr": "Alors que l’automne approche, les habitudes changent.",
+          "zh": "随着秋天临近，习惯也发生变化。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "La rentrée scolaire en France",
+      "fr": "La rentrée scolaire a généralement lieu au début du mois de septembre. Les élèves retrouvent leur établissement, rencontrent leurs enseignants et reçoivent leurs nouveaux manuels. Les familles préparent les fournitures et organisent les horaires. La rentrée est donc un moment important pour les enfants, mais aussi pour les parents et les commerces.",
+      "zh": "法国学校通常在九月初开学。学生回到学校，见到老师并领取新教材。家庭准备学习用品并安排时间。因此，开学季不仅对儿童重要，对家长和商家也同样重要。",
+      "zhSentences": [
+        "法国学校通常在九月初开学。",
+        "学生回到学校，见到老师并领取新教材。",
+        "家庭准备学习用品并安排时间。",
+        "因此，开学季不仅对儿童重要，对家长和商家也同样重要。"
+      ]
+    },
+    {
+      "title": "La rentrée dans les médias",
+      "fr": "En France, le mot rentrée ne concerne pas seulement l’école. On parle aussi de la rentrée politique, littéraire, culturelle ou économique. Après l’été, les responsables politiques reprennent leurs activités, les maisons d’édition publient de nouveaux livres et les médias présentent les grands dossiers de la saison. Le mot désigne ainsi un recommencement collectif.",
+      "zh": "在法国，“rentrée”并不只与学校有关。人们还会谈论政治开局、文学季、文化季或经济活动的重新启动。夏季结束后，政治人物恢复工作，出版社推出新书，媒体介绍新一季的重要议题。因此，这个词也指一种集体性的重新开始。",
+      "zhSentences": [
+        "在法国，“rentrée”并不只与学校有关。",
+        "人们还会谈论政治开局、文学季、文化季或经济活动的重新启动。",
+        "夏季结束后，政治人物恢复工作，出版社推出新书，媒体介绍新一季的重要议题。",
+        "因此，这个词也指一种集体性的重新开始。"
+      ]
+    },
+    {
+      "title": "Les grandes vacances",
+      "fr": "Les grandes vacances désignent traditionnellement les longues vacances d’été des élèves. Elles occupent une place importante dans l’organisation familiale et dans le calendrier du travail. Beaucoup de familles choisissent cette période pour voyager ou rendre visite à leurs proches. Le retour de septembre marque donc la fin d’un temps de liberté et le retour des routines.",
+      "zh": "“grandes vacances”传统上指学生漫长的暑假。它在家庭安排和工作日历中都占有重要位置。许多家庭会选择这段时间旅行或探望亲友。因此，九月的到来标志着自由时光的结束，以及日常惯例的恢复。",
+      "zhSentences": [
+        "“grandes vacances”传统上指学生漫长的暑假。",
+        "它在家庭安排和工作日历中都占有重要位置。",
+        "许多家庭会选择这段时间旅行或探望亲友。",
+        "因此，九月的到来标志着自由时光的结束，以及日常惯例的恢复。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quelle est la différence entre l’année civile et l’année scolaire ?",
+    "Quand a lieu la rentrée des classes ?",
+    "À quoi la rentrée est-elle associée pour les enfants ?",
+    "Pourquoi les élèves ressentent-ils une appréhension ?",
+    "Quels autres domaines utilisent le mot rentrée ?",
+    "Que signifie la parenthèse estivale dans le texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了法国暑假、法国社会对休假的重视，以及秋季集中颁发文学奖的现象。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "259–261",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/rentree/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 10.6488
+      },
+      {
+        "start": 10.8188,
+        "end": 15.261
+      },
+      {
+        "start": 15.431,
+        "end": 18.2709
+      },
+      {
+        "start": 18.6309,
+        "end": 22.1675
+      },
+      {
+        "start": 22.3375,
+        "end": 31.3656
+      },
+      {
+        "start": 31.5356,
+        "end": 36.5582
+      },
+      {
+        "start": 36.9182,
+        "end": 60.273
+      },
+      {
+        "start": 60.443,
+        "end": 68.5423
+      }
+    ]
+  }
+}

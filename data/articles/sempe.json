@@ -1,0 +1,253 @@
+{
+  "id": "sempe",
+  "title": "Sempé",
+  "chineseTitle": "桑贝",
+  "level": "B1",
+  "topic": "culture",
+  "summary": "桑贝的漫画如何以日常生活的细节和温和的幽默，构成一种关于法国社会的图像？",
+  "groups": [
+    [
+      "Les dessins de Jean-Jacques Sempé semblent être là depuis toujours, leur présence depuis un demi-siècle dans les journaux et les magazines a quelque chose d'éternel.",
+      "Ce sont des dessins qui capturent avec un humour délicat l'essence de moments ordinaires, qui fixent les instants de vie de gens simples, découvrant leurs petits problèmes, signalant leurs petites bêtises."
+    ],
+    [
+      "Le personnage le plus connu de Sempé est le petit Nicolas qui raconte : « Le soir, le docteur est venu mettre sa tête sur ma poitrine, je lui ai tiré la langue, il m'a donné une petite tape sur la joue et il m'a dit que j'étais guéri et que je pouvais me lever. »",
+      "L'humour de Sempé se résume dans cette proposition : l'humain se prend au sérieux mais avec un peu de distance, ses actions paraissent dérisoires."
+    ],
+    [
+      "Sempé est le plus célèbre des dessinateurs français, ses couvertures pour le New Yorker et pour des magazines du monde entier lui ont assuré une renommée internationale.",
+      "Ses dessins transmettent une image prévisible de la France, de ses habitants, et de Paris en particulier."
+    ],
+    [
+      "On reproche parfois à Sempé une certaine immobilité : ses personnages, les décors ont l'air figés dans une atmosphère des années soixante ; on y voit rarement de téléphones portables, les automobiles ont des formes arrondies et ressemblent à des jouets d'enfants.",
+      "Dans une interview pour le journal The Independent en 2006, Sempé confessait qu’il trouvait le monde d'aujourd'hui plus complexe et moins intéressant à dessiner."
+    ]
+  ],
+  "sentenceTranslations": [
+    "让-雅克·桑贝的画**似乎一直存在**；半个世纪以来，它们出现在报纸和杂志上，带有某种永恒感。",
+    "这些漫画以**细腻的幽默**捕捉普通时刻的本质，定格普通人的生活片段，展现他们的小烦恼和小糊涂。",
+    "桑贝最著名的角色是小尼古拉。他讲述道：“晚上医生来把头放在我的胸口上，我向他吐舌头，他轻轻拍了拍我的脸，然后告诉我已经康复，可以起床了。”",
+    "桑贝的幽默可以概括为这样一个观点：人总是**把自己看得很严肃**，但只要**稍微保持距离**，他们的行为就显得微不足道。",
+    "桑贝是法国最著名的漫画家，他为《纽约客》和世界各地杂志绘制的封面使他享有**国际声誉**。",
+    "他的画作传递出一种关于法国、法国居民，尤其是巴黎的**可预见形象**。",
+    "人们有时批评桑贝的作品过于静止：人物和背景**似乎凝固**在20世纪60年代的氛围中；画里很少出现手机，汽车的形状圆润，像儿童玩具。",
+    "2006年，桑贝在接受英国《独立报》采访时坦言，他觉得当今世界更加复杂，也不再那么适合绘画。"
+  ],
+  "highlights": [
+    "semblent être là depuis toujours",
+    "avec un humour délicat",
+    "se prend au sérieux",
+    "avec un peu de distance",
+    "une renommée internationale",
+    "une image prévisible",
+    "ont l'air figés"
+  ],
+  "vocabulary": [
+    {
+      "fr": "délicat, e",
+      "pos": "adj.",
+      "definition": "fin, subtil, qui demande de l’attention",
+      "zh": "细腻的；微妙的"
+    },
+    {
+      "fr": "essence",
+      "pos": "n.f.",
+      "definition": "la nature profonde d’une chose",
+      "zh": "本质"
+    },
+    {
+      "fr": "bêtise",
+      "pos": "n.f.",
+      "definition": "une action ou une parole idiote",
+      "zh": "愚蠢行为"
+    },
+    {
+      "fr": "dérisoire",
+      "pos": "adj.",
+      "definition": "de peu d’importance",
+      "zh": "微不足道的"
+    },
+    {
+      "fr": "renommée",
+      "pos": "n.f.",
+      "definition": "une célébrité, une réputation",
+      "zh": "声誉"
+    },
+    {
+      "fr": "prévisible",
+      "pos": "adj.",
+      "definition": "qu’on peut prévoir, stéréotypé",
+      "zh": "可预见的"
+    },
+    {
+      "fr": "figé, e",
+      "pos": "adj.",
+      "definition": "qui ne bouge pas ou n’évolue pas",
+      "zh": "固定的；凝固的"
+    },
+    {
+      "fr": "confesser",
+      "pos": "v.t.",
+      "definition": "dire avec sincérité un sentiment",
+      "zh": "坦白；承认"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "capturer l’essence de",
+      "zh": "捕捉……的本质",
+      "example": "Le dessin capture l’essence d’un moment ordinaire."
+    },
+    {
+      "fr": "se prendre au sérieux",
+      "zh": "把自己看得很严肃",
+      "example": "Il se prend parfois trop au sérieux."
+    },
+    {
+      "fr": "avec un peu de distance",
+      "zh": "稍微保持距离",
+      "example": "On peut regarder ses habitudes avec un peu de distance."
+    },
+    {
+      "fr": "assurer une renommée à",
+      "zh": "为……带来声誉",
+      "example": "Ses couvertures lui ont assuré une renommée internationale."
+    },
+    {
+      "fr": "avoir l’air figé",
+      "zh": "看起来凝固不变",
+      "example": "Les décors ont l’air figés dans le passé."
+    },
+    {
+      "fr": "confesser que",
+      "zh": "坦言……",
+      "example": "Il confesse qu’il trouve le monde complexe."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 qui",
+      "detail": "des dessins qui capturent… 中，qui 指代 dessins，说明漫画的特点。",
+      "examples": [
+        {
+          "fr": "Des dessins qui capturent les moments ordinaires.",
+          "zh": "捕捉日常时刻的漫画。"
+        }
+      ]
+    },
+    {
+      "title": "se prendre au sérieux",
+      "detail": "这是自反代词动词，固定表示“把自己看得很严肃／当回事”。",
+      "examples": [
+        {
+          "fr": "Il se prend trop au sérieux.",
+          "zh": "他太把自己当回事了。"
+        }
+      ]
+    },
+    {
+      "title": "avoir l’air + adjectif",
+      "detail": "表示“看起来……”，后接形容词。",
+      "examples": [
+        {
+          "fr": "Les personnages ont l’air figés.",
+          "zh": "人物看起来凝固不动。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Sempé et Le Petit Nicolas",
+      "fr": "Le Petit Nicolas est créé par René Goscinny et illustré par Sempé. Les histoires racontent la vie d’un enfant à l’école et dans sa famille. Le regard de Nicolas est souvent naïf, mais il révèle les contradictions du monde adulte. Les dessins de Sempé donnent aux scènes une légèreté qui contraste avec les préoccupations des adultes.",
+      "zh": "小尼古拉由勒内·戈西尼创作故事，桑贝负责绘画。故事讲述一个孩子在学校和家庭中的生活。尼古拉的视角往往天真，却能揭示成人世界的矛盾。桑贝的画作赋予场景轻盈感，与成年人所担忧的事情形成对比。",
+      "zhSentences": [
+        "小尼古拉由勒内·戈西尼创作故事，桑贝负责绘画。",
+        "故事讲述一个孩子在学校和家庭中的生活。",
+        "尼古拉的视角往往天真，却能揭示成人世界的矛盾。",
+        "桑贝的画作赋予场景轻盈感，与成年人所担忧的事情形成对比。"
+      ]
+    },
+    {
+      "title": "Le dessin d’observation",
+      "fr": "Sempé observe les gestes, les vêtements, les rues et les conversations ordinaires. Il utilise souvent un grand espace vide et de petits personnages. Cette différence d’échelle produit un effet comique, mais elle peut aussi faire réfléchir à la place de l’individu dans la ville et dans la société. Le détail devient alors une manière de raconter le monde.",
+      "zh": "桑贝观察日常动作、服装、街道和谈话。他经常使用大片留白和小小的人物形象。这种尺度差异产生幽默效果，也可能让人思考个体在城市和社会中的位置。细节由此成为讲述世界的一种方式。",
+      "zhSentences": [
+        "桑贝观察日常动作、服装、街道和谈话。",
+        "他经常使用大片留白和小小的人物形象。",
+        "这种尺度差异产生幽默效果，也可能让人思考个体在城市和社会中的位置。",
+        "细节由此成为讲述世界的一种方式。"
+      ]
+    },
+    {
+      "title": "Une image de la France",
+      "fr": "Les dessins de Sempé sont parfois considérés comme une représentation de la France : cafés, rues, bureaux, familles et écoles. Mais toute représentation sélectionne certains éléments et en laisse d’autres de côté. L’image d’un pays produite par un dessinateur est donc à la fois reconnaissable et partielle. Elle montre une manière de regarder la société, pas une photographie complète de la réalité.",
+      "zh": "桑贝的漫画有时被视为法国形象的呈现：咖啡馆、街道、办公室、家庭和学校。但任何表象都会选择某些元素，同时忽略另一些。因此，漫画家呈现的国家形象既容易辨认，也只是局部的。它展示了一种观察社会的方式，而不是现实的完整照片。",
+      "zhSentences": [
+        "桑贝的漫画有时被视为法国形象的呈现：咖啡馆、街道、办公室、家庭和学校。",
+        "但任何表象都会选择某些元素，同时忽略另一些。",
+        "因此，漫画家呈现的国家形象既容易辨认，也只是局部的。",
+        "它展示了一种观察社会的方式，而不是现实的完整照片。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Depuis combien de temps les dessins de Sempé paraissent-ils dans les journaux ?",
+    "Quel est son personnage le plus connu ?",
+    "Comment peut-on résumer l’humour de Sempé ?",
+    "Pourquoi ses dessins sont-ils connus à l’international ?",
+    "Quelle critique est parfois adressée à ses dessins ?",
+    "Que pense Sempé du monde contemporain selon l’entretien cité ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了桑贝、小尼古拉及其作者勒内·戈西尼、《纽约客》和《独立报》。",
+    "时代更新：原文以现在时介绍桑贝；Jean-Jacques Sempé于2022年8月11日去世。阅读时应将原文的现在时理解为出版时的叙述。"
+  ],
+  "sources": [
+    {
+      "label": "Bibliothèque nationale de France — Jean-Jacques Sempé (1932–2022)",
+      "url": "https://data.bnf.fr/fr/ark:/12148/cb119243947"
+    }
+  ],
+  "hasAudio": true,
+  "sourcePages": "224–226",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/sempe/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 8.2571
+      },
+      {
+        "start": 8.4272,
+        "end": 19.5566
+      },
+      {
+        "start": 19.9166,
+        "end": 34.5059
+      },
+      {
+        "start": 34.6759,
+        "end": 42.3688
+      },
+      {
+        "start": 42.7288,
+        "end": 51.815
+      },
+      {
+        "start": 51.985,
+        "end": 58.0409
+      },
+      {
+        "start": 58.4009,
+        "end": 72.8624
+      },
+      {
+        "start": 73.0325,
+        "end": 81.631
+      }
+    ]
+  }
+}

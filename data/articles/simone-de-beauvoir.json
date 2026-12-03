@@ -1,0 +1,244 @@
+{
+  "id": "simone-de-beauvoir",
+  "title": "Simone de Beauvoir",
+  "chineseTitle": "西蒙娜·德·波伏瓦",
+  "level": "B1",
+  "topic": "culture",
+  "summary": "《第二性》如何分析性别关系的文化建构，并推动女性解放的讨论？",
+  "groups": [
+    [
+      "Les femmes comptent pour la moitié de l’humanité, mais la place qu'elles occupent dans les sociétés n’est pas proportionnelle à cette réalité démographique.",
+      "En d’autres mots, les femmes ont un statut de minorité dans un monde contrôlé par le principe de masculinité.",
+      "Pour sortir de cette situation, elles doivent combattre pour un autre principe, celui de l'égalité."
+    ],
+    [
+      "C'est cette position que Simone de Beauvoir défend dans Le Deuxième Sexe (1949), où elle expose les mécanismes de la construction culturelle qui gouverne les rapports entre les sexes dans les institutions, les lois, les droits civiques, le mariage, la maternité, l'éducation, la religion, etc.",
+      "L'ouvrage encourage les femmes à reprendre leur destinée en main, une destinée façonnée par l’histoire multimillénaire (et masculine) des sociétés humaines."
+    ],
+    [
+      "Intellectuelle brillante, Simone de Beauvoir a aussi réfléchi sur la situation des grands malades (Une Mort très douce, 1964) et des personnes âgées (La Vieillesse, 1970).",
+      "Elle a laissé également une importante somme autobiographique, dans laquelle elle parle de sa jeunesse, de ses relations avec sa famille et ses amis, de sa vie intime."
+    ],
+    [
+      "Simone de Beauvoir appartient à une longue lignée de militantes qui ont fait avancer la cause de l'émancipation des femmes et, même si aujourd’hui les positions qu'elle défendait ne correspondent plus tout à fait à celles du féminisme contemporain, elle reste exemplaire par son engagement total et par toutes les actions concrètes qu’elle a accomplies."
+    ]
+  ],
+  "sentenceTranslations": [
+    "女性**占人类的一半**，但她们在社会中所处的位置**并没有与这一人口比例相匹配**。",
+    "换句话说，在一个由男性原则主导的世界里，女性处于**少数群体的地位**。",
+    "为了摆脱这种处境，她们必须**为另一项原则而斗争**，那就是平等。",
+    "西蒙娜·德·波伏瓦在《第二性》（1949）中捍卫了这一立场。她**揭示了文化建构的机制**如何支配不同性别之间的关系，这些机制存在于制度、法律、公民权利、婚姻、生育、教育和宗教等领域。",
+    "这部著作鼓励女性**重新掌握自己的命运**，而这种命运长期以来一直受到人类社会（尤其是男性）历史的塑造。",
+    "作为一位杰出的知识分子，波伏瓦还思考了重病患者（《宁静而死》，1964）和老年人（《老年》，1970）的处境。",
+    "她还留下了大量自传性作品，谈论自己的青年时期、与家人和朋友的关系，以及私人生活。",
+    "西蒙娜·德·波伏瓦属于一条长期推动女性解放事业的女性行动者谱系。尽管她当时的立场如今已不完全等同于当代女性主义的主张，但她**全身心的投入**和实际行动仍然具有典范意义。"
+  ],
+  "highlights": [
+    "comptent pour la moitié de l’humanité",
+    "n’est pas proportionnelle à",
+    "statut de minorité",
+    "combattre pour un autre principe",
+    "expose les mécanismes de la construction culturelle",
+    "reprendre leur destinée en main",
+    "engagement total"
+  ],
+  "vocabulary": [
+    {
+      "fr": "rapport",
+      "pos": "n.m.",
+      "definition": "une relation entre des personnes ou des groupes",
+      "zh": "关系"
+    },
+    {
+      "fr": "construction culturelle",
+      "pos": "n.f.",
+      "definition": "un processus par lequel des normes et des rôles sont produits socialement",
+      "zh": "文化建构"
+    },
+    {
+      "fr": "destinée",
+      "pos": "n.f.",
+      "definition": "l’avenir ou le parcours d’une personne",
+      "zh": "命运；人生道路"
+    },
+    {
+      "fr": "lignée",
+      "pos": "n.f.",
+      "definition": "une succession, une série de personnes",
+      "zh": "谱系；系列"
+    },
+    {
+      "fr": "émancipation",
+      "pos": "n.f.",
+      "definition": "la libération, l’indépendance",
+      "zh": "解放"
+    },
+    {
+      "fr": "engagement",
+      "pos": "n.m.",
+      "definition": "l’action de défendre activement une cause",
+      "zh": "投入；行动"
+    },
+    {
+      "fr": "autobiographique",
+      "pos": "adj.",
+      "definition": "qui raconte la vie de l’auteur",
+      "zh": "自传性的"
+    },
+    {
+      "fr": "militante",
+      "pos": "n.f.",
+      "definition": "une personne qui agit pour défendre une cause",
+      "zh": "行动者；活动家"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "ne pas être proportionnel à",
+      "zh": "与……不成比例",
+      "example": "La représentation n’est pas proportionnelle à la population."
+    },
+    {
+      "fr": "en d’autres mots",
+      "zh": "换句话说",
+      "example": "En d’autres mots, la situation est inégale."
+    },
+    {
+      "fr": "combattre pour",
+      "zh": "为……而斗争",
+      "example": "Elle combat pour l’égalité."
+    },
+    {
+      "fr": "reprendre son destin en main",
+      "zh": "重新掌握自己的命运",
+      "example": "Les femmes veulent reprendre leur destin en main."
+    },
+    {
+      "fr": "faire avancer la cause de",
+      "zh": "推动……事业",
+      "example": "Elle a fait avancer la cause de l’émancipation."
+    },
+    {
+      "fr": "ne plus correspondre à",
+      "zh": "不再符合……",
+      "example": "Cette idée ne correspond plus aux débats actuels."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系从句 où",
+      "detail": "Le Deuxième Sexe, où elle expose… 中，où 引出书中发生的论述内容，可理解为“在这部著作中”。",
+      "examples": [
+        {
+          "fr": "Le livre où elle expose les mécanismes sociaux.",
+          "zh": "她在这本书中揭示社会机制。"
+        }
+      ]
+    },
+    {
+      "title": "过去分词作后置修饰：façonnée par",
+      "detail": "une destinée façonnée par… 表示“被……塑造的命运”，过去分词与 destinée 阴性单数一致。",
+      "examples": [
+        {
+          "fr": "Une destinée façonnée par l’histoire.",
+          "zh": "被历史塑造的命运。"
+        }
+      ]
+    },
+    {
+      "title": "même si：让步",
+      "detail": "même si 引出让步条件，后接直陈式，表示“即使／尽管”。",
+      "examples": [
+        {
+          "fr": "Même si les idées changent, son œuvre reste importante.",
+          "zh": "即使观点发生变化，她的作品仍然重要。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le Deuxième Sexe et l’histoire du féminisme",
+      "fr": "Publié en 1949, Le Deuxième Sexe analyse la manière dont les sociétés produisent des différences et des hiérarchies entre les femmes et les hommes. Le livre devient une référence importante pour les mouvements féministes de l’après-guerre. Il est traduit dans plusieurs langues et suscite des débats sur la sexualité, le travail, la maternité, l’éducation et l’autonomie des femmes.",
+      "zh": "《第二性》出版于1949年，分析社会如何制造女性与男性之间的差异和等级关系。这本书成为战后女性主义运动的重要参考，并被翻译成多种语言。它引发了关于性、劳动、生育、教育和女性自主性的讨论。",
+      "zhSentences": [
+        "《第二性》出版于1949年，分析社会如何制造女性与男性之间的差异和等级关系。",
+        "这本书成为战后女性主义运动的重要参考，并被翻译成多种语言。",
+        "它引发了关于性、劳动、生育、教育和女性自主性的讨论。"
+      ]
+    },
+    {
+      "title": "Une formule devenue célèbre",
+      "fr": "La phrase « On ne naît pas femme : on le devient » est l’une des formules les plus connues de Beauvoir. Elle souligne que les rôles féminins ne sont pas simplement déterminés par la biologie. Ils se construisent aussi à travers l’éducation, les habitudes, les institutions et les attentes sociales. La formule invite à étudier comment les individus apprennent à devenir des femmes ou des hommes dans une société donnée.",
+      "zh": "“女人不是天生的，而是后天成为的”是波伏瓦最著名的论断之一。它强调，女性角色并不只是由生物学决定的，也是在教育、习惯、制度和社会期待中建构出来的。这一论断邀请人们研究：在特定社会中，个体如何学习成为女性或男性。",
+      "zhSentences": [
+        "“女人不是天生的，而是后天成为的”是波伏瓦最著名的论断之一。",
+        "它强调，女性角色并不只是由生物学决定的，也是在教育、习惯、制度和社会期待中建构出来的。",
+        "这一论断邀请人们研究：在特定社会中，个体如何学习成为女性或男性。"
+      ]
+    },
+    {
+      "title": "L’engagement intellectuel et politique",
+      "fr": "Beauvoir ne se limite pas à écrire des essais philosophiques. Elle participe aux débats publics, signe des textes collectifs et soutient plusieurs causes politiques. Son travail montre que la réflexion intellectuelle peut être liée à des actions concrètes. Mais il invite aussi à examiner les différences entre les féminismes de différentes époques, car les questions et les formes de mobilisation changent avec les sociétés.",
+      "zh": "波伏瓦并不只写哲学随笔。她参与公共讨论，签署集体文本，并支持多项政治事业。她的经历说明，思想反思可以与具体行动相联系。但这也提醒我们，不同历史时期的女性主义并不完全相同，因为社会问题和行动方式都会随着社会变化。",
+      "zhSentences": [
+        "波伏瓦并不只写哲学随笔。",
+        "她参与公共讨论，签署集体文本，并支持多项政治事业。",
+        "她的经历说明，思想反思可以与具体行动相联系。",
+        "但这也提醒我们，不同历史时期的女性主义并不完全相同，因为社会问题和行动方式都会随着社会变化。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quel paradoxe le texte souligne-t-il sur la place des femmes ?",
+    "Quel est le titre de l’ouvrage le plus célèbre de Simone de Beauvoir ?",
+    "Quels domaines de la vie sociale sont analysés dans Le Deuxième Sexe ?",
+    "Quels autres sujets Beauvoir a-t-elle étudiés ?",
+    "Pourquoi reste-t-elle une figure exemplaire selon le texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了波伏瓦的生平、《第二性》、《宁静而死》和《老年》的写作背景。"
+  ],
+  "sources": [],
+  "hasAudio": true,
+  "sourcePages": "191–193",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/simone-de-beauvoir/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 7.6186
+      },
+      {
+        "start": 7.7886,
+        "end": 13.7749
+      },
+      {
+        "start": 13.9449,
+        "end": 19.7802
+      },
+      {
+        "start": 20.1402,
+        "end": 38.7465
+      },
+      {
+        "start": 38.9166,
+        "end": 47.8169
+      },
+      {
+        "start": 48.1769,
+        "end": 59.6663
+      },
+      {
+        "start": 59.8363,
+        "end": 68.8296
+      },
+      {
+        "start": 69.1896,
+        "end": 86.5768
+      }
+    ]
+  }
+}

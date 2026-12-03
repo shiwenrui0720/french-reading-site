@@ -1,0 +1,251 @@
+{
+  "id": "vuitton",
+  "title": "Vuitton",
+  "chineseTitle": "威登",
+  "level": "B1",
+  "topic": "work",
+  "summary": "路易威登如何从旅行箱制造商发展为全球奢侈品牌，并借助亚洲市场扩张？",
+  "groups": [
+    [
+      "Le maroquinier Louis Vuitton a établi sa société en 1854 et c'est en 1896 que son fils Georges crée la fameuse toile imperméable Monogram.",
+      "Les ornements graphiques qui composent cette toile comprennent les initiales du créateur de la maison mais aussi des motifs floraux inspirés par des dessins japonais traditionnels, au moment où les arts du pays du Soleil Levant étaient découverts par les peintres impressionnistes."
+    ],
+    [
+      "À l’origine, la Maison Vuitton se concentrait sur les articles de bagagerie mais elle s'est depuis diversifiée pour inclure le prêt-à-porter et les chaussures, les stylos, la joaillerie.",
+      "La Maison promeut aussi la compétition sportive et l’aventure avec des rallyes automobiles, une course de voiliers et une collection littéraire de récits de voyage.",
+      "En 2010, la Fondation Louis Vuitton pour la Création a ouvert un centre à Paris consacré à l’art contemporain.",
+      "Ce centre est logé dans un « nuage de verre » conçu par l'architecte américain Frank Gehry."
+    ],
+    [
+      "Première marque mondiale de produits de luxe, sujette à beaucoup de contrefaçons, le succès international de Louis Vuitton doit beaucoup à son installation sur les marchés asiatiques : Tokyo en 1978, Séoul en 1984 et Pékin en 1992.",
+      "Depuis, des centaines de boutiques Louis Vuitton sont présentes dans les plus grandes villes des cinq continents."
+    ]
+  ],
+  "sentenceTranslations": [
+    "皮具商路易·威登**于1854年创立了自己的公司**；1896年，他的儿子乔治**设计出著名的防水Monogram帆布**。",
+    "构成这一帆布的图案包括品牌创始人的姓名首字母，也包括**受到日本传统图案启发**的花卉纹样；当时，印象派画家正开始认识来自“太阳升起之国”的艺术。",
+    "起初，威登品牌**专注于**旅行箱包，但**此后逐渐拓展**到成衣、鞋履、钢笔和珠宝等领域。",
+    "品牌还通过汽车拉力赛、帆船比赛和旅行文学作品集，推广体育竞技与冒险精神。",
+    "2010年，路易威登创意基金会在巴黎开设了一座专注于当代艺术的中心。",
+    "这座中心坐落在一座由美国建筑师弗兰克·盖里设计的“玻璃云”建筑中。",
+    "作为全球领先的奢侈品品牌，路易威登**遭遇大量仿冒品**；它的国际成功**很大程度上得益于进入亚洲市场**：东京在1978年、首尔在1984年、北京在1992年。",
+    "此后，数百家路易威登门店出现在五大洲的大城市中。"
+  ],
+  "highlights": [
+    "a établi sa société en 1854",
+    "crée la fameuse toile imperméable",
+    "inspirés par des dessins japonais",
+    "se concentrait sur",
+    "s'est depuis diversifiée",
+    "sujette à beaucoup de contrefaçons",
+    "doit beaucoup à son installation sur les marchés asiatiques"
+  ],
+  "vocabulary": [
+    {
+      "fr": "maroquinier",
+      "pos": "n.m.",
+      "definition": "un fabricant de produits en cuir",
+      "zh": "皮具商"
+    },
+    {
+      "fr": "imperméable",
+      "pos": "adj.",
+      "definition": "qui résiste à l’eau",
+      "zh": "防水的"
+    },
+    {
+      "fr": "ornement",
+      "pos": "n.m.",
+      "definition": "un élément décoratif",
+      "zh": "装饰图案"
+    },
+    {
+      "fr": "motif floral",
+      "pos": "n.m.",
+      "definition": "un dessin représentant des fleurs",
+      "zh": "花卉图案"
+    },
+    {
+      "fr": "bagagerie",
+      "pos": "n.f.",
+      "definition": "l’ensemble des articles de voyage et des sacs",
+      "zh": "箱包用品"
+    },
+    {
+      "fr": "prêt-à-porter",
+      "pos": "n.m.",
+      "definition": "des vêtements fabriqués en série",
+      "zh": "成衣"
+    },
+    {
+      "fr": "voilier",
+      "pos": "n.m.",
+      "definition": "un bateau à voiles",
+      "zh": "帆船"
+    },
+    {
+      "fr": "contrefaçon",
+      "pos": "n.f.",
+      "definition": "une imitation illégale d’un produit",
+      "zh": "仿冒品"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "établir sa société",
+      "zh": "创立公司",
+      "example": "Il a établi sa société au XIXe siècle."
+    },
+    {
+      "fr": "être inspiré par",
+      "zh": "受到……启发",
+      "example": "Le motif est inspiré par l’art japonais."
+    },
+    {
+      "fr": "se concentrer sur",
+      "zh": "专注于",
+      "example": "La maison se concentre sur les articles de voyage."
+    },
+    {
+      "fr": "se diversifier pour inclure",
+      "zh": "拓展业务以纳入……",
+      "example": "L’entreprise s’est diversifiée pour inclure les chaussures."
+    },
+    {
+      "fr": "être consacré à",
+      "zh": "专门用于；致力于",
+      "example": "Le centre est consacré à l’art contemporain."
+    },
+    {
+      "fr": "devoir beaucoup à",
+      "zh": "很大程度上归功于",
+      "example": "Son succès doit beaucoup à son expansion internationale."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "时间强调：c’est… que",
+      "detail": "c'est en 1896 que son fils Georges crée… 强调设计Monogram帆布的年份。",
+      "examples": [
+        {
+          "fr": "C’est en 1896 que Georges crée le Monogram.",
+          "zh": "正是在1896年，乔治设计了Monogram图案。"
+        }
+      ]
+    },
+    {
+      "title": "se concentrer sur / se diversifier",
+      "detail": "这两个动词结构都描述企业经营范围：前者表示专注于某领域，后者表示业务多元化。",
+      "examples": [
+        {
+          "fr": "La maison se concentrait sur les bagages, puis elle s’est diversifiée.",
+          "zh": "品牌起初专注于箱包，后来业务逐渐多元化。"
+        }
+      ]
+    },
+    {
+      "title": "être sujet à",
+      "detail": "表示“容易遭受／易受到”，后接名词。",
+      "examples": [
+        {
+          "fr": "Les produits de luxe sont sujets à la contrefaçon.",
+          "zh": "奢侈品容易遭到仿冒。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Le voyage au cœur de la marque",
+      "fr": "Louis Vuitton commence par fabriquer des malles et des articles de voyage. Au XIXe siècle, le développement du chemin de fer et des voyages internationaux transforme les besoins des voyageurs. Les bagages doivent être solides, pratiques et faciles à transporter. La marque construit sa réputation autour de cette expertise avant de développer d’autres catégories de produits.",
+      "zh": "路易威登最初制造旅行箱和旅行用品。19世纪，铁路发展和国际旅行增多，改变了旅行者的需求。行李需要坚固、实用并且便于携带。品牌先凭借这方面的专业能力建立声誉，之后才拓展到其他产品类别。",
+      "zhSentences": [
+        "路易威登最初制造旅行箱和旅行用品。",
+        "19世纪，铁路发展和国际旅行增多，改变了旅行者的需求。",
+        "行李需要坚固、实用并且便于携带。",
+        "品牌先凭借这方面的专业能力建立声誉，之后才拓展到其他产品类别。"
+      ]
+    },
+    {
+      "title": "Le Monogram et l’identité visuelle",
+      "fr": "Un logo permet de reconnaître rapidement une marque. Le Monogram associe des initiales et des motifs décoratifs. Il apparaît sur des produits, des vitrines et des campagnes publicitaires. Cette répétition visuelle construit une identité très reconnaissable. Elle montre aussi comment les marques utilisent des références artistiques et culturelles pour donner une histoire à leurs objets.",
+      "zh": "标志可以帮助人们迅速辨认品牌。Monogram图案将字母缩写与装饰纹样结合起来，出现在产品、橱窗和广告宣传中。视觉符号的反复出现，逐渐建立起鲜明的品牌身份。它也说明，品牌如何借助艺术和文化元素，为商品赋予故事。",
+      "zhSentences": [
+        "标志可以帮助人们迅速辨认品牌。",
+        "Monogram图案将字母缩写与装饰纹样结合起来，出现在产品、橱窗和广告宣传中。",
+        "视觉符号的反复出现，逐渐建立起鲜明的品牌身份。",
+        "它也说明，品牌如何借助艺术和文化元素，为商品赋予故事。"
+      ]
+    },
+    {
+      "title": "L’expansion internationale du luxe",
+      "fr": "Les grandes marques de luxe développent leurs réseaux dans plusieurs régions du monde. L’ouverture de boutiques dans les grandes villes permet de rencontrer de nouveaux consommateurs et de rendre la marque visible. Mais cette expansion entraîne aussi des défis : contrefaçon, différences culturelles, concurrence et débats sur la consommation. Le luxe est donc à la fois un secteur économique et un phénomène culturel.",
+      "zh": "大型奢侈品牌会在世界多个地区拓展销售网络。在大城市开设门店，可以接触新的消费者，也能提高品牌的可见度。但这种扩张同时带来仿冒、文化差异、竞争和消费争议等挑战。因此，奢侈品既是一个经济领域，也是一种文化现象。",
+      "zhSentences": [
+        "大型奢侈品牌会在世界多个地区拓展销售网络。",
+        "在大城市开设门店，可以接触新的消费者，也能提高品牌的可见度。",
+        "但这种扩张同时带来仿冒、文化差异、竞争和消费争议等挑战。",
+        "因此，奢侈品既是一个经济领域，也是一种文化现象。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quelle était la spécialité de Louis Vuitton à l’origine ?",
+    "Qui a créé la toile Monogram et à quelle date ?",
+    "Quels éléments composent le motif Monogram ?",
+    "Quels produits la Maison Vuitton propose-t-elle aujourd’hui ?",
+    "À quoi est aussi associée la marque ?",
+    "Quelles villes asiatiques sont citées dans le texte ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了路易·威登的生平、Monogram图案的设计，以及19世纪欧洲艺术界对日本浮世绘的兴趣。",
+    "史实核对：原文称基金会中心于2010年开放，但官方时间线显示2010年展出的是建筑模型，基金会建筑于2014年10月27日向公众开放。这里保留原文表述，并以官方时间线作为校订依据。"
+  ],
+  "sources": [
+    {
+      "label": "Fondation Louis Vuitton — Le bâtiment",
+      "url": "https://www.fondationlouisvuitton.fr/fr/fondation/le-batiment"
+    }
+  ],
+  "hasAudio": true,
+  "sourcePages": "176–178",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/vuitton/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 10.7417
+      },
+      {
+        "start": 10.9117,
+        "end": 25.768
+      },
+      {
+        "start": 26.128,
+        "end": 36.1429
+      },
+      {
+        "start": 36.3129,
+        "end": 45.6196
+      },
+      {
+        "start": 45.7897,
+        "end": 52.4145
+      },
+      {
+        "start": 52.5845,
+        "end": 57.2124
+      },
+      {
+        "start": 57.5724,
+        "end": 74.4836
+      },
+      {
+        "start": 74.6537,
+        "end": 80.222
+      }
+    ]
+  }
+}

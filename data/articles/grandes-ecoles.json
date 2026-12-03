@@ -1,0 +1,235 @@
+{
+  "id": "grandes-ecoles",
+  "title": "Grandes écoles",
+  "chineseTitle": "大学校",
+  "level": "B1",
+  "topic": "work",
+  "summary": "法国的精英培养为何不只依靠普通大学，而形成了独特的“大学校”体系？",
+  "groups": [
+    [
+      "Tout pays a besoin du service de ses élites et, en France, ce sont les grandes écoles qui sont chargées de les former.",
+      "Il existe de nombreuses grandes écoles, certaines d’entre elles, créées au 18e siècle ou sous la Première République et le Premier Empire, ont un statut quasi-mythique."
+    ],
+    [
+      "Les hauts fonctionnaires du gouvernement, les grands cadres de l'administration font en général leurs études à l'ENA (École Nationale d'Administration) ou à l’« X » (École Polytechnique) ; les dirigeants du commerce et de l’industrie sont formés à HEC (Hautes Études Commerciales) ; les professeurs de l'enseignement supérieur passent par l'ENS (École Normale Supérieure) ; les responsables des secteurs de l'ingénierie et des travaux publics viennent de l’école Centrale ou de l’école des Mines.",
+      "Enfin, les cadres militaires sont formés à Saint-Cyr."
+    ],
+    [
+      "Entrer dans l’une de ces institutions est un processus très sélectif : un jeune diplômé du baccalauréat doit d’abord être admis dans une classe préparatoire (CPGE), puis travailler frénétiquement pendant deux à trois années et enfin passer le difficile concours d'entrée de la grande école où il désire continuer ses études."
+    ]
+  ],
+  "sentenceTranslations": [
+    "**每个国家都需要精英为其服务**；在法国，**培养精英的任务**主要由大学校承担。",
+    "法国有许多大学校，其中一些创办于18世纪，或创立于法兰西第一共和国和第一帝国时期，拥有**近乎神话般的地位**。",
+    "政府高级公务员和行政部门的高级管理人员**通常在国立行政学院（ENA）或巴黎综合理工学院（俗称“X”）接受教育**；商业和工业领域的领导者**由巴黎高等商学院（HEC）培养**；高等教育教师通常毕业于巴黎高等师范学院（ENS）；工程和公共工程领域的负责人则来自中央理工学院或矿业学院。",
+    "最后，军队高级干部**由圣西尔军校培养**。",
+    "进入这些学校的过程**具有很强的选拔性**：高中毕业生**首先必须被预科班录取**，随后连续两到三年极其刻苦地学习，最后**参加目标大学校难度很高的入学考试**。"
+  ],
+  "highlights": [
+    "Tout pays a besoin du service de ses élites",
+    "sont chargées de les former",
+    "statut quasi-mythique",
+    "font en général leurs études à",
+    "sont formés à",
+    "processus très sélectif",
+    "doit d’abord être admis",
+    "passer le difficile concours d'entrée"
+  ],
+  "vocabulary": [
+    {
+      "fr": "élite",
+      "pos": "n.f.",
+      "definition": "la classe sociale des responsables, des dirigeants",
+      "zh": "精英"
+    },
+    {
+      "fr": "haut fonctionnaire",
+      "pos": "n.m.",
+      "definition": "un fonctionnaire occupant un poste élevé",
+      "zh": "高级公务员"
+    },
+    {
+      "fr": "cadre",
+      "pos": "n.m.",
+      "definition": "un responsable, un dirigeant",
+      "zh": "管理人员；干部"
+    },
+    {
+      "fr": "travaux publics",
+      "pos": "n.m.pl.",
+      "definition": "les travaux de construction des infrastructures",
+      "zh": "公共工程"
+    },
+    {
+      "fr": "classe préparatoire",
+      "pos": "n.f.",
+      "definition": "une formation préparant aux concours des grandes écoles",
+      "zh": "大学校预科班"
+    },
+    {
+      "fr": "frénétiquement",
+      "pos": "adv.",
+      "definition": "avec une activité intense",
+      "zh": "狂热地；极其刻苦地"
+    },
+    {
+      "fr": "concours",
+      "pos": "n.m.",
+      "definition": "un examen compétitif et sélectif",
+      "zh": "选拔性考试"
+    },
+    {
+      "fr": "sélectif, ive",
+      "pos": "adj.",
+      "definition": "qui sélectionne selon des critères exigeants",
+      "zh": "选拔严格的"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "avoir besoin de",
+      "zh": "需要",
+      "example": "Un pays a besoin de personnels qualifiés."
+    },
+    {
+      "fr": "être chargé de + infinitif",
+      "zh": "负责……",
+      "example": "Cette école est chargée de former des ingénieurs."
+    },
+    {
+      "fr": "faire ses études à",
+      "zh": "在……接受教育",
+      "example": "Elle a fait ses études à l’ENS."
+    },
+    {
+      "fr": "passer par",
+      "zh": "经过；通过某一阶段",
+      "example": "Les candidats passent par une classe préparatoire."
+    },
+    {
+      "fr": "être admis dans",
+      "zh": "被录取进入……",
+      "example": "Il a été admis dans une grande école."
+    },
+    {
+      "fr": "passer un concours",
+      "zh": "参加选拔考试",
+      "example": "Elle prépare un concours d’entrée."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动语态：être chargé de",
+      "detail": "être chargées de les former 中，主语 les grandes écoles 是“培养精英”这一任务的承担者。être chargé de + infinitif 表示“负责做某事”。",
+      "examples": [
+        {
+          "fr": "Les grandes écoles sont chargées de former les élites.",
+          "zh": "大学校负责培养精英。"
+        }
+      ]
+    },
+    {
+      "title": "一般现在时表达制度性事实",
+      "detail": "文本大量使用 présent（font, sont formés, passent, viennent），因为作者介绍的是一种制度安排，而不是某个具体历史事件。",
+      "examples": [
+        {
+          "fr": "Les hauts fonctionnaires font leurs études à l’ENA.",
+          "zh": "高级公务员在国立行政学院接受教育。"
+        }
+      ]
+    },
+    {
+      "title": "devoir + infinitif：程序要求",
+      "detail": "doit d’abord être admis 表示进入大学校之前必须先满足的条件；被动结构突出“被录取”这一程序。",
+      "examples": [
+        {
+          "fr": "Un candidat doit d’abord être admis dans une classe préparatoire.",
+          "zh": "考生首先必须被预科班录取。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "Une voie particulière dans l’enseignement supérieur",
+      "fr": "Les grandes écoles ne sont pas simplement des universités plus petites. Elles ont leurs propres concours, leurs formations et leurs réseaux d’anciens élèves. Certaines forment des ingénieurs, d’autres des hauts fonctionnaires, des enseignants ou des dirigeants. Cette organisation donne une place importante aux parcours sélectifs. Elle coexiste avec les universités, qui accueillent un public beaucoup plus large et proposent une grande diversité de disciplines.",
+      "zh": "大学校并不只是规模较小的大学。它们拥有自己的入学考试、培养方案和校友网络。有的培养工程师，有的培养高级公务员、教师或企业管理者。这种组织方式使选拔性培养路径占据重要位置。它与大学体系并存，而普通大学接纳的学生范围更广，学科类型也更加多样。",
+      "zhSentences": [
+        "大学校并不只是规模较小的大学。",
+        "它们拥有自己的入学考试、培养方案和校友网络。",
+        "有的培养工程师，有的培养高级公务员、教师或企业管理者。",
+        "这种组织方式使选拔性培养路径占据重要位置。",
+        "它与大学体系并存，而普通大学接纳的学生范围更广，学科类型也更加多样。"
+      ]
+    },
+    {
+      "title": "Les classes préparatoires et les concours",
+      "fr": "Après le baccalauréat, certains élèves choisissent une classe préparatoire aux grandes écoles. Le rythme de travail y est souvent intense, et les évaluations sont fréquentes. À la fin de cette période, les étudiants passent des concours qui classent les candidats. Le résultat peut déterminer l’école qu’ils pourront intégrer. Ce système valorise la préparation académique, la résistance au travail et la capacité à réussir des épreuves compétitives.",
+      "zh": "获得高中毕业会考文凭后，一些学生会选择进入大学校预科班。这里的学习节奏通常很紧张，考核也很频繁。预科阶段结束后，学生参加对考生进行排名的选拔考试。考试结果可能决定他们能够进入哪所学校。这一制度重视学术准备、承受高强度学习的能力，以及在竞争性考试中取得成功的能力。",
+      "zhSentences": [
+        "获得高中毕业会考文凭后，一些学生会选择进入大学校预科班。",
+        "这里的学习节奏通常很紧张，考核也很频繁。",
+        "预科阶段结束后，学生参加对考生进行排名的选拔考试。",
+        "考试结果可能决定他们能够进入哪所学校。",
+        "这一制度重视学术准备、承受高强度学习的能力，以及在竞争性考试中取得成功的能力。"
+      ]
+    },
+    {
+      "title": "L’accès aux positions dirigeantes",
+      "fr": "En France, le diplôme d’une grande école a longtemps constitué un signe de distinction sociale et professionnelle. Les réseaux d’anciens élèves peuvent faciliter l’accès à certains postes. Cette situation suscite aussi des débats : comment garantir que les fonctions importantes restent accessibles à des personnes issues de milieux différents ? La question des grandes écoles concerne donc à la fois la formation, la sélection et la mobilité sociale.",
+      "zh": "在法国，大学校文凭长期以来都是社会和职业地位的一种标志。校友网络也可能帮助毕业生进入某些职位。这种情况同时引发争论：如何确保重要职位对不同社会背景的人开放？因此，大学校问题不仅涉及培养，也涉及选拔和社会流动。",
+      "zhSentences": [
+        "在法国，大学校文凭长期以来都是社会和职业地位的一种标志。",
+        "校友网络也可能帮助毕业生进入某些职位。",
+        "这种情况同时引发争论：如何确保重要职位对不同社会背景的人开放？",
+        "因此，大学校问题不仅涉及培养，也涉及选拔和社会流动。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Quelles institutions forment les hauts fonctionnaires en France ?",
+    "Quelles écoles forment les dirigeants du commerce et de l’industrie ?",
+    "Comment devient-on élève d’une grande école ?",
+    "Combien d’années dure généralement la préparation ?",
+    "Pourquoi peut-on dire que le processus d’entrée est sélectif ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了第一共和国、第一帝国，以及ENA、École Polytechnique、HEC、ENS、École Centrale、École des Mines和Saint-Cyr的创办背景。",
+    "时代更新：原文提到的ENA（国立行政学院）已于2022年1月1日由INSP（国家公共服务学院）取代。阅读原文时保留ENA的历史名称；讨论当代制度时应使用INSP。"
+  ],
+  "sources": [
+    {
+      "label": "INSP — De l’ENA à l’INSP",
+      "url": "https://www.insp.gouv.fr/linstitut/qui-sommes-nous/histoire/de-lena-linsp"
+    }
+  ],
+  "hasAudio": true,
+  "sourcePages": "147–150",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/grandes-ecoles/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 6.3415
+      },
+      {
+        "start": 6.5115,
+        "end": 16.9212
+      },
+      {
+        "start": 17.2812,
+        "end": 43.5965
+      },
+      {
+        "start": 43.7665,
+        "end": 47.3727
+      },
+      {
+        "start": 47.7327,
+        "end": 65.6308
+      }
+    ]
+  }
+}

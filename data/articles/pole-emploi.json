@@ -1,0 +1,253 @@
+{
+  "id": "pole-emploi",
+  "title": "Pôle Emploi",
+  "chineseTitle": "就业中心",
+  "level": "B1",
+  "topic": "work",
+  "summary": "就业中心不仅负责失业登记，也连接求职者、企业与劳动力市场。",
+  "groups": [
+    [
+      "Le Pôle Emploi est le lieu de passage obligé de tous les demandeurs d'emploi, c'est-à-dire les chômeurs.",
+      "C’est au Pôle Emploi qu'on s'enregistre, que l’on consulte les offres disponibles et que l’on remplit les formalités qui ouvrent droit à l'allocation de chômage.",
+      "Le Pôle Emploi est aussi chargé de prospecter le marché du travail et d'aider les entreprises à recruter des employés."
+    ],
+    [
+      "Le chômage en France est un mal chronique.",
+      "Il touche aujourd’hui 8 à 9% de la population active, ce taux a même dépassé les 13% dans les années 80.",
+      "La crise pétrolière de 1973 est en grande partie responsable de la montée du chômage depuis trente ans, mais d’autres facteurs ont joué un rôle important, tels que l'automation des méthodes de production, la disparition de certains secteurs économiques, l’arrivée massive des femmes sur le marché du travail.",
+      "Certaines régions et certaines catégories de la population sont plus touchées que d’autres.",
+      "Le chômage chez les jeunes de 18-25 ans a atteint 30% ces dernières années.",
+      "Malheureusement, faire de longues études et obtenir des diplômes n’est plus une garantie d'emploi aujourd’hui."
+    ]
+  ],
+  "sentenceTranslations": [
+    "就业中心是所有求职者——也就是失业者——都**必须经过的地方**。",
+    "人们在就业中心**登记**、**查询现有职位**，并**办理各项手续**，以**取得失业救济金的领取资格**。",
+    "就业中心还负责**调查劳动力市场**，并帮助企业招聘员工。",
+    "失业是法国**一个长期存在的问题**。",
+    "目前，失业影响着8%至9%的劳动人口；在20世纪80年代，这一比例甚至超过了13%。",
+    "1973年的石油危机在很大程度上导致了此后数十年失业率的上升，但其他因素也发挥了重要作用，例如生产方式的自动化、某些经济部门的消失，以及大量女性进入劳动力市场。",
+    "某些地区和某些人口群体受到的影响比其他群体更严重。",
+    "近年来，18至25岁年轻人的失业率一度达到30%。",
+    "遗憾的是，如今接受多年教育并获得文凭，已经不再是就业的保证。"
+  ],
+  "highlights": [
+    "lieu de passage obligé",
+    "on s'enregistre",
+    "on consulte les offres disponibles",
+    "remplit les formalités",
+    "ouvrent droit à",
+    "prospecter le marché du travail",
+    "est un mal chronique"
+  ],
+  "vocabulary": [
+    {
+      "fr": "demandeur d’emploi",
+      "pos": "n.m.",
+      "definition": "une personne qui cherche un travail",
+      "zh": "求职者"
+    },
+    {
+      "fr": "chômeur, se",
+      "pos": "n.",
+      "definition": "une personne qui n’a pas de travail",
+      "zh": "失业者"
+    },
+    {
+      "fr": "s’enregistrer",
+      "pos": "v.pr.",
+      "definition": "s’inscrire officiellement",
+      "zh": "登记；注册"
+    },
+    {
+      "fr": "offre",
+      "pos": "n.f.",
+      "definition": "une proposition d’emploi ou de service",
+      "zh": "职位信息；供给"
+    },
+    {
+      "fr": "remplir",
+      "pos": "v.t.",
+      "definition": "compléter un document ou un formulaire",
+      "zh": "填写"
+    },
+    {
+      "fr": "allocation de chômage",
+      "pos": "n.f.",
+      "definition": "une aide financière versée à une personne sans emploi",
+      "zh": "失业救济金"
+    },
+    {
+      "fr": "prospecter",
+      "pos": "v.t.",
+      "definition": "étudier un marché pour trouver des possibilités",
+      "zh": "调查；开拓"
+    },
+    {
+      "fr": "taux",
+      "pos": "n.m.",
+      "definition": "un pourcentage",
+      "zh": "比率"
+    }
+  ],
+  "expressions": [
+    {
+      "fr": "être chargé de",
+      "zh": "负责",
+      "example": "Le service est chargé d’aider les demandeurs d’emploi."
+    },
+    {
+      "fr": "ouvrir droit à",
+      "zh": "使有权享有……",
+      "example": "Cette situation ouvre droit à une allocation."
+    },
+    {
+      "fr": "remplir les formalités",
+      "zh": "办理手续",
+      "example": "Il faut remplir les formalités d’inscription."
+    },
+    {
+      "fr": "jouer un rôle important",
+      "zh": "发挥重要作用",
+      "example": "La crise joue un rôle important."
+    },
+    {
+      "fr": "être touché par",
+      "zh": "受到……影响",
+      "example": "Certaines régions sont plus touchées par le chômage."
+    },
+    {
+      "fr": "ne plus être une garantie de",
+      "zh": "不再是……的保证",
+      "example": "Un diplôme n’est plus une garantie d’emploi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "关系代词 où",
+      "detail": "C’est au Pôle Emploi qu’on s’enregistre 中，que 引导强调结构；où 可用于说明事情发生的地点。",
+      "examples": [
+        {
+          "fr": "C’est au Pôle Emploi qu’on consulte les offres.",
+          "zh": "人们正是在就业中心查询职位信息。"
+        }
+      ]
+    },
+    {
+      "title": "ouvrir droit à + 名词",
+      "detail": "固定表达，表示某种条件使人获得某项权利或福利。",
+      "examples": [
+        {
+          "fr": "Ces formalités ouvrent droit à l’allocation.",
+          "zh": "这些手续使申请人有权领取补助。"
+        }
+      ]
+    },
+    {
+      "title": "ne… plus：不再",
+      "detail": "n’est plus une garantie 表示过去可能成立、现在已经不成立的状态。",
+      "examples": [
+        {
+          "fr": "Un diplôme n’est plus une garantie d’emploi.",
+          "zh": "文凭不再是就业的保证。"
+        }
+      ]
+    }
+  ],
+  "culture": [
+    {
+      "title": "L’évolution du service public de l’emploi",
+      "fr": "Le service public de l’emploi accompagne les personnes qui cherchent un travail. Il peut proposer des offres, des conseils, des formations et des rendez-vous avec des conseillers. Il travaille aussi avec les entreprises qui souhaitent recruter. Son rôle ne se limite donc pas à enregistrer les personnes sans emploi : il organise une partie de la relation entre les candidats et le marché du travail.",
+      "zh": "公共就业服务为求职者提供支持。它可以提供职位信息、建议、培训以及与顾问的面谈，也会与希望招聘员工的企业合作。因此，它的作用不只是登记失业人员，还组织了求职者与劳动力市场之间的一部分联系。",
+      "zhSentences": [
+        "公共就业服务为求职者提供支持。",
+        "它可以提供职位信息、建议、培训以及与顾问的面谈，也会与希望招聘员工的企业合作。",
+        "因此，它的作用不只是登记失业人员，还组织了求职者与劳动力市场之间的一部分联系。"
+      ]
+    },
+    {
+      "title": "Le chômage et les transformations économiques",
+      "fr": "Le chômage dépend de nombreux facteurs : la situation économique, les transformations technologiques, les secteurs qui se développent ou disparaissent et les politiques publiques. Il ne touche pas toutes les personnes de la même manière. L’âge, la région, le niveau de qualification et l’expérience professionnelle peuvent modifier les possibilités de retrouver un emploi.",
+      "zh": "失业受到多种因素影响：经济形势、技术变革、行业的发展或消失，以及公共政策。它对不同人群的影响并不相同。年龄、地区、学历和工作经验都会改变一个人重新就业的机会。",
+      "zhSentences": [
+        "失业受到多种因素影响：经济形势、技术变革、行业的发展或消失，以及公共政策。",
+        "它对不同人群的影响并不相同。",
+        "年龄、地区、学历和工作经验都会改变一个人重新就业的机会。"
+      ]
+    },
+    {
+      "title": "Du Pôle Emploi à France Travail",
+      "fr": "Le nom Pôle emploi a été remplacé en 2024 par France Travail. Le changement de nom s’inscrit dans une réorganisation du service public de l’emploi. Les missions d’accompagnement des demandeurs d’emploi et de coopération avec les acteurs locaux restent centrales. Le vocabulaire administratif évolue donc avec les réformes des institutions.",
+      "zh": "“Pôle emploi”这一名称已于2024年被“France Travail”取代。名称变化属于公共就业服务机构重组的一部分。帮助求职者以及与地方机构合作，仍然是其核心任务。行政机构的名称和术语也会随着制度改革而变化。",
+      "zhSentences": [
+        "“Pôle emploi”这一名称已于2024年被“France Travail”取代。",
+        "名称变化属于公共就业服务机构重组的一部分。",
+        "帮助求职者以及与地方机构合作，仍然是其核心任务。",
+        "行政机构的名称和术语也会随着制度改革而变化。"
+      ]
+    }
+  ],
+  "readingQuestions": [
+    "Pourquoi va-t-on au Pôle Emploi ?",
+    "Quels sont les différents rôles du Pôle Emploi ?",
+    "Combien y a-t-il de chômeurs en France selon le texte ?",
+    "Quels facteurs expliquent la montée du chômage ?",
+    "Pourquoi les jeunes sont-ils particulièrement touchés ?",
+    "Un diplôme garantit-il aujourd’hui un emploi ?"
+  ],
+  "sourceNotes": [
+    "原书注释介绍了Pôle Emploi于2008年由ANPE与Assedic合并而成、失业者登记与领取补助的关系，以及1973年石油危机的背景。注：原书机构名称已过时，现名为France Travail（2024年起）。",
+    "时代更新：Pôle emploi自2024年1月1日起更名为France Travail。原文描述的是旧机构名称和出版时的失业数据；机构名称已变化，原文统计数据不能直接作为当前失业率。"
+  ],
+  "sources": [
+    {
+      "label": "France Travail — Pôle emploi devient France Travail",
+      "url": "https://www.francetravail.fr/actualites/france-travail/pole-emploi-france-travail.html"
+    }
+  ],
+  "hasAudio": true,
+  "sourcePages": "164–166",
+  "audioPack": {
+    "chunks": [
+      "audio-packs/pole-emploi/01.mp3"
+    ],
+    "segments": [
+      {
+        "start": 0.065,
+        "end": 5.0528
+      },
+      {
+        "start": 5.2228,
+        "end": 13.3917
+      },
+      {
+        "start": 13.5618,
+        "end": 20.3375
+      },
+      {
+        "start": 20.6975,
+        "end": 23.3053
+      },
+      {
+        "start": 23.4753,
+        "end": 31.412
+      },
+      {
+        "start": 31.582,
+        "end": 48.9809
+      },
+      {
+        "start": 49.1509,
+        "end": 54.3361
+      },
+      {
+        "start": 54.5061,
+        "end": 59.4823
+      },
+      {
+        "start": 59.6523,
+        "end": 65.7315
+      }
+    ]
+  }
+}

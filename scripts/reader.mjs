@@ -49,3 +49,27 @@ export function renderSentence({ article, sentence, index, base, playing = false
 export const readerScript = [
   escapeHtml, renderTranslation, translationButton, toggleTranslation, renderSentence,
 ].map(fn => fn.toString()).join('\n');
+
+export function renderStudyMaterials(article) {
+  const french = text => `<span lang="fr">${escapeHtml(text)}</span>`;
+  const vocabulary = (article.vocabulary || []).map(item =>
+    `<li><strong>${french(item.fr)}</strong> · ${escapeHtml(item.pos)} · ${french(item.definition)} · ${escapeHtml(item.zh)}</li>`);
+  const expressions = (article.expressions || []).map(item =>
+    `<li><strong>${french(item.fr)}</strong> · ${escapeHtml(item.zh)}<br>${french(item.example)}</li>`);
+  const grammar = (article.grammar || []).map(item => {
+    const examples = item.examples.map(example =>
+      `<li>${french(example.fr)} · ${escapeHtml(example.zh)}</li>`).join('');
+    return `<li><strong>${escapeHtml(item.title)}</strong><br>${escapeHtml(item.detail)}<ul>${examples}</ul></li>`;
+  });
+  const questions = (article.readingQuestions || []).map(question => `<li>${french(question)}</li>`);
+  const notes = (article.sourceNotes || []).map(note => `<li>${escapeHtml(note)}</li>`);
+  const sources = (article.sources || []).filter(({ url }) => /^https?:\/\//i.test(url)).map(source =>
+    `<li><a href="${escapeHtml(source.url)}">${escapeHtml(source.label)}</a></li>`);
+  const sections = [
+    ['核心词汇', vocabulary], ['重点搭配', expressions], ['语法观察', grammar],
+    ['阅读理解', questions], ['原书注释与时代补充', notes], ['延伸资料', sources],
+  ];
+  const contents = sections.filter(([, items]) => items.length).map(([heading, items]) =>
+    `<article class="culture-item"><h3>${heading}</h3><ul>${items.join('')}</ul></article>`).join('');
+  return contents ? `<section class="culture study-materials"><h2>阅读练习与资料</h2>${contents}</section>` : '';
+}

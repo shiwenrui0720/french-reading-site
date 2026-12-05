@@ -112,7 +112,7 @@ const html = `<!doctype html>
         <h1 lang="fr">${escapeHtml(article.title)}</h1>
         ${translationButton('title-translation', '标题')}
         <p class="article-cn-title" id="title-translation" hidden>${escapeHtml(article.chineseTitle)}</p>
-        <p class="article-summary">${escapeHtml(article.summary)} 点击播放按钮点读。点击翻译图标查看中文。粗体是重点表达，下划线通往同一表达的另一篇文章。</p>
+        <p class="article-summary">${escapeHtml(article.summary)}</p>
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>

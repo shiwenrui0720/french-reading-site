@@ -100,7 +100,15 @@ export async function validateSiteData(data) {
       });
     }
 
-    if (article.topic === 'food') {
+    if (article.cover) {
+      const { alt, author, license, licenseUrl, source, title, width, height } = article.cover;
+      invariant([alt, author, license, title].every(value => typeof value === 'string' && value.trim()), `${prefix} incomplete cover credits`);
+      invariant(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/i.test(source), `${prefix} missing cover source`);
+      invariant(!licenseUrl || /^https:\/\//i.test(licenseUrl), `${prefix} invalid cover license URL`);
+      invariant([width, height].every(value => Number.isInteger(value) && value > 0), `${prefix} invalid cover dimensions`);
+    }
+
+    if (article.topic === 'food' || article.cover) {
       await assertNonEmptyFile(`images/${article.id}-hero.webp`);
     }
   }

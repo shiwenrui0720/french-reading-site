@@ -50,6 +50,19 @@ export const readerScript = [
   escapeHtml, renderTranslation, translationButton, toggleTranslation, renderSentence,
 ].map(fn => fn.toString()).join('\n');
 
+export function renderCoverPhoto(article, base) {
+  const { cover } = article;
+  if (!cover) return '';
+
+  const license = cover.licenseUrl
+    ? `<a href="${escapeHtml(cover.licenseUrl)}">${escapeHtml(cover.license)}</a>`
+    : escapeHtml(cover.license);
+  return `<figure class="cover-photo">
+    <img src="${base}/images/${escapeHtml(article.id)}-hero.webp" alt="${escapeHtml(cover.alt)}" width="${cover.width}" height="${cover.height}" fetchpriority="high">
+    <figcaption><a href="${escapeHtml(cover.source)}" title="${escapeHtml(cover.title)}">${escapeHtml(cover.author)}</a> · ${license} · 缩放与格式转换</figcaption>
+  </figure>`;
+}
+
 export function renderStudyMaterials(article) {
   const french = text => `<span lang="fr">${escapeHtml(text)}</span>`;
   const vocabulary = (article.vocabulary || []).map(item =>

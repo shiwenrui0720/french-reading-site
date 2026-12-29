@@ -1,6 +1,6 @@
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { escapeHtml, readerScript, renderSentence, renderStudyMaterials, translationButton } from './reader.mjs';
+import { escapeHtml, readerScript, renderCoverPhoto, renderSentence, renderStudyMaterials, translationButton } from './reader.mjs';
 import { loadSiteData, ROOT } from './site-data.mjs';
 
 const BASE = '/french-reading-site';
@@ -62,6 +62,7 @@ const readingBlocks = article.groups.map((group) => {
 
 const cultureBlocks = article.culture.map((item, index) => `<article class="culture-item"><h3 lang="fr">${escapeHtml(item.title)}</h3><p class="culture-fr" lang="fr">${escapeHtml(item.fr)}</p>${translationButton('culture-translation-' + index, '第 ' + (index + 1) + ' 段文化拓展')}<p class="culture-zh" id="culture-translation-${index}" hidden>${escapeHtml(item.zh)}</p></article>`).join('');
 const studyMaterials = renderStudyMaterials(article);
+const coverPhoto = renderCoverPhoto(article, BASE);
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -100,19 +101,19 @@ const html = `<!doctype html>
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">${JSON.stringify(structuredData).replaceAll('<', '\\u003c')}</script>
   <script data-goatcounter="https://shiwenrui-french.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-  <style>${styleMatch[1]}</style>
+  <style>${styleMatch[1]}</style>${coverPhoto ? `\n  <link rel="stylesheet" href="${BASE}/cover.css">` : ''}
 </head>
 <body>
   <main class="shell">
     <header class="topbar"><a class="brand" href="${BASE}/"><span class="brand-mark">F</span><span class="brand-word">France en textes</span></a><span class="top-note">文章阅读</span></header>
     <article>
-      <header class="article-head article-head-visual"${hasImage ? ` style="--hero-image:url(${BASE}/images/${article.id}-hero.webp)"` : ''}>
-        <a class="back" href="${BASE}/?topic=${encodeURIComponent(article.topic)}">← 返回“${escapeHtml(topic.zh)}”目录</a>
+      <header class="article-head ${coverPhoto ? 'article-head-with-cover' : 'article-head-visual'}"${hasImage && !coverPhoto ? ` style="--hero-image:url(${BASE}/images/${article.id}-hero.webp)"` : ''}>
+        ${coverPhoto ? '<div class="cover-heading">' : ''}<a class="back" href="${BASE}/?topic=${encodeURIComponent(article.topic)}">← 返回“${escapeHtml(topic.zh)}”目录</a>
         <div class="article-meta"><span class="level">${article.level}</span><span>${escapeHtml(topic.fr)} · ${escapeHtml(topic.zh)}</span></div>
         <h1 lang="fr">${escapeHtml(article.title)}</h1>
         ${translationButton('title-translation', '标题')}
         <p class="article-cn-title" id="title-translation" hidden>${escapeHtml(article.chineseTitle)}</p>
-        <p class="article-summary">${escapeHtml(article.summary)}</p>
+        <p class="article-summary">${escapeHtml(article.summary)}</p>${coverPhoto ? `\n        </div>${coverPhoto}` : ''}
       </header>
       <section class="player">
         <button type="button" class="primary" data-play-all><span class="play-disc">▶</span>朗读全篇</button>
